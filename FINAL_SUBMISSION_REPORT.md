@@ -96,7 +96,7 @@ All core, frontend, data, evaluation, and research deliverables were verified pr
   - Data & Vector Store: `data/raw/aids_curriculum.pdf`, `data/processed/pages.jsonl`, `data/processed/chunks.jsonl`, `data/processed/extraction_report.json`, `vectorstore/chroma_db/chroma.sqlite3`
   - RAG & Frontend: `core/rag_pipeline.py`, `app/app.py`, `app/components/backend.py`, `app/components/styles.py`
   - Evaluation: `evaluation/dataset/questions.json` (`25` questions: `10 easy`, `10 hard`, `5 unanswerable`), `evaluation/FINAL_EVALUATION.xlsx`, `evaluation/METRICS_SUMMARY.md`, `evaluation/results/*`, `evaluation/results_v2/*`, `evaluation/results_v3/*`, `evaluation/test_retrieval_regression.py`, `evaluation/test_answer_quality.py`
-  - Research & Reports: `research/CampusMind_University_Research.xlsx`, `research/CampusMind_University_Research_BACKUP_Phase1.xlsx`, `research/CampusMind_Phase2_Audit_Report.md`, `README.md`, `TOOLS_AND_WORK_LOG.md`, `FINAL_SUBMISSION_REPORT.md`, `scripts/measure_ram.py`
+  - Research & Reports: `research/CampusMind_University_Research.xlsx`, `research/CampusMind_University_Research_BACKUP_Phase1.xlsx`, `research/CampusMind_Phase2_Audit_Report.md`, `README.md`, `docs/ARCHITECTURE.md`, `docs/EVALUATION.md`, `docs/TOOLS_AND_WORK_LOG.md`, `FINAL_SUBMISSION_REPORT.md`, `scripts/measure_ram.py`
 
 ---
 

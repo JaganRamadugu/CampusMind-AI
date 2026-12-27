@@ -1,25 +1,41 @@
-# Python
-__pycache__/
-*.py[cod]
-.pytest_cache/
+# Python environments
 venv/
 .venv/
+env/
+ENV/
 
-# Secrets
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables & secrets
 .env
-.env.*
-!.env.example
+.env.local
+*.pem
+*.key
 
-# IDE
-.vscode/
-.idea/
+# Local vector database (regenerable via scripts/embed_store.py)
+vectorstore/chroma_db/
 
-# Streamlit
-.streamlit/secrets.toml
+# Local model weights / caches
+*.gguf
+*.bin
+models/
+.cache/
 
-# OS
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+~$*.xlsx
+
+# OS & editor files
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
+desktop.ini
+.vscode/
+.idea/
