@@ -1,0 +1,3160 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-27T14:08:11.458456+00:00",
+    "mode": "full_with_generation",
+    "generate_answers": true,
+    "dataset_path": "C:\\Users\\rjaga\\OneDrive\\Documents\\PROJECTS\\CampusMind-AI\\evaluation\\dataset\\questions.json",
+    "total_questions": 25,
+    "limit": null,
+    "top_k": 5,
+    "llm_model": "qwen3:1.7b",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "collection_name": "campusmind_documents",
+    "indexed_chunks": 390,
+    "extracted_pages": 144,
+    "method": "baseline_semantic"
+  },
+  "summary": {
+    "total_questions": 25,
+    "hit_rate_at_5": 0.88,
+    "precision_at_5": 0.208,
+    "mrr": 0.65,
+    "avg_retrieval_latency_s": 0.0543,
+    "avg_generation_latency_s": 20.581,
+    "avg_total_latency_s": 20.6354,
+    "by_category": {
+      "artificial_intelligence": {
+        "count": 2,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 1.0
+      },
+      "course_objectives": {
+        "count": 1,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.4,
+        "mrr": 1.0
+      },
+      "course_structure": {
+        "count": 4,
+        "hit_rate_at_5": 0.75,
+        "precision_at_5": 0.2,
+        "mrr": 0.625
+      },
+      "explainable_ai": {
+        "count": 1,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.4,
+        "mrr": 1.0
+      },
+      "generative_ai": {
+        "count": 2,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.3,
+        "mrr": 0.5
+      },
+      "introduction_to_data_science": {
+        "count": 2,
+        "hit_rate_at_5": 0.5,
+        "precision_at_5": 0.1,
+        "mrr": 0.5
+      },
+      "laboratory": {
+        "count": 4,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 0.4167
+      },
+      "machine_learning": {
+        "count": 2,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 1.0
+      },
+      "professional_core": {
+        "count": 2,
+        "hit_rate_at_5": 0.5,
+        "precision_at_5": 0.1,
+        "mrr": 0.5
+      },
+      "professional_elective_iv": {
+        "count": 1,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 0.5
+      },
+      "professional_elective_v": {
+        "count": 1,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 0.25
+      },
+      "statistics_and_data_science": {
+        "count": 1,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 1.0
+      },
+      "third_year_subjects": {
+        "count": 2,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 0.6667
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "Q01",
+      "category": "course_structure",
+      "question": "What are the total credits for B.Tech II Year I Semester and II Year II Semester?",
+      "expected_answer": "B.Tech II Year I Semester has a total of 20 credits, and B.Tech II Year II Semester has a total of 21 credits.",
+      "expected_facts": [
+        "II Year I Semester total credits: 20",
+        "II Year II Semester total credits: 21"
+      ],
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        144,
+        117,
+        136,
+        143,
+        49
+      ],
+      "retrieved_pages": [
+        144,
+        117,
+        136,
+        143,
+        49
+      ],
+      "unique_page_count": 5,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 144,
+          "chunk_id": "page_144_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.468245
+        },
+        {
+          "page_number": 117,
+          "chunk_id": "page_117_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.524751
+        },
+        {
+          "page_number": 136,
+          "chunk_id": "page_136_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.580296
+        },
+        {
+          "page_number": 143,
+          "chunk_id": "page_143_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.584616
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.586461
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 144,
+          "chunk_id": "page_144_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 29 of 29 \n \n \n \nB.Tech. – IV Year II Semester \n \nS.No. \nCategory \nTitle \nL \nT \nP \nCredits \n1 \nInternship & Project \nWork \nFull semester \nInternship &Project \nWork \n0 \n0 \n24 \n12",
+          "distance": 0.468245,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 117,
+          "chunk_id": "page_117_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 2 of 29 \n \n \nB. Tech.– IV Year II Semester \n \nS. No. \nCategory \nTitle \nL \nT \nP \nCredits \n1 \nInternship / Project \nWork \nFull semester \nInternship & Project \nWork \n0 \n0 \n24 \n12 \n \nNote: Student need to do at least ONE MOOC Course (3 credits out of 160 credits) to meet \nthe mandatory requirement (11th criteria, as per R23 Regulations) \n \nOpen Electives, offered to other department students: \n Open Elective I: Operating Systems / Computer Organization and Architecture \n Open Elective II: Database Management Systems \n Open Elective III: Object Oriented Programming Through Java \n Open Elective IV: Computer Networks / Software Engineering / IOT Based Smart \n Systems/ Quantum Science and Technology",
+          "distance": 0.524751,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 136,
+          "chunk_id": "page_136_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 21 of 29",
+          "distance": 0.580296,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 143,
+          "chunk_id": "page_143_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 28 of 29",
+          "distance": 0.584616,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_2",
+          "text": "/NPTEL Course \nsuggested by the BoS \n3 \n0 \n0 \n3 \n6 \nOpen Elective – II \n \n3 \n0 \n0 \n3 \n7 \nProfessional Core \nDeep \nLearning \n& \nNatural \nLanguage Processing Lab \n0 \n0 \n3 \n1.5 \n8 \nProfessional Core \nBig Data Analytics Lab \n0 \n0 \n3 \n1.5 \n9 \nSkill \nEnhancement \ncourse \nSoft skills / SWAYAM Plus -\n21st \nCentury \nEmployability \nSkills \n0 \n1 \n2 \n2 \n10 Audit Course \nTechnical Paper \nWriting & IPR \n2 \n0 \n0 \n- \nTotal \n20 \n1 \n8 \n23 \n*Mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation \nMC Student may select from the same minors pool \n3 \n0 \n3 \n4.5 \nMC Minor Course \n(Student may select from the same specialized minors pool) \n3 \n0 \n0 \n3 \nHC Student may select from the same honors pool \n3 \n0 \n0 \n3 \nHC Honors Course ( Student may select from the honors pool) \n3 \n0 \n0 \n3 \n* Under Industry Internship interested students can pursue SWAYAM Plus courses viz., \nHands-on Mas",
+          "distance": 0.586461,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0222,
+      "generation_latency_s": 25.1981,
+      "total_latency_s": 25.2203,
+      "answer": "Based on the provided PDF context, the total credits for the following semesters are as follows:\n\n- **IV Year I Semester**: 24 credits (from the heading \"B.Tech.– IV Year I Semester\" with \"Internship & Project\" course contributing 24 credits).\n- **IV Year II Semester**: 24 credits (from the heading \"B.Tech.– IV Year II Semester\" with \"Internship & Project\" course contributing 24 credits).\n\nThus, the total credits for **IV Year I Semester** is **24 credits**, and for **IV Year II Semester** is also **24 credits**.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 0.0,
+        "precision_at_5": 0.0,
+        "reciprocal_rank": 0.0,
+        "matched_relevant_pages": [],
+        "unique_retrieved_pages": [
+          144,
+          117,
+          136,
+          143,
+          49
+        ]
+      }
+    },
+    {
+      "id": "Q02",
+      "category": "course_structure",
+      "question": "How many total credits are allocated for B.Tech III Year I Semester and III Year II Semester, and what mandatory summer activity follows III Year II Semester?",
+      "expected_answer": "Both III Year I Semester and III Year II Semester carry 23 total credits each. After III Year II Semester, there is a mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation.",
+      "expected_facts": [
+        "III Year I Semester total credits: 23",
+        "III Year II Semester total credits: 23",
+        "Mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation"
+      ],
+      "relevant_pages": [
+        48,
+        49
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        144,
+        49,
+        116,
+        117,
+        2
+      ],
+      "retrieved_pages": [
+        144,
+        49,
+        116,
+        117,
+        2
+      ],
+      "unique_page_count": 5,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 144,
+          "chunk_id": "page_144_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.504377
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.514324
+        },
+        {
+          "page_number": 116,
+          "chunk_id": "page_116_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.520787
+        },
+        {
+          "page_number": 117,
+          "chunk_id": "page_117_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.526634
+        },
+        {
+          "page_number": 2,
+          "chunk_id": "page_2_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.538175
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 144,
+          "chunk_id": "page_144_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 29 of 29 \n \n \n \nB.Tech. – IV Year II Semester \n \nS.No. \nCategory \nTitle \nL \nT \nP \nCredits \n1 \nInternship & Project \nWork \nFull semester \nInternship &Project \nWork \n0 \n0 \n24 \n12",
+          "distance": 0.504377,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_2",
+          "text": "/NPTEL Course \nsuggested by the BoS \n3 \n0 \n0 \n3 \n6 \nOpen Elective – II \n \n3 \n0 \n0 \n3 \n7 \nProfessional Core \nDeep \nLearning \n& \nNatural \nLanguage Processing Lab \n0 \n0 \n3 \n1.5 \n8 \nProfessional Core \nBig Data Analytics Lab \n0 \n0 \n3 \n1.5 \n9 \nSkill \nEnhancement \ncourse \nSoft skills / SWAYAM Plus -\n21st \nCentury \nEmployability \nSkills \n0 \n1 \n2 \n2 \n10 Audit Course \nTechnical Paper \nWriting & IPR \n2 \n0 \n0 \n- \nTotal \n20 \n1 \n8 \n23 \n*Mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation \nMC Student may select from the same minors pool \n3 \n0 \n3 \n4.5 \nMC Minor Course \n(Student may select from the same specialized minors pool) \n3 \n0 \n0 \n3 \nHC Student may select from the same honors pool \n3 \n0 \n0 \n3 \nHC Honors Course ( Student may select from the honors pool) \n3 \n0 \n0 \n3 \n* Under Industry Internship interested students can pursue SWAYAM Plus courses viz., \nHands-on Mas",
+          "distance": 0.514324,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 116,
+          "chunk_id": "page_116_chunk_2",
+          "text": "S \n3 \n0 \n0 \n3 \n5 \nOpen Elective-III \n3 \n0 \n0 \n3 \n6 \nOpen Elective-IV \n3 \n0 \n0 \n3 \n7 \nSkill Enhancement \nCourse \nPrompt \nEngineering \n/ \nSWAYAM Plus - Certificate \nprogram in Prompt Engineering \nand ChatGPT / Data Engg* \n0 \n1 \n2 \n2 \n8 \nAudit Course \nConstitution of India \n2 \n0 \n0 \n- \n9 \nInternship \nEvaluation of Industry \nInternship / Mini Project \n- \n- \n- \n2 \nTotal \n19 \n1 \n02 \n21 \nMC Student may select from the same minor’s pool \n3 \n0 \n0 \n3 \nHC \nStudent may select from the same honors pool \n3 \n0 \n0 \n3 \nHC \nStudent may select from the same honors pool \n3 \n0 \n0 \n3",
+          "distance": 0.520787,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 117,
+          "chunk_id": "page_117_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 2 of 29 \n \n \nB. Tech.– IV Year II Semester \n \nS. No. \nCategory \nTitle \nL \nT \nP \nCredits \n1 \nInternship / Project \nWork \nFull semester \nInternship & Project \nWork \n0 \n0 \n24 \n12 \n \nNote: Student need to do at least ONE MOOC Course (3 credits out of 160 credits) to meet \nthe mandatory requirement (11th criteria, as per R23 Regulations) \n \nOpen Electives, offered to other department students: \n Open Elective I: Operating Systems / Computer Organization and Architecture \n Open Elective II: Database Management Systems \n Open Elective III: Object Oriented Programming Through Java \n Open Elective IV: Computer Networks / Software Engineering / IOT Based Smart \n Systems/ Quantum Science and Technology",
+          "distance": 0.526634,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 2,
+          "chunk_id": "page_2_chunk_2",
+          "text": "Lab \n0 \n0 \n3 \n1.5 \n8 \nSkill Enhancement course Full Stack Development-1 0 \n1 \n2 \n2 \n9 \nBS&H \nDesign Thinking \n& Innovation \n1 \n0 \n2 \n2 \nTotal \n15 \n1 \n10 \n21 \nMandatory Community Service Project Internship of 08 weeks duration during summer \nvacation",
+          "distance": 0.538175,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0524,
+      "generation_latency_s": 23.3488,
+      "total_latency_s": 23.4012,
+      "answer": "Based on the provided PDF context:\n\n### Total Credits for B.Tech III Year I Semester:\n- There is no entry for III Year I Semester in the PDF context. Therefore, the total credits cannot be determined from the given information.\n\n### Total Credits for B.Tech III Year II Semester:\n- There is no entry for III Year II Semester in the PDF context. Therefore, the total credits cannot be determined from the given information.\n\n### Mandatory Summer Activity Following III Year II Semester:\n- The PDF context mentions:  \n  *\"Mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation\"*  \n  This is stated in the context of **IV Year II Semester**, not III Year II Semester.  \n  Therefore, the mandatory summer activity following III Year II Semester is **not explicitly stated** in the provided context.\n\n### Conclusion:\n- The total credits for III Year I and III Year II Semesters cannot be determined from the given context.\n- The mandatory summer activity following III Year II Semester is **not explicitly stated** in the provided context.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 0.5,
+        "matched_relevant_pages": [
+          49
+        ],
+        "unique_retrieved_pages": [
+          144,
+          49,
+          116,
+          117,
+          2
+        ]
+      }
+    },
+    {
+      "id": "Q03",
+      "category": "course_structure",
+      "question": "What is the only course listed in B.Tech IV Year II Semester and how many credits does it carry?",
+      "expected_answer": "The only course listed in B.Tech IV Year II Semester is Full semester Internship & Project Work, carrying 12 credits (L=0, T=0, P=24).",
+      "expected_facts": [
+        "Full semester Internship & Project Work",
+        "12 credits",
+        "L=0, T=0, P=24"
+      ],
+      "relevant_pages": [
+        117,
+        144
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        144,
+        136,
+        143,
+        117,
+        49
+      ],
+      "retrieved_pages": [
+        144,
+        136,
+        143,
+        117,
+        49
+      ],
+      "unique_page_count": 5,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 144,
+          "chunk_id": "page_144_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.386704
+        },
+        {
+          "page_number": 136,
+          "chunk_id": "page_136_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.429541
+        },
+        {
+          "page_number": 143,
+          "chunk_id": "page_143_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.43289
+        },
+        {
+          "page_number": 117,
+          "chunk_id": "page_117_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.440823
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.459573
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 144,
+          "chunk_id": "page_144_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 29 of 29 \n \n \n \nB.Tech. – IV Year II Semester \n \nS.No. \nCategory \nTitle \nL \nT \nP \nCredits \n1 \nInternship & Project \nWork \nFull semester \nInternship &Project \nWork \n0 \n0 \n24 \n12",
+          "distance": 0.386704,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 136,
+          "chunk_id": "page_136_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 21 of 29",
+          "distance": 0.429541,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 143,
+          "chunk_id": "page_143_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 28 of 29",
+          "distance": 0.43289,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 117,
+          "chunk_id": "page_117_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 2 of 29 \n \n \nB. Tech.– IV Year II Semester \n \nS. No. \nCategory \nTitle \nL \nT \nP \nCredits \n1 \nInternship / Project \nWork \nFull semester \nInternship & Project \nWork \n0 \n0 \n24 \n12 \n \nNote: Student need to do at least ONE MOOC Course (3 credits out of 160 credits) to meet \nthe mandatory requirement (11th criteria, as per R23 Regulations) \n \nOpen Electives, offered to other department students: \n Open Elective I: Operating Systems / Computer Organization and Architecture \n Open Elective II: Database Management Systems \n Open Elective III: Object Oriented Programming Through Java \n Open Elective IV: Computer Networks / Software Engineering / IOT Based Smart \n Systems/ Quantum Science and Technology",
+          "distance": 0.440823,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_2",
+          "text": "/NPTEL Course \nsuggested by the BoS \n3 \n0 \n0 \n3 \n6 \nOpen Elective – II \n \n3 \n0 \n0 \n3 \n7 \nProfessional Core \nDeep \nLearning \n& \nNatural \nLanguage Processing Lab \n0 \n0 \n3 \n1.5 \n8 \nProfessional Core \nBig Data Analytics Lab \n0 \n0 \n3 \n1.5 \n9 \nSkill \nEnhancement \ncourse \nSoft skills / SWAYAM Plus -\n21st \nCentury \nEmployability \nSkills \n0 \n1 \n2 \n2 \n10 Audit Course \nTechnical Paper \nWriting & IPR \n2 \n0 \n0 \n- \nTotal \n20 \n1 \n8 \n23 \n*Mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation \nMC Student may select from the same minors pool \n3 \n0 \n3 \n4.5 \nMC Minor Course \n(Student may select from the same specialized minors pool) \n3 \n0 \n0 \n3 \nHC Student may select from the same honors pool \n3 \n0 \n0 \n3 \nHC Honors Course ( Student may select from the honors pool) \n3 \n0 \n0 \n3 \n* Under Industry Internship interested students can pursue SWAYAM Plus courses viz., \nHands-on Mas",
+          "distance": 0.459573,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0515,
+      "generation_latency_s": 11.1762,
+      "total_latency_s": 11.2277,
+      "answer": "The only course listed in B.Tech IV Year II Semester is **\"Internship / Project\"** and it carries **24 credits**.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.4,
+        "reciprocal_rank": 1.0,
+        "matched_relevant_pages": [
+          144,
+          117
+        ],
+        "unique_retrieved_pages": [
+          144,
+          136,
+          143,
+          117,
+          49
+        ]
+      }
+    },
+    {
+      "id": "Q04",
+      "category": "course_structure",
+      "question": "Which MOOC requirement is mentioned for R23 Regulations after the IV Year II Semester course table?",
+      "expected_answer": "Students need to complete at least ONE MOOC Course (3 credits out of 160 credits) to meet the mandatory requirement (11th criteria, as per R23 Regulations).",
+      "expected_facts": [
+        "At least ONE MOOC Course",
+        "3 credits out of 160 credits",
+        "11th criteria as per R23 Regulations"
+      ],
+      "relevant_pages": [
+        117
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        117,
+        49,
+        116,
+        103,
+        136
+      ],
+      "retrieved_pages": [
+        117,
+        49,
+        116,
+        103,
+        136
+      ],
+      "unique_page_count": 5,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 117,
+          "chunk_id": "page_117_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.466434
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.506396
+        },
+        {
+          "page_number": 116,
+          "chunk_id": "page_116_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.524352
+        },
+        {
+          "page_number": 103,
+          "chunk_id": "page_103_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.53755
+        },
+        {
+          "page_number": 136,
+          "chunk_id": "page_136_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.548878
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 117,
+          "chunk_id": "page_117_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 2 of 29 \n \n \nB. Tech.– IV Year II Semester \n \nS. No. \nCategory \nTitle \nL \nT \nP \nCredits \n1 \nInternship / Project \nWork \nFull semester \nInternship & Project \nWork \n0 \n0 \n24 \n12 \n \nNote: Student need to do at least ONE MOOC Course (3 credits out of 160 credits) to meet \nthe mandatory requirement (11th criteria, as per R23 Regulations) \n \nOpen Electives, offered to other department students: \n Open Elective I: Operating Systems / Computer Organization and Architecture \n Open Elective II: Database Management Systems \n Open Elective III: Object Oriented Programming Through Java \n Open Elective IV: Computer Networks / Software Engineering / IOT Based Smart \n Systems/ Quantum Science and Technology",
+          "distance": 0.466434,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_2",
+          "text": "/NPTEL Course \nsuggested by the BoS \n3 \n0 \n0 \n3 \n6 \nOpen Elective – II \n \n3 \n0 \n0 \n3 \n7 \nProfessional Core \nDeep \nLearning \n& \nNatural \nLanguage Processing Lab \n0 \n0 \n3 \n1.5 \n8 \nProfessional Core \nBig Data Analytics Lab \n0 \n0 \n3 \n1.5 \n9 \nSkill \nEnhancement \ncourse \nSoft skills / SWAYAM Plus -\n21st \nCentury \nEmployability \nSkills \n0 \n1 \n2 \n2 \n10 Audit Course \nTechnical Paper \nWriting & IPR \n2 \n0 \n0 \n- \nTotal \n20 \n1 \n8 \n23 \n*Mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation \nMC Student may select from the same minors pool \n3 \n0 \n3 \n4.5 \nMC Minor Course \n(Student may select from the same specialized minors pool) \n3 \n0 \n0 \n3 \nHC Student may select from the same honors pool \n3 \n0 \n0 \n3 \nHC Honors Course ( Student may select from the honors pool) \n3 \n0 \n0 \n3 \n* Under Industry Internship interested students can pursue SWAYAM Plus courses viz., \nHands-on Mas",
+          "distance": 0.506396,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 116,
+          "chunk_id": "page_116_chunk_2",
+          "text": "S \n3 \n0 \n0 \n3 \n5 \nOpen Elective-III \n3 \n0 \n0 \n3 \n6 \nOpen Elective-IV \n3 \n0 \n0 \n3 \n7 \nSkill Enhancement \nCourse \nPrompt \nEngineering \n/ \nSWAYAM Plus - Certificate \nprogram in Prompt Engineering \nand ChatGPT / Data Engg* \n0 \n1 \n2 \n2 \n8 \nAudit Course \nConstitution of India \n2 \n0 \n0 \n- \n9 \nInternship \nEvaluation of Industry \nInternship / Mini Project \n- \n- \n- \n2 \nTotal \n19 \n1 \n02 \n21 \nMC Student may select from the same minor’s pool \n3 \n0 \n0 \n3 \nHC \nStudent may select from the same honors pool \n3 \n0 \n0 \n3 \nHC \nStudent may select from the same honors pool \n3 \n0 \n0 \n3",
+          "distance": 0.524352,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 103,
+          "chunk_id": "page_103_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 56 of 68 \n \n \n \n \n \nSyllabus \nfor \nOpen Electives",
+          "distance": 0.53755,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 136,
+          "chunk_id": "page_136_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 21 of 29",
+          "distance": 0.548878,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0384,
+      "generation_latency_s": 14.4013,
+      "total_latency_s": 14.4397,
+      "answer": "The MOOC requirement mentioned for R23 Regulations after the IV Year II Semester course table is:  \n**\"Student need to do at least ONE MOOC Course (3 credits out of 160 credits)\"**.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 1.0,
+        "matched_relevant_pages": [
+          117
+        ],
+        "unique_retrieved_pages": [
+          117,
+          49,
+          116,
+          103,
+          136
+        ]
+      }
+    },
+    {
+      "id": "Q05",
+      "category": "professional_core",
+      "question": "Which Professional Core subjects are offered in B.Tech II Year I Semester?",
+      "expected_answer": "In II Year I Semester, the Professional Core subjects are Advanced Data Structures Algorithms Analysis (3 credits), Object Oriented Programming Through Java (3 credits), Advanced Data Structures and Algorithms Analysis Lab (1.5 credits), and Object Oriented Programming Through Java Lab (1.5 credits).",
+      "expected_facts": [
+        "Advanced Data Structures Algorithms Analysis (3 credits)",
+        "Object Oriented Programming Through Java (3 credits)",
+        "Advanced Data Structures and Algorithms Analysis Lab (1.5 credits)",
+        "Object Oriented Programming Through Java Lab (1.5 credits)"
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        49,
+        49,
+        144,
+        136,
+        143
+      ],
+      "retrieved_pages": [
+        49,
+        144,
+        136,
+        143
+      ],
+      "unique_page_count": 4,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.396361
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.416136
+        },
+        {
+          "page_number": 144,
+          "chunk_id": "page_144_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.432912
+        },
+        {
+          "page_number": 136,
+          "chunk_id": "page_136_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.442853
+        },
+        {
+          "page_number": 143,
+          "chunk_id": "page_143_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.443438
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_2",
+          "text": "/NPTEL Course \nsuggested by the BoS \n3 \n0 \n0 \n3 \n6 \nOpen Elective – II \n \n3 \n0 \n0 \n3 \n7 \nProfessional Core \nDeep \nLearning \n& \nNatural \nLanguage Processing Lab \n0 \n0 \n3 \n1.5 \n8 \nProfessional Core \nBig Data Analytics Lab \n0 \n0 \n3 \n1.5 \n9 \nSkill \nEnhancement \ncourse \nSoft skills / SWAYAM Plus -\n21st \nCentury \nEmployability \nSkills \n0 \n1 \n2 \n2 \n10 Audit Course \nTechnical Paper \nWriting & IPR \n2 \n0 \n0 \n- \nTotal \n20 \n1 \n8 \n23 \n*Mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation \nMC Student may select from the same minors pool \n3 \n0 \n3 \n4.5 \nMC Minor Course \n(Student may select from the same specialized minors pool) \n3 \n0 \n0 \n3 \nHC Student may select from the same honors pool \n3 \n0 \n0 \n3 \nHC Honors Course ( Student may select from the honors pool) \n3 \n0 \n0 \n3 \n* Under Industry Internship interested students can pursue SWAYAM Plus courses viz., \nHands-on Mas",
+          "distance": 0.396361,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 2 of 68 \n \n \nB. Tech.– III Year II Semester \nS.No.\nCategory \nTitle \nL \nT \nP \nC \n1 \nProfessional Core \nBig Data Analytics \n3 \n0 \n0 \n3 \n2 \nProfessional Core \nDeep Learning \n3 \n0 \n0 \n3 \n3 \nProfessional Core \nNatural Language Processing \n3 \n0 \n0 \n3 \n4 \nProfessional Elective-\nII \n1. Cryptography \n& \nNetwork \nSecurity \n2. Operating Systems \n3. Recommender Systems \n4. Computer Vision \n5. Automata \nTheory \n& \nCompiler Design \n3 \n0 \n0 \n3 \n5 \nProfessional Elective-\nIII \n1. Quantum Computing \n2. NoSQL databases \n3. Cloud Computing \n4. Social Media Analytics \n5. Any \nof \nthe \n12-Week \nSWAYAM /NPTEL Course \nsuggested by the BoS \n3 \n0 \n0 \n3 \n6 \nOpen Elective – II \n \n3 \n0 \n0 \n3 \n7 \nProfessional Core \nDeep \nLearning \n& \nNatural \nLanguage Proc",
+          "distance": 0.416136,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 144,
+          "chunk_id": "page_144_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 29 of 29 \n \n \n \nB.Tech. – IV Year II Semester \n \nS.No. \nCategory \nTitle \nL \nT \nP \nCredits \n1 \nInternship & Project \nWork \nFull semester \nInternship &Project \nWork \n0 \n0 \n24 \n12",
+          "distance": 0.432912,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 136,
+          "chunk_id": "page_136_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 21 of 29",
+          "distance": 0.442853,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 143,
+          "chunk_id": "page_143_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 28 of 29",
+          "distance": 0.443438,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.042,
+      "generation_latency_s": 14.6123,
+      "total_latency_s": 14.6543,
+      "answer": "In the B.Tech III Year I Semester, the following Professional Core subjects are offered:\n\n1. **Big Data Analytics**  \n2. **Deep Learning**  \n3. **Natural Language Processing**\n\nThese subjects are part of the Professional Core category and are structured as 3 credit each.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 0.0,
+        "precision_at_5": 0.0,
+        "reciprocal_rank": 0.0,
+        "matched_relevant_pages": [],
+        "unique_retrieved_pages": [
+          49,
+          144,
+          136,
+          143
+        ]
+      }
+    },
+    {
+      "id": "Q06",
+      "category": "professional_core",
+      "question": "Which normal forms are covered in Unit IV (Schema Refinement / Normalization) of Database Management Systems?",
+      "expected_answer": "Unit IV of Database Management Systems covers 1NF, 2NF, 3NF, Boyce-Codd Normal Form (BCNF), Fourth Normal Form (4NF) with MVD, and Fifth Normal Form (5NF).",
+      "expected_facts": [
+        "1NF, 2NF, and 3NF",
+        "Boyce-Codd normal form (BCNF)",
+        "Fourth normal form (4NF)",
+        "Fifth Normal Form (5NF)"
+      ],
+      "relevant_pages": [
+        10
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        10,
+        108,
+        10,
+        108,
+        10
+      ],
+      "retrieved_pages": [
+        10,
+        108
+      ],
+      "unique_page_count": 2,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 10,
+          "chunk_id": "page_10_chunk_4",
+          "source_type": "semantic",
+          "distance": 0.244831
+        },
+        {
+          "page_number": 108,
+          "chunk_id": "page_108_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.356173
+        },
+        {
+          "page_number": 10,
+          "chunk_id": "page_10_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.43495
+        },
+        {
+          "page_number": 108,
+          "chunk_id": "page_108_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.449883
+        },
+        {
+          "page_number": 10,
+          "chunk_id": "page_10_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.496728
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 10,
+          "chunk_id": "page_10_chunk_4",
+          "text": "UNIT IV: Schema Refinement (Normalization):Purpose of Normalization or schema \nrefinement, concept of functional dependency, normal forms based on functional dependency \nLossless join and dependency preserving decomposition, (1NF, 2NF and 3 NF), concept of \nsurrogate key, Boyce-Codd normal form(BCNF), MVD, Fourth normal form(4NF), Fifth \nNormal Form (5NF). \nL \nT \nP \nC\n3 \n0 \n0 \n3",
+          "distance": 0.244831,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 108,
+          "chunk_id": "page_108_chunk_3",
+          "text": "(Domain, Key constraints, integrity \nconstraints) and their importance. \n \nUNIT III: \nBASIC SQL: Simple Database schema, data types, table definitions (create, alter), different \nDML operations (insert, delete, update). \nSQL: Basic SQL querying (select and project) using where clause, arithmetic & logical \noperations, SQL functions(Date and Time, Numeric, String conversion).Creating tables with \nrelationship, implementation of key and integrity constraints, nested queries, sub queries, \ngrouping, aggregation, ordering, implementation of different types of joins, view(updatable \nand non-updatable), relational set operations. \n \n \nUNIT IV: \nSchema Refinement (Normalization): Purpose of Normalization or schema refinement, \nconcept of functional dependency, normal forms based on functional dependency Lossless \njoin and dependency preserving decomposition, (1NF, 2NF and 3 NF), concept of surr",
+          "distance": 0.356173,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 10,
+          "chunk_id": "page_10_chunk_3",
+          "text": "s of domain, attribute, \ntuple, relation, importance of null values, constraints (Domain, Key constraints, integrity \nconstraints) and their importance, Relational Algebra, Relational Calculus. BASIC \nSQL:Simple Database schema, data types, table definitions (create, alter), different DML \noperations (insert, delete, update). \nUNIT III: SQL:Basic SQL querying (select and project) using where clause, arithmetic & \nlogical operations, SQL functions(Date and Time, Numeric, String conversion).Creating \ntables with relationship, implementation of key and integrity constraints, nested queries, sub \nqueries, grouping, aggregation, ordering, implementation of different types of joins, \nview(updatable and non-updatable), relational set operations. \nUNIT IV: Schema Refinement (Normalization):Purpose of Normalization or schema \nrefinement, concept of functional dependency, normal forms based on fun",
+          "distance": 0.43495,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 108,
+          "chunk_id": "page_108_chunk_2",
+          "text": "racteristics (Database Vs File System), Database Users, \nAdvantages of Database systems, Database applications. Brief introduction of different Data \nModels; Concepts of Schema, Instance and data independence; Three tier schema architecture \nfor data independence; Database system structure, environment, Centralized and Client \nServer architecture for the database. \n \nUNIT II: \nEntity Relationship Model: Introduction, Representation of entities, attributes, entity set, \nrelationship, relationship set, constraints, sub classes, super class, inheritance, specialization, \ngeneralization using ER Diagrams. \nRelational Model: Introduction to relational model, concepts of domain, attribute, tuple, \nrelation, importance of null values, constraints (Domain, Key constraints, integrity \nconstraints) and their importance. \n \nUNIT III: \nBASIC SQL: Simple Database schema, data types, table definitions",
+          "distance": 0.449883,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 10,
+          "chunk_id": "page_10_chunk_2",
+          "text": "dexing techniques and storage techniques \n \nUNIT I:Introduction:Database system, Characteristics (Database Vs File System), Database \nUsers, Advantages of Database systems, Database applications. Brief introduction of \ndifferent Data Models; Concepts of Schema, Instance and data independence; Three tier \nschema architecture for data independence; Database system structure, environment, \nCentralized and Client Server architecture for the database. \nEntity Relationship Model: Introduction, Representation of entities, attributes, entity set, \nrelationship, relationship set, constraints, sub classes, super class, inheritance, specialization, \ngeneralization using ER Diagrams. \nUnit II: Relational Model: Introduction to relational model, concepts of domain, attribute, \ntuple, relation, importance of null values, constraints (Domain, Key constraints, integrity \nconstraints) and their importanc",
+          "distance": 0.496728,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0415,
+      "generation_latency_s": 14.5828,
+      "total_latency_s": 14.6243,
+      "answer": "The PDF context indicates that Unit IV, titled \"Schema Refinement (Normalization)\", covers the following normal forms:\n\n- **1NF (First Normal Form)**  \n- **2NF (Second Normal Form)**  \n- **3NF (Third Normal Form)**  \n\nThese are the normal forms based on **functional dependency** discussed in the context of schema refinement.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 1.0,
+        "matched_relevant_pages": [
+          10
+        ],
+        "unique_retrieved_pages": [
+          10,
+          108
+        ]
+      }
+    },
+    {
+      "id": "Q07",
+      "category": "artificial_intelligence",
+      "question": "Which search algorithms and game-playing techniques are covered in Unit II of Artificial Intelligence?",
+      "expected_answer": "Unit II covers uninformed search strategies (Breadth first search, Depth first search), heuristic search (Hill climbing, A*, AO* algorithms, problem reduction), and adversarial search/game playing (mini-max algorithm, Alpha-Beta pruning, evaluation functions).",
+      "expected_facts": [
+        "Breadth first search and depth first search",
+        "Hill climbing, A*, and AO* algorithms",
+        "Mini-max algorithm and Alpha-Beta pruning",
+        "Evaluation functions"
+      ],
+      "relevant_pages": [
+        31
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        31,
+        32,
+        31,
+        133,
+        32
+      ],
+      "retrieved_pages": [
+        31,
+        32,
+        133
+      ],
+      "unique_page_count": 3,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 31,
+          "chunk_id": "page_31_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.333369
+        },
+        {
+          "page_number": 32,
+          "chunk_id": "page_32_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.455154
+        },
+        {
+          "page_number": 31,
+          "chunk_id": "page_31_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.479386
+        },
+        {
+          "page_number": 133,
+          "chunk_id": "page_133_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.501159
+        },
+        {
+          "page_number": 32,
+          "chunk_id": "page_32_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.522971
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 31,
+          "chunk_id": "page_31_chunk_2",
+          "text": "cations of AI, namely game playing, theorem proving, and \nmachine learning. \n5. To learn different knowledge representation techniques \n UNIT – I: Introduction: AI problems, foundation of AI and history of AI intelligent agents: \nAgents and Environments, the concept of rationality, the nature of environments, structure of \nagents, problem solving agents, problem formulation. \nUNIT – II: Searching- Searching for solutions, uniformed search strategies – Breadth first \nsearch, depth first Search. Search with partial information (Heuristic search) Hill climbing, \nA* ,AO* Algorithms, Problem reduction, Game Playing-Adversial search, Games, mini-max \nalgorithm, optimal decisions in multiplayer games, Problem in Game playing, Alpha-Beta \npruning, Evaluation functions \nUNIT – III: Representation of Knowledge: Knowledge representation issues, predicate \nlogic- logic programming, semantic nets- fr",
+          "distance": 0.333369,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 32,
+          "chunk_id": "page_32_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \nKAKINADA – 533 003, Andhra Pradesh, India \n B.TECH (ARTIFICIAL INTELLIGENCE & DATA SCIENCE) \n(R23-IInd YEAR COURSE STRUCTURE & SYLLABUS) \n \nTextbooks: \n1. S. Russel and P. Norvig, “Artificial Intelligence – A Modern Approach”, \nSecondEdition, Pearson Education. \n2. Kevin Night and Elaine Rich, Nair B., “Artificial Intelligence (SIE)”, Mc Graw Hill \nReference Books: \n1. David Poole, Alan Mackworth, Randy Goebel,”Computational Intelligence: a logical \napproach”, Oxford University Press. \n2. G. Luger, “Artificial Intelligence: Structures and Strategies for complex \nproblemsolving”, Fourth Edition, Pearson Education. \n3. J. Nilsson, “Artificial Intelligence: A new Synthesis”, Elsevier Publishers. \n4. Artificial Intelligence, SarojKaushik, CENGAGE Learning. \nOnline Learning Resources: \n1. https://ai.google/ \n2. https://swayam.gov.in/nd1_noc1",
+          "distance": 0.455154,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 31,
+          "chunk_id": "page_31_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \nKAKINADA – 533 003, Andhra Pradesh, India \n B.TECH (ARTIFICIAL INTELLIGENCE & DATA SCIENCE) \n(R23-IInd YEAR COURSE STRUCTURE & SYLLABUS) \nII Year II Semester \n ARTIFICIAL INTELLIGENCE \nPre-requisite: \n1. Knowledge in Computer Programming. \n2. A course on “Mathematical Foundations of Computer Science”. \n3. Background in linear algebra, data structures and algorithms, and probability. \n \n \nCourse Objectives: \n1. The student should be made to study the concepts of Artificial Intelligence. \n2. The student should be made to learn the methods of solving problems using Artificial \nIntelligence. \n3. The student should be made to introduce the concepts of Expert Systems. \n4. To understand the applications of AI, namely game playing, theorem proving, and \nmachine learning. \n5. To learn different knowledge representation techniques \n UNIT – I: Int",
+          "distance": 0.479386,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 133,
+          "chunk_id": "page_133_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 18 of 29 \n \n \n \nCourse Objective: \n● To provide the fundamentals of Reinforcement learning. \n \nCourse Outcomes: \n1. Enumerate the elements of Reinforcement Learning \n2. Solve then-armed Bandit problem \n3. Compare different Finite Markov Decision Process \n4. Discuss about Monte Carlo Methods in solving real world problems \n5. List the Applications and Case Studies of Reinforcement Learning \n \n \nUNIT-I: The Reinforcement Learning Problem: Reinforcement Learning, Examples, \nElements of Reinforcement Learning, Limitations and Scope, An Extended Example: Tic-Tac-\nToe, Summary, History of Reinforcement Learning. \n \nUNIT-II: Multi-arm Bandits: An n-Armed Bandit Problem, Action-Value Methods, \nIncremental Implementation, tracking a Nonstation",
+          "distance": 0.501159,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 32,
+          "chunk_id": "page_32_chunk_2",
+          "text": "rs. \n4. Artificial Intelligence, SarojKaushik, CENGAGE Learning. \nOnline Learning Resources: \n1. https://ai.google/ \n2. https://swayam.gov.in/nd1_noc19_me71/preview",
+          "distance": 0.522971,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0194,
+      "generation_latency_s": 18.9303,
+      "total_latency_s": 18.9497,
+      "answer": "The search algorithms and game-playing techniques covered in Unit II of Artificial Intelligence are:\n\n1. **Breadth-First Search (BFS)**  \n2. **Depth-First Search (DFS)**  \n3. **Heuristic Search** (including Hill Climbing and A* algorithms)  \n4. **Adversarial Search** (including Mini-Max algorithm and Alpha-Beta pruning)  \n5. **Game Playing** (including evaluation functions and strategies)  \n\nThese algorithms and techniques are discussed in the context of problem-solving and game-playing in the course.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 1.0,
+        "matched_relevant_pages": [
+          31
+        ],
+        "unique_retrieved_pages": [
+          31,
+          32,
+          133
+        ]
+      }
+    },
+    {
+      "id": "Q08",
+      "category": "artificial_intelligence",
+      "question": "What are the prerequisites and typical expert systems listed in the Artificial Intelligence syllabus?",
+      "expected_answer": "Prerequisites are knowledge in Computer Programming, a course on Mathematical Foundations of Computer Science, and background in linear algebra, data structures and algorithms, and probability. The typical expert systems listed in Unit V are MYCIN, DART, and XCON.",
+      "expected_facts": [
+        "Knowledge in Computer Programming",
+        "Mathematical Foundations of Computer Science",
+        "Background in linear algebra, data structures and algorithms, and probability",
+        "Typical expert systems: MYCIN, DART, and XCON"
+      ],
+      "relevant_pages": [
+        31
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        31,
+        132,
+        131,
+        31,
+        31
+      ],
+      "retrieved_pages": [
+        31,
+        132,
+        131
+      ],
+      "unique_page_count": 3,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 31,
+          "chunk_id": "page_31_chunk_4",
+          "source_type": "semantic",
+          "distance": 0.357677
+        },
+        {
+          "page_number": 132,
+          "chunk_id": "page_132_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.388603
+        },
+        {
+          "page_number": 131,
+          "chunk_id": "page_131_chunk_4",
+          "source_type": "semantic",
+          "distance": 0.428413
+        },
+        {
+          "page_number": 31,
+          "chunk_id": "page_31_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.442718
+        },
+        {
+          "page_number": 31,
+          "chunk_id": "page_31_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.443109
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 31,
+          "chunk_id": "page_31_chunk_4",
+          "text": "cture of expert systems, Roles of expert systems – \nKnowledge Acquisition Meta knowledge Heuristics. Typical expert systems – MYCIN, \nDART, XCON: Expert systems shells. \nL \nT \nP \nC \n3 \n0 \n0 \n3",
+          "distance": 0.357677,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 132,
+          "chunk_id": "page_132_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 17 of 29 \n \n \nText Books: \n1. Daniel J. Power, Decision Support Systems: Concepts and Resources for Managers, \nIllustrated Edition, Praeger. \n2. I. Gupta and G. Nagpal, Artificial Intelligence and Expert Systems, Mercury Learning \n& Information, 2020 \n \nReference Books: \n1. J. Giarratano and G. Riley, \"Expert Systems -- Principles and Programming\". 4th \nEdition, PWS Publishing Company, 2004. \n2. Durkin, J., Expert systems Design and Development, Macmillan, 1994 Elias M. Awad, \nBuilding Expert Systems, West Publishing Company, 1996",
+          "distance": 0.388603,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 131,
+          "chunk_id": "page_131_chunk_4",
+          "text": "Systems, Architecture and \nComponents of Expert Systems, Persons Who Interact with Expert Systems, Advantages and \nDisadvantages of Expert Systems, Expert Systems Development Life Cycle, Error Sources on \nExpert System Development \n \nUNIT V: Fuzzy Expert Systems: Fuzzy Rule, Fuzzy Reasoning, Need of Fuzzy Expert \nSystems, Operations on Fuzzy Expert Systems, Fuzzy Inference Systems, Fuzzy Inference \nProcess, Types of Fuzzy Expert Systems, Fuzzy Controller. \n \nIV B. Tech I Semester \nEXPERT SYSTEMS \nL \nT \nP \nC \n3 \n0 \n0 \n3",
+          "distance": 0.428413,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 31,
+          "chunk_id": "page_31_chunk_3",
+          "text": "Evaluation functions \nUNIT – III: Representation of Knowledge: Knowledge representation issues, predicate \nlogic- logic programming, semantic nets- frames and inheritance, constraint propagation, \nrepresenting knowledge using rules, rules based deduction systems. Reasoning under \nuncertainty, review of probability, Bayes’ probabilistic interferences and dempstershafer \ntheory. \nUNIT – IV: Logic concepts: First order logic. Inference in first order logic, propositional vs. \nfirst order inference, unification & lifts forward chaining, Backward chaining, Resolution, \nLearning from observation Inductive learning, Decision trees, Explanation based learning, \nStatistical Learning methods, Reinforcement Learning. \nUNIT – V: Expert Systems: Architecture of expert systems, Roles of expert systems – \nKnowledge Acquisition Meta knowledge Heuristics. Typical expert systems – MYCIN, \nDART, XCON: Expe",
+          "distance": 0.442718,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 31,
+          "chunk_id": "page_31_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \nKAKINADA – 533 003, Andhra Pradesh, India \n B.TECH (ARTIFICIAL INTELLIGENCE & DATA SCIENCE) \n(R23-IInd YEAR COURSE STRUCTURE & SYLLABUS) \nII Year II Semester \n ARTIFICIAL INTELLIGENCE \nPre-requisite: \n1. Knowledge in Computer Programming. \n2. A course on “Mathematical Foundations of Computer Science”. \n3. Background in linear algebra, data structures and algorithms, and probability. \n \n \nCourse Objectives: \n1. The student should be made to study the concepts of Artificial Intelligence. \n2. The student should be made to learn the methods of solving problems using Artificial \nIntelligence. \n3. The student should be made to introduce the concepts of Expert Systems. \n4. To understand the applications of AI, namely game playing, theorem proving, and \nmachine learning. \n5. To learn different knowledge representation techniques \n UNIT – I: Int",
+          "distance": 0.443109,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0347,
+      "generation_latency_s": 17.6514,
+      "total_latency_s": 17.6861,
+      "answer": "The prerequisites for the **Artificial Intelligence (AI)** syllabus at the **II Year II Semester** are:\n\n1. Knowledge in **Computer Programming**.\n2. A course on **\"Mathematical Foundations of Computer Science\"**.\n3. Background in **linear algebra**, **data structures and algorithms**, and **probability**.\n\nThe **typical expert systems** listed in the AI syllabus include:\n\n- **MYCIN**  \n- **DART**  \n- **XCON**\n\nThese systems are examples of **expert systems**, which are a type of **knowledge-based system** that mimics human reasoning processes.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 1.0,
+        "matched_relevant_pages": [
+          31
+        ],
+        "unique_retrieved_pages": [
+          31,
+          132,
+          131
+        ]
+      }
+    },
+    {
+      "id": "Q09",
+      "category": "introduction_to_data_science",
+      "question": "Which graph database, query language, and Python libraries are taught in Unit IV of Introduction to Data Science?",
+      "expected_answer": "Unit IV introduces Neo4j for graph databases, the Cypher graph query language, and Python libraries nltk and SQLite for text mining and analytics, along with a case study on classifying Reddit posts.",
+      "expected_facts": [
+        "Neo4j graph database",
+        "Cypher query language",
+        "nltk and SQLite Python libraries",
+        "Case study on classifying Reddit posts"
+      ],
+      "relevant_pages": [
+        33
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        92,
+        23,
+        41,
+        34,
+        69
+      ],
+      "retrieved_pages": [
+        92,
+        23,
+        41,
+        34,
+        69
+      ],
+      "unique_page_count": 5,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 92,
+          "chunk_id": "page_92_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.38121
+        },
+        {
+          "page_number": 23,
+          "chunk_id": "page_23_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.423568
+        },
+        {
+          "page_number": 41,
+          "chunk_id": "page_41_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.430233
+        },
+        {
+          "page_number": 34,
+          "chunk_id": "page_34_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.455917
+        },
+        {
+          "page_number": 69,
+          "chunk_id": "page_69_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.473276
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 92,
+          "chunk_id": "page_92_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 45 of 68 \n \n \n \ndevelopment tools and programming languages, Graph Databases, Graph Database. \nFeatures, Consistency, Transactions, Availability, Query Features, Scaling, Suitable Use \nCases. \n \nTEXT BOOKS: \n1. Sadalage,P.&Fowler,NoSQLDistilled:ABriefGuidetotheEmergingWorldof \nPolyglotPersistence, Wiley Publications,1st Edition,2019. \nWEB REFERENCES: \n1. https://www.ibm.com/cloud/learn/nosql-databases \n2. https://www.coursera.org/lecture/nosql-databases/introduction-to-nosql-VdRNp \n3. https://www.geeksforgeeks.org/introduction-to-nosql/ \n4. https://www.javatpoint.com/nosql-databa",
+          "distance": 0.38121,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 23,
+          "chunk_id": "page_23_chunk_3",
+          "text": "in matplotlib \n \nReference Books: \n1. \nGowrishankar S, Veena A., Introduction to Python Programming, CRC Press. \n2. \nPython Programming, S Sridhar, J Indumathi, V M Hariharan, 2ndEdition, Pearson, \n2024 \n3. \nIntroduction to Programming Using Python, Y. Daniel Liang, Pearson. \n \nOnline Learning Resources/Virtual Labs: \n1. https://www.coursera.org/learn/python-for-applied-data-science-ai \n2. https://www.coursera.org/learn/python?specialization=python#syllabus",
+          "distance": 0.423568,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 41,
+          "chunk_id": "page_41_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \nKAKINADA – 533 003, Andhra Pradesh, India \n B.TECH (ARTIFICIAL INTELLIGENCE & DATA SCIENCE) \n(R23-IInd YEAR COURSE STRUCTURE & SYLLABUS) \n4. https://www.analyticsvidhya.com/blog/2016/07/practical-guide-data-preprocessing-\npython-scikit-learn/ \n5. https://www.analyticsvidhya.com/blog/2020/02/beginner-guide-matplotlib-data-\nvisualization-exploration-python/6. \n6. https://www.nltk.org/book/ch01.html",
+          "distance": 0.430233,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 34,
+          "chunk_id": "page_34_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \nKAKINADA – 533 003, Andhra Pradesh, India \n B.TECH (ARTIFICIAL INTELLIGENCE & DATA SCIENCE) \n(R23-IInd YEAR COURSE STRUCTURE & SYLLABUS) \n1) Davy Cielen, Arno D.B.Meysman, and Mohamed Ali, “Introducing to Data Science \nusing Python tools”, Manning Publications Co, Dreamtech press, 2016 \n2) Prateek Gupta, “Data Science with Jupyter” BPB publishers, 2019 for basics \n \nReference Books: \n1) Joel Grus, “Data Science From Scratch”, OReilly, 2019 \n2) Doing Data Science: Straight Talk From The Frontline, 1 st Edition, Cathy O’Neil \nand Rachel Schutt, O’Reilly, 2013",
+          "distance": 0.455917,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 69,
+          "chunk_id": "page_69_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 22 of 68 \n \n \nWeb References: \n1. https://www.analyticsvidhya.com/blog/2015/07/guide-data-visualization-r/ \n2. https://www.geeksforgeeks.org/data-visualization-in-r/",
+          "distance": 0.473276,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.5014,
+      "generation_latency_s": 23.2075,
+      "total_latency_s": 23.7089,
+      "answer": "Based on the PDF context, in **Unit IV of Introduction to Data Science**, the following are taught:\n\n- **Graph Database**: Graph databases are introduced as part of the course, with features such as **Features, Consistency, Transactions, Availability, Query Features, Scaling, and Suitable Use Cases**.\n\n- **Query Language**: The course covers **Graph Query Language (GQL)**, which is used to query graph databases.\n\n- **Python Libraries**: The course teaches **Matplotlib** for data visualization, as mentioned in the context:\n\n  - \"in matplotlib\" (referenced in PDF Page 23).\n\nThus, the graph database taught in Unit IV is **Graph databases**, the query language is **Graph Query Language (GQL)**, and the Python library is **Matplotlib**.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 0.0,
+        "precision_at_5": 0.0,
+        "reciprocal_rank": 0.0,
+        "matched_relevant_pages": [],
+        "unique_retrieved_pages": [
+          92,
+          23,
+          41,
+          34,
+          69
+        ]
+      }
+    },
+    {
+      "id": "Q10",
+      "category": "introduction_to_data_science",
+      "question": "What key principles, framework, and case studies are covered in Unit III (NoSQL movement for handling Bigdata) of Introduction to Data Science?",
+      "expected_answer": "Unit III covers distributed data storage and processing with the Hadoop framework, the ACID principle of relational databases, the CAP theorem, the BASE principle and types of NoSQL databases, and case studies on risk assessment for loan sanctioning and disease diagnosis and profiling.",
+      "expected_facts": [
+        "Hadoop framework",
+        "ACID principle of relational databases",
+        "CAP theorem and BASE principle of NoSQL databases",
+        "Case studies on loan sanctioning risk assessment and disease diagnosis and profiling"
+      ],
+      "relevant_pages": [
+        33
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        33,
+        91,
+        91,
+        92,
+        91
+      ],
+      "retrieved_pages": [
+        33,
+        91,
+        92
+      ],
+      "unique_page_count": 3,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 33,
+          "chunk_id": "page_33_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.333906
+        },
+        {
+          "page_number": 91,
+          "chunk_id": "page_91_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.409612
+        },
+        {
+          "page_number": 91,
+          "chunk_id": "page_91_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.421598
+        },
+        {
+          "page_number": 92,
+          "chunk_id": "page_92_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.425408
+        },
+        {
+          "page_number": 91,
+          "chunk_id": "page_91_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.428254
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 33,
+          "chunk_id": "page_33_chunk_3",
+          "text": "stems \nUNIT III: NoSQL movement for handling Bigdata: Distributing data storage and \nprocessing with Hadoop framework, case study on risk assessment for loan sanctioning, \nACID principle of relational databases, CAP theorem, base principle of NoSQL databases, \ntypes of NoSQL databases, case study on disease diagnosis and profiling \nUNIT IV: Tools and Applications of Data Science: Introducing Neo4jfor dealing with \ngraph databases, graph query language Cypher, Applications graph databases, Python \nlibraries like nltk and SQLite for handling Text mining and analytics, case study on \nclassifying Reddit posts \nUNIT V: Data Visualization and Prototype Application Development: Data Visualization \noptions, Crossfilter, the JavaScript MapReduce library, Creating an interactive dashboard \nwith dc.js, Dashboard development tools. \nApplying the Data Science process for real world problem solving sc",
+          "distance": 0.333906,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 91,
+          "chunk_id": "page_91_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 44 of 68 \n \n \n \nCourse Outcomes: At the end of the Course the student will be able to \nCO1: Explain and compare different types of NoSQL Databases \nCO2: Compare and contrast RDBMS with different NoSQL databases. \nCO3: Demonstrate the detailed architecture and performance tune of Document-oriented \nNoSQL databases. \nCO4 : Explain performance tune of Key-Value Pair NoSQL databases. \nCO5: Apply NoSQL development tools on different types of NoSQL Databases. \n \nUNIT-I: Overview and History of NoSQL Databases. Definition of the Four Types of \nNoSQL Database, The Value of Relational Databases, Getting at Persistent Data, \nConcurrency, Integration, Impedance Mismatch, Application and Integration Databases, \nAttack of the Clusters, The",
+          "distance": 0.409612,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 91,
+          "chunk_id": "page_91_chunk_2",
+          "text": "abases, Getting at Persistent Data, \nConcurrency, Integration, Impedance Mismatch, Application and Integration Databases, \nAttack of the Clusters, The Emergence of NoSQL, Key Points. \n \nUNIT-II: Comparison of relational databases to new NoSQL stores, MongoDB, Cassandra, \nHBASE, Neo4j use and deployment, Application, RDBMS approach, Challenges NoSQL \napproach, Key-Value and Document Data Models, Column-Family Stores, Aggregate-\nOriented Databases. Replication and sharding, Map Reduce on databases. Distribution \nModels, Single Server, Sharding, Master-Slave Replication, Peer-to-Peer Replication, \nCombining Sharding and Replication. \nUNIT-III: NoSQL Key/Value databases using MongoDB, Document Databases, Document \noriented Database Features, Consistency, Transactions, Availability, Query Features, Scaling, \nSuitable Use Cases, Event Logging, Content Management Systems, Blogging Platforms, We",
+          "distance": 0.421598,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 92,
+          "chunk_id": "page_92_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 45 of 68 \n \n \n \ndevelopment tools and programming languages, Graph Databases, Graph Database. \nFeatures, Consistency, Transactions, Availability, Query Features, Scaling, Suitable Use \nCases. \n \nTEXT BOOKS: \n1. Sadalage,P.&Fowler,NoSQLDistilled:ABriefGuidetotheEmergingWorldof \nPolyglotPersistence, Wiley Publications,1st Edition,2019. \nWEB REFERENCES: \n1. https://www.ibm.com/cloud/learn/nosql-databases \n2. https://www.coursera.org/lecture/nosql-databases/introduction-to-nosql-VdRNp \n3. https://www.geeksforgeeks.org/introduction-to-nosql/ \n4. https://www.javatpoint.com/nosql-databa",
+          "distance": 0.425408,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 91,
+          "chunk_id": "page_91_chunk_3",
+          "text": "nsistency, Transactions, Availability, Query Features, Scaling, \nSuitable Use Cases, Event Logging, Content Management Systems, Blogging Platforms, Web \nAnalytics or Real-Time Analytics, E-Commerce Applications, Complex Transactions \nSpanning Different Operations, Queries against Varying Aggregate Structure. \n \nUNIT-IV: Column-oriented NoSQL databases using Apache HBASE, Column-oriented \nNoSQL databases using Apache Cassandra, Architecture of HBASE, Column-Family Data \nStore Features, Consistency, Transactions, Availability, Query Features, Scaling, Suitable \nUse Cases, Event Logging, Content Management Systems, Blogging Platforms, Counters, \nExpiring Usage. \n \nUNIT-V: NoSQL Key/Value databases using Riak, Key-Value Databases, Key-Value \nStore, Key-Value Store Features, Consistency, Transactions, Query Features, Structure of \nData, Scaling, Suitable Use Cases, Storing Session Information",
+          "distance": 0.428254,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0656,
+      "generation_latency_s": 27.7316,
+      "total_latency_s": 27.7972,
+      "answer": "In **Unit III: NoSQL movement for handling Bigdata**, the following key principles, framework, and case studies are covered:\n\n### Key Principles:\n- **ACID principle of relational databases**: This principle is discussed as a foundation for understanding relational databases, which is relevant in the context of comparing RDBMS with NoSQL databases.\n- **CAP theorem**: This is introduced as a fundamental concept in distributed systems, particularly in the context of NoSQL databases.\n- **Base principle of NoSQL databases**: This principle is explained as a key aspect of NoSQL databases, emphasizing their flexibility and scalability.\n\n### Framework:\n- **Hadoop framework**: The unit discusses the use of Hadoop for distributing data storage and processing, which is a key component of the NoSQL movement for handling big data.\n\n### Case Studies:\n- **Risk assessment for loan sanctioning**: A case study is presented to illustrate the application of NoSQL databases in real-world scenarios.\n- **Disease diagnosis and profiling**: Another case study is included to demonstrate how NoSQL databases can be applied in healthcare contexts.\n\nThese elements are covered in **Unit III** of the course structure as described in the PDF context.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 1.0,
+        "matched_relevant_pages": [
+          33
+        ],
+        "unique_retrieved_pages": [
+          33,
+          91,
+          92
+        ]
+      }
+    },
+    {
+      "id": "Q11",
+      "category": "statistics_and_data_science",
+      "question": "Which probability distributions and hypothesis testing topics are covered in Units I and II of Statistical Methods for Data Science?",
+      "expected_answer": "Unit I covers discrete probability distributions (binomial, Poisson) and continuous distributions (Normal, exponential). Unit II covers parametric estimation, parametric confidence intervals, choosing a statistic, hypothesis testing, the T-test, applications to hypothesis tests, and pairwise comparisons.",
+      "expected_facts": [
+        "Discrete distributions: binomial, Poisson",
+        "Continuous distributions: Normal, exponential",
+        "Parametric estimation and parametric confidence intervals",
+        "T-test and pairwise comparisons"
+      ],
+      "relevant_pages": [
+        29
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        29,
+        29,
+        63,
+        63,
+        53
+      ],
+      "retrieved_pages": [
+        29,
+        63,
+        53
+      ],
+      "unique_page_count": 3,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 29,
+          "chunk_id": "page_29_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.521757
+        },
+        {
+          "page_number": 29,
+          "chunk_id": "page_29_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.531264
+        },
+        {
+          "page_number": 63,
+          "chunk_id": "page_63_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.545945
+        },
+        {
+          "page_number": 63,
+          "chunk_id": "page_63_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.602824
+        },
+        {
+          "page_number": 53,
+          "chunk_id": "page_53_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.615692
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 29,
+          "chunk_id": "page_29_chunk_2",
+          "text": "a in various fields \n5. Understanding the classification using Logistic Regression \n UNIT – I : Data Visualization and Distributions \nData Visualization Techniques: Introduction to Statistical methods- Exploratory Data \nAnalysis- Charts (Line, Pie, Bar); Plots (Bubble, Scatter); Maps (Heat, Dot Distribution); \nDiagrams (Trees and Matrices)-Principal Components Analysis \n Introduction to Data Distributions - Probability Distributions – discrete (binomial, Poisson), \nContinuous Distributions (Normal, exponential). \n UNIT – II : Hypothesis Testing \nIntroduction to ParametricEstimation-Parametric Confidence Intervals \n Choosing a Statistic - Hypothesis Testing - Parametric test: the T-test - Applications to \nHypothesis Tests-Pairwise comparisons. \nUNIT- III : Linear Regression and Multiple Regression \nRegression: Linear Regression, Curvilinear Regression: Exponential Regression- Polynomial",
+          "distance": 0.521757,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 29,
+          "chunk_id": "page_29_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \nKAKINADA – 533 003, Andhra Pradesh, India \n B.TECH (ARTIFICIAL INTELLIGENCE & DATA SCIENCE) \n(R23-IInd YEAR COURSE STRUCTURE & SYLLABUS) \n \nII Year II Semester \n \nSTATISTICAL METHODS FOR DATA SCIENCE \nPre-requisite: \n \nCourse Objectives: This course aims at providing knowledge on basic concepts of Statistics, \nEstimation and testing of hypotheses for large and small samples. \nCourse Outcomes: Student will be able to \n1. Analyze data and draw conclusion about collection of data and fitting of distributions \n2. Analyzing the testing of hypothesis for Large and Small samples. \n3. Develop skills in problem solving of the regression analysis \n4. Understanding the significance of Time Series data in various fields \n5. Understanding the classification using Logistic Regression \n UNIT – I : Data Visualization and Distributions \nData Visualizati",
+          "distance": 0.531264,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 63,
+          "chunk_id": "page_63_chunk_2",
+          "text": "ifferent Missing Data handling techniques \na)NaN values in mathematical Operations b) Filling in missing data \nc) Forward and Backward filling of missing values d) Filling with index values \ne) Interpolation of missing values \n3. Apply different data transformation techniques \na) Renaming axis indexes \n \n \nb )Discretization and Binning \nc) Permutation and Random Sampling \nd) Dummy variables \n \nUNIT-IV: Descriptive Statistics: Distribution function, Measures of central tendency, \nMeasures of dispersion, Types of kurtosis, Calculating percentiles, Quartiles, Grouping \nDatasets, Correlation, Understanding univariate, bivariate, multivariate analysis, Time Series \nAnalysis \n \nSample Experiments: \n1. Study the following Distribution Techniques on a sample data \na) Uniform Distribution \n \n \nb) Normal Distribution \nc) Gamma Distribution \n \n \nd) Exponential Distribution \ne) Poisson Distribution",
+          "distance": 0.545945,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 63,
+          "chunk_id": "page_63_chunk_3",
+          "text": "n a sample data \na) Uniform Distribution \n \n \nb) Normal Distribution \nc) Gamma Distribution \n \n \nd) Exponential Distribution \ne) Poisson Distribution \n \n \nf) Binomial Distribution \n2. Perform Data Cleaning on a sample dataset. \n3. Compute measure of Central Tendency on a sample dataset \na) Mean \n \n \nb) Median \n \n c) Mode \n4. Explore Measures of Dispersion on a sample dataset \na) Variance b) Standard Deviation c) Skewness d) Kurtosis \n5. a) Calculating percentiles on sample dataset \nb) Calculate Inter Quartile Range(IQR) and Visualize using Box Plots \n6. Perform the following analysis on automobile dataset. \na) Bivariate analysis b) Multivariate analysis \n7. Perform Time Series Analysis on Open Power systems dataset \n \nUNIT-V: Model Development and Evaluation: Unified machine learning workflow, Data \npre-processing, Data preparation, Training sets and corpus creation, Model creation and",
+          "distance": 0.602824,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 53,
+          "chunk_id": "page_53_chunk_3",
+          "text": "and Regression. \nThe Bayes Classifier: Introduction to the Bayes Classifier, Bayes’ Rule and Inference, The \nBayes Classifier and its Optimality, Multi-Class Classification | Class Conditional \nIndependence and Naive Bayes Classifier (NBC) \nUNIT-IV: Linear Discriminants for Machine Learning: Introduction to Linear \nDiscriminants, Linear Discriminants for Classification, Perceptron Classifier, Perceptron \nLearning Algorithm, Support Vector Machines, Linearly Non-Separable Case, Non-linear \nSVM, Kernel Trick, Logistic Regression, Linear Regression, Multi-Layer Perceptrons \n(MLPs), Back propagation for Training an MLP. \nUNIT-V: Clustering : Introduction to Clustering, Partitioning of Data, Matrix Factorization | \nClustering of Patterns, Divisive Clustering, Agglomerative Clustering, Partitional Clustering, \nK-Means Clustering, Soft Partitioning, Soft Clustering, Fuzzy C-Means Clustering, R",
+          "distance": 0.615692,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0373,
+      "generation_latency_s": 31.7323,
+      "total_latency_s": 31.7696,
+      "answer": "Based on the provided PDF context, the following probability distributions and hypothesis testing topics are covered in Units I and II of *Statistical Methods for Data Science*:\n\n### **Unit I: Data Visualization and Distributions**\n- **Probability Distributions**:  \n  - Introduction to **Probability Distributions** – discrete (binomial, Poisson) and continuous (Normal, exponential).  \n\n- **Hypothesis Testing Topics**:  \n  - **Parametric Estimation**  \n  - **Parametric Confidence Intervals**  \n  - **Hypothesis Testing**  \n  - **T-test** (applications to hypothesis tests)  \n  - **Pairwise comparisons**\n\n### **Unit II: Hypothesis Testing**\n- **Probability Distributions**:  \n  - **Probability Distributions** – discrete (binomial, Poisson) and continuous (Normal, exponential).  \n\n- **Hypothesis Testing Topics**:  \n  - **Parametric Estimation**  \n  - **Parametric Confidence Intervals**  \n  - **Choosing a Statistic**  \n  - **Hypothesis Testing**  \n  - **T-test** (applications to hypothesis tests)  \n  - **Pairwise comparisons**\n\n### Summary:\n- **Unit I** covers **Probability Distributions** (discrete and continuous) and **Hypothesis Testing** (parametric methods like T-test and pairwise comparisons).\n- **Unit II** also covers **Probability Distributions** (same as Unit I) and **Hypothesis Testing** (same as Unit I).",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 1.0,
+        "matched_relevant_pages": [
+          29
+        ],
+        "unique_retrieved_pages": [
+          29,
+          63,
+          53
+        ]
+      }
+    },
+    {
+      "id": "Q12",
+      "category": "machine_learning",
+      "question": "What are the three course objectives of Principles of Machine Learning?",
+      "expected_answer": "The objectives are to: (1) define machine learning and its different types (supervised and unsupervised) and understand their applications; (2) apply supervised learning algorithms including decision trees and k-nearest neighbours (k-NN); and (3) implement unsupervised learning techniques such as K-means clustering.",
+      "expected_facts": [
+        "Define machine learning and supervised/unsupervised types",
+        "Apply supervised learning including decision trees and k-NN",
+        "Implement unsupervised learning such as K-means clustering"
+      ],
+      "relevant_pages": [
+        53
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        53,
+        53,
+        129,
+        32,
+        54
+      ],
+      "retrieved_pages": [
+        53,
+        129,
+        32,
+        54
+      ],
+      "unique_page_count": 4,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 53,
+          "chunk_id": "page_53_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.498429
+        },
+        {
+          "page_number": 53,
+          "chunk_id": "page_53_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.50355
+        },
+        {
+          "page_number": 129,
+          "chunk_id": "page_129_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.510725
+        },
+        {
+          "page_number": 32,
+          "chunk_id": "page_32_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.51995
+        },
+        {
+          "page_number": 54,
+          "chunk_id": "page_54_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.542638
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 53,
+          "chunk_id": "page_53_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 6 of 68 \n \n \n \n \nCourse Objectives: \nThe objectives of the course is to \n Define machine learning and its different types (supervised and unsupervised) and \nunderstand their applications. \n Apply supervised learning algorithms including decision trees and k-nearest \nneighbours (k-NN). \n Implement unsupervised learning techniques, such as K-means clustering. \nUNIT-I: Introduction to Machine Learning: Evolution of Machine Learning, Paradigms \nfor ML, Learning by Rote, Learning by Induction, Reinforcement Learning, Types of Data, \nMatching, Stages in Machine Learning, Data Acquisition, Feature Engineering, Data \nRepresentation, Model Selection, Model Learning, Model Evaluation, Model Prediction, \nSearch and Learning, Data Sets",
+          "distance": 0.498429,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 53,
+          "chunk_id": "page_53_chunk_3",
+          "text": "and Regression. \nThe Bayes Classifier: Introduction to the Bayes Classifier, Bayes’ Rule and Inference, The \nBayes Classifier and its Optimality, Multi-Class Classification | Class Conditional \nIndependence and Naive Bayes Classifier (NBC) \nUNIT-IV: Linear Discriminants for Machine Learning: Introduction to Linear \nDiscriminants, Linear Discriminants for Classification, Perceptron Classifier, Perceptron \nLearning Algorithm, Support Vector Machines, Linearly Non-Separable Case, Non-linear \nSVM, Kernel Trick, Logistic Regression, Linear Regression, Multi-Layer Perceptrons \n(MLPs), Back propagation for Training an MLP. \nUNIT-V: Clustering : Introduction to Clustering, Partitioning of Data, Matrix Factorization | \nClustering of Patterns, Divisive Clustering, Agglomerative Clustering, Partitional Clustering, \nK-Means Clustering, Soft Partitioning, Soft Clustering, Fuzzy C-Means Clustering, R",
+          "distance": 0.50355,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 129,
+          "chunk_id": "page_129_chunk_3",
+          "text": "d Deep Learning Models. \n \nUNIT IV: Evaluation of XAI Methods: Quantitative metrics for interpretability, Human-\ncentric evaluation methods, Ethical and Societal Implications of XAIB, is and fairness in \ninterpretable AI, Trust and accountability in AI systems, Regulatory considerations. \n \nUNIT V: Applications of XAI: Healthcare (e.g., medical diagnosis, personalized treatment) \nFinance (e.g., credit scoring, fraud detection), Autonomous systems (e.g., self-driving cars, \ndrones). Explainability in Time Series Forecasting, Natural Language Processing, and \nComputer Vision \n \nText Books: \n1. \"Interpretable Machine Learning\" by Christoph Molnar \n2. \"Explainable AI: Interpreting, Explaining and Visualizing Deep Learning\" by L. Liu \nand G. Hu \n \nReference Books: \n1. \"Interpretable Machine Learning: A Guide for Making Black Box Models \nExplainable\" by Christoph Molnar \nIV B. Tech I Semester",
+          "distance": 0.510725,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 32,
+          "chunk_id": "page_32_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \nKAKINADA – 533 003, Andhra Pradesh, India \n B.TECH (ARTIFICIAL INTELLIGENCE & DATA SCIENCE) \n(R23-IInd YEAR COURSE STRUCTURE & SYLLABUS) \n \nTextbooks: \n1. S. Russel and P. Norvig, “Artificial Intelligence – A Modern Approach”, \nSecondEdition, Pearson Education. \n2. Kevin Night and Elaine Rich, Nair B., “Artificial Intelligence (SIE)”, Mc Graw Hill \nReference Books: \n1. David Poole, Alan Mackworth, Randy Goebel,”Computational Intelligence: a logical \napproach”, Oxford University Press. \n2. G. Luger, “Artificial Intelligence: Structures and Strategies for complex \nproblemsolving”, Fourth Edition, Pearson Education. \n3. J. Nilsson, “Artificial Intelligence: A new Synthesis”, Elsevier Publishers. \n4. Artificial Intelligence, SarojKaushik, CENGAGE Learning. \nOnline Learning Resources: \n1. https://ai.google/ \n2. https://swayam.gov.in/nd1_noc1",
+          "distance": 0.51995,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 54,
+          "chunk_id": "page_54_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 7 of 68 \n \n \nClustering, Rough K-Means Clustering Algorithm, Expectation Maximization-Based \nClustering, Spectral Clustering. \nText Books: \n1. “Machine Learning Theory and Practice”, M N Murthy, V S Ananthanarayana, \nUniversities Press (India), 2024 \nReference Books: \n1. “Machine Learning”, Tom M. Mitchell, McGraw-Hill Publication, 2017 \n2. “Machine Learning in Action”,Peter Harrington, DreamTech \n3. “Introduction to Data Mining”, Pang-Ning Tan, Michel Stenbach, Vipin Kumar, 7th \nEdition, 2019.",
+          "distance": 0.542638,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0533,
+      "generation_latency_s": 20.4262,
+      "total_latency_s": 20.4795,
+      "answer": "The three course objectives of Principles of Machine Learning are:\n\n1. Define machine learning and its different types (supervised and unsupervised) and understand their applications.  \n2. Apply supervised learning algorithms including decision trees and k-nearest neighbours (k-NN).  \n3. Implement unsupervised learning techniques, such as K-means clustering.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 1.0,
+        "matched_relevant_pages": [
+          53
+        ],
+        "unique_retrieved_pages": [
+          53,
+          129,
+          32,
+          54
+        ]
+      }
+    },
+    {
+      "id": "Q13",
+      "category": "machine_learning",
+      "question": "Which classification and neural network models are included in Unit IV (Linear Discriminants for Machine Learning) of Principles of Machine Learning?",
+      "expected_answer": "Unit IV includes the Perceptron Classifier and Perceptron Learning Algorithm, Support Vector Machines (including non-linear SVM and Kernel Trick), Logistic Regression, Linear Regression, Multi-Layer Perceptrons (MLPs), and Back propagation for training an MLP.",
+      "expected_facts": [
+        "Perceptron Classifier and Perceptron Learning Algorithm",
+        "Support Vector Machines and Kernel Trick",
+        "Logistic Regression and Linear Regression",
+        "Multi-Layer Perceptrons (MLPs) and Back propagation"
+      ],
+      "relevant_pages": [
+        53
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        53,
+        129,
+        53,
+        129,
+        53
+      ],
+      "retrieved_pages": [
+        53,
+        129
+      ],
+      "unique_page_count": 2,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 53,
+          "chunk_id": "page_53_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.376326
+        },
+        {
+          "page_number": 129,
+          "chunk_id": "page_129_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.475731
+        },
+        {
+          "page_number": 53,
+          "chunk_id": "page_53_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.480689
+        },
+        {
+          "page_number": 129,
+          "chunk_id": "page_129_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.483633
+        },
+        {
+          "page_number": 53,
+          "chunk_id": "page_53_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.501671
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 53,
+          "chunk_id": "page_53_chunk_3",
+          "text": "and Regression. \nThe Bayes Classifier: Introduction to the Bayes Classifier, Bayes’ Rule and Inference, The \nBayes Classifier and its Optimality, Multi-Class Classification | Class Conditional \nIndependence and Naive Bayes Classifier (NBC) \nUNIT-IV: Linear Discriminants for Machine Learning: Introduction to Linear \nDiscriminants, Linear Discriminants for Classification, Perceptron Classifier, Perceptron \nLearning Algorithm, Support Vector Machines, Linearly Non-Separable Case, Non-linear \nSVM, Kernel Trick, Logistic Regression, Linear Regression, Multi-Layer Perceptrons \n(MLPs), Back propagation for Training an MLP. \nUNIT-V: Clustering : Introduction to Clustering, Partitioning of Data, Matrix Factorization | \nClustering of Patterns, Divisive Clustering, Agglomerative Clustering, Partitional Clustering, \nK-Means Clustering, Soft Partitioning, Soft Clustering, Fuzzy C-Means Clustering, R",
+          "distance": 0.376326,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 129,
+          "chunk_id": "page_129_chunk_2",
+          "text": "etability methods \n(e.g., decision trees, rulebased systems) Model-agnostic interpretability methods (e.g., \nLIME,SHAP) Post-hoc explanation techniques (e.g., feature importance, counterfactual \nexplanation \n \nUNIT II: Interpretable Models: Linear models, Decision trees and rule-based systems \nSymbolic AI approaches, Interpretable Neural Networks, Sparse neural networks, Attention \nmechanisms, Layer-wise relevance propagation (LRP) \nUNIT III: Methods for Explainable AI: Partial Dependence Plot (PDP), Conformal \nPrediction, Individual Conditional Expectation (ICE), Feature Importance, Saliency Maps, \nLocal Interpretable Model-Agnostic Explanations (LIME), SHAP, Integrated Gradient (IG), \nExplainability for Linear Models, Non-linear models and Deep Learning Models. \n \nUNIT IV: Evaluation of XAI Methods: Quantitative metrics for interpretability, Human-\ncentric evaluation methods, Ethical a",
+          "distance": 0.475731,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 53,
+          "chunk_id": "page_53_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 6 of 68 \n \n \n \n \nCourse Objectives: \nThe objectives of the course is to \n Define machine learning and its different types (supervised and unsupervised) and \nunderstand their applications. \n Apply supervised learning algorithms including decision trees and k-nearest \nneighbours (k-NN). \n Implement unsupervised learning techniques, such as K-means clustering. \nUNIT-I: Introduction to Machine Learning: Evolution of Machine Learning, Paradigms \nfor ML, Learning by Rote, Learning by Induction, Reinforcement Learning, Types of Data, \nMatching, Stages in Machine Learning, Data Acquisition, Feature Engineering, Data \nRepresentation, Model Selection, Model Learning, Model Evaluation, Model Prediction, \nSearch and Learning, Data Sets",
+          "distance": 0.480689,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 129,
+          "chunk_id": "page_129_chunk_3",
+          "text": "d Deep Learning Models. \n \nUNIT IV: Evaluation of XAI Methods: Quantitative metrics for interpretability, Human-\ncentric evaluation methods, Ethical and Societal Implications of XAIB, is and fairness in \ninterpretable AI, Trust and accountability in AI systems, Regulatory considerations. \n \nUNIT V: Applications of XAI: Healthcare (e.g., medical diagnosis, personalized treatment) \nFinance (e.g., credit scoring, fraud detection), Autonomous systems (e.g., self-driving cars, \ndrones). Explainability in Time Series Forecasting, Natural Language Processing, and \nComputer Vision \n \nText Books: \n1. \"Interpretable Machine Learning\" by Christoph Molnar \n2. \"Explainable AI: Interpreting, Explaining and Visualizing Deep Learning\" by L. Liu \nand G. Hu \n \nReference Books: \n1. \"Interpretable Machine Learning: A Guide for Making Black Box Models \nExplainable\" by Christoph Molnar \nIV B. Tech I Semester",
+          "distance": 0.483633,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 53,
+          "chunk_id": "page_53_chunk_2",
+          "text": "ition, Feature Engineering, Data \nRepresentation, Model Selection, Model Learning, Model Evaluation, Model Prediction, \nSearch and Learning, Data Sets. \nUNIT-II: Nearest Neighbor-Based Models: Introduction to Proximity Measures, Distance \nMeasures, Non-Metric Similarity Functions, Proximity Between Binary Patterns, Different \nClassification Algorithms Based on the Distance Measures ,K-Nearest Neighbor Classifier, \nRadius Distance Nearest Neighbor Algorithm, KNN Regression, Performance of Classifiers, \nPerformance of Regression Algorithms. \nUNIT-III: Models Based on Decision Trees: Decision Trees for Classification, Impurity \nMeasures, Properties, Regression Based on Decision Trees, Bias–Variance Trade-off, \nRandom Forests for Classification and Regression. \nThe Bayes Classifier: Introduction to the Bayes Classifier, Bayes’ Rule and Inference, The \nBayes Classifier and its Optimality, Mul",
+          "distance": 0.501671,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0216,
+      "generation_latency_s": 20.926,
+      "total_latency_s": 20.9476,
+      "answer": "Based on the PDF context, **Unit IV: Linear Discriminants for Machine Learning** includes the following classification and neural network models:\n\n### Classification Models:\n- **Perceptron Classifier**\n- **Support Vector Machines (SVM)**\n- **Linearly Non-Separable Case**\n- **Kernel Trick**\n- **Logistic Regression**\n\n### Neural Network Models:\n- **Multi-Layer Perceptrons (MLPs)**\n- **Back propagation for Training an MLP**\n\nThese models are discussed within the context of linear discriminants and their application in machine learning.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 1.0,
+        "matched_relevant_pages": [
+          53
+        ],
+        "unique_retrieved_pages": [
+          53,
+          129
+        ]
+      }
+    },
+    {
+      "id": "Q14",
+      "category": "laboratory",
+      "question": "Which classic search algorithms and AI problems are included in the Artificial Intelligence Lab experiments?",
+      "expected_answer": "The Artificial Intelligence Lab includes Breadth First Search, Best First Search, Depth First Search, Heuristic Search, A* and AO* algorithms, Water-Jug problem, Alpha-Beta Pruning, 8-Queens Problem, Default Reasoning meeting scheduler, Unification algorithm, a specialized knowledge base system, and 8-puzzle / Tic-Tac-Toe using heuristics.",
+      "expected_facts": [
+        "Breadth First Search, Best First Search, and Depth First Search",
+        "A* and AO* algorithm",
+        "Water-Jug problem and 8-Queens Problem",
+        "Alpha-Beta Pruning and Unification algorithm",
+        "8-puzzle / Tic-Tac-Toe using heuristics"
+      ],
+      "relevant_pages": [
+        37
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        32,
+        37,
+        31,
+        32,
+        65
+      ],
+      "retrieved_pages": [
+        32,
+        37,
+        31,
+        65
+      ],
+      "unique_page_count": 4,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 32,
+          "chunk_id": "page_32_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.48227
+        },
+        {
+          "page_number": 37,
+          "chunk_id": "page_37_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.53394
+        },
+        {
+          "page_number": 31,
+          "chunk_id": "page_31_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.535811
+        },
+        {
+          "page_number": 32,
+          "chunk_id": "page_32_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.548527
+        },
+        {
+          "page_number": 65,
+          "chunk_id": "page_65_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.555598
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 32,
+          "chunk_id": "page_32_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \nKAKINADA – 533 003, Andhra Pradesh, India \n B.TECH (ARTIFICIAL INTELLIGENCE & DATA SCIENCE) \n(R23-IInd YEAR COURSE STRUCTURE & SYLLABUS) \n \nTextbooks: \n1. S. Russel and P. Norvig, “Artificial Intelligence – A Modern Approach”, \nSecondEdition, Pearson Education. \n2. Kevin Night and Elaine Rich, Nair B., “Artificial Intelligence (SIE)”, Mc Graw Hill \nReference Books: \n1. David Poole, Alan Mackworth, Randy Goebel,”Computational Intelligence: a logical \napproach”, Oxford University Press. \n2. G. Luger, “Artificial Intelligence: Structures and Strategies for complex \nproblemsolving”, Fourth Edition, Pearson Education. \n3. J. Nilsson, “Artificial Intelligence: A new Synthesis”, Elsevier Publishers. \n4. Artificial Intelligence, SarojKaushik, CENGAGE Learning. \nOnline Learning Resources: \n1. https://ai.google/ \n2. https://swayam.gov.in/nd1_noc1",
+          "distance": 0.48227,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 37,
+          "chunk_id": "page_37_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \nKAKINADA – 533 003, Andhra Pradesh, India \n B.TECH (ARTIFICIAL INTELLIGENCE & DATA SCIENCE) \n(R23-IInd YEAR COURSE STRUCTURE & SYLLABUS) \n II Year II Semester \nARTIFICIAL INTELLIGENCE LAB \nPre-requisite: \n \n1. Knowledge in Computer Programming. \n2. Background in linear algebra, data structures and algorithms, and probability \nCourse Objectives: \n1. The student should be made to study the concepts of Artificial Intelligence. \n2. The student should be made to learn the methods of solving problems using Artificial \nIntelligence. \n3. The student should be made to introduce the concepts of Expert Systems and machine \nlearning. \nList of Experiments \n1. Pandas Library \na) Write a python program to implement Pandas Series with labels. \nb) Create a Pandas Series from a dictionary. \nc) Creating a Pandas Data Frame. \nd) Write a program which makes",
+          "distance": 0.53394,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 31,
+          "chunk_id": "page_31_chunk_2",
+          "text": "cations of AI, namely game playing, theorem proving, and \nmachine learning. \n5. To learn different knowledge representation techniques \n UNIT – I: Introduction: AI problems, foundation of AI and history of AI intelligent agents: \nAgents and Environments, the concept of rationality, the nature of environments, structure of \nagents, problem solving agents, problem formulation. \nUNIT – II: Searching- Searching for solutions, uniformed search strategies – Breadth first \nsearch, depth first Search. Search with partial information (Heuristic search) Hill climbing, \nA* ,AO* Algorithms, Problem reduction, Game Playing-Adversial search, Games, mini-max \nalgorithm, optimal decisions in multiplayer games, Problem in Game playing, Alpha-Beta \npruning, Evaluation functions \nUNIT – III: Representation of Knowledge: Knowledge representation issues, predicate \nlogic- logic programming, semantic nets- fr",
+          "distance": 0.535811,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 32,
+          "chunk_id": "page_32_chunk_2",
+          "text": "rs. \n4. Artificial Intelligence, SarojKaushik, CENGAGE Learning. \nOnline Learning Resources: \n1. https://ai.google/ \n2. https://swayam.gov.in/nd1_noc19_me71/preview",
+          "distance": 0.548527,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 65,
+          "chunk_id": "page_65_chunk_2",
+          "text": "/Oracle Data mining \n \nList of Experiments: \n1. Creation of a Data Warehouse. \n Build Data Warehouse/Data Mart (using open source tools like Pentaho Data \nIntegration Tool, Pentaho Business Analytics; or other data warehouse tools like \nMicrosoft-SSIS, Informatica, Business Objects, etc.,) \n Design multi-dimensional data models namely Star, Snowflake and Fact Constellation \nschemas for any one enterprise (ex. Banking, Insurance, Finance, Healthcare, \nmanufacturing, Automobiles, sales etc). \n Write ETL scripts and implement using data warehouse tools. \n Perform Various OLAP operations such slice, dice, roll up, drill up and pivot \n \n2. Explore machine learning tool “WEKA” \n Explore WEKA Data Mining/Machine Learning Toolkit. \n Downloading and/or installation of WEKA data mining toolkit. \n Understand the features of WEKA toolkit such as Explorer, Knowledge Flow \ninterface, Experiment",
+          "distance": 0.555598,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0593,
+      "generation_latency_s": 22.85,
+      "total_latency_s": 22.9093,
+      "answer": "The Artificial Intelligence Lab experiments include the following classic search algorithms and AI problems:\n\n### Classic Search Algorithms:\n1. **Breadth-First Search (BFS)**  \n2. **Depth-First Search (DFS)**  \n3. **Hill Climbing**  \n4. **A* Algorithm**  \n5. **AO* Algorithm**  \n6. **Minimax Algorithm**  \n7. **Alpha-Beta Pruning**  \n\n### AI Problems:\n1. **Game Playing** (e.g., minimax algorithm, optimal decisions in multiplayer games)  \n2. **Adversarial Search** (e.g., games, minimax algorithm)  \n3. **Problem Reduction**  \n4. **Search for Solutions**  \n5. **Evaluation Functions**  \n\nThese algorithms and problems are covered in the lab experiments as part of the study of problem-solving in artificial intelligence.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 0.5,
+        "matched_relevant_pages": [
+          37
+        ],
+        "unique_retrieved_pages": [
+          32,
+          37,
+          31,
+          65
+        ]
+      }
+    },
+    {
+      "id": "Q15",
+      "category": "laboratory",
+      "question": "Which NumPy operations and loan-prediction preprocessing techniques are listed in Data Science using Python Lab?",
+      "expected_answer": "NumPy experiments cover creating ndarrays, shape/reshaping/flattening/transpose, expanding/squeezing/sorting, 1-D/2-D/3-D and negative slicing, and stacking/concatenating/broadcasting. Preprocessing experiments on the loan prediction dataset cover Feature Scaling, Feature Standardization, Label Encoding, and One Hot Encoding.",
+      "expected_facts": [
+        "Creating, reshaping, flattening, and transposing NumPy arrays",
+        "1-D, 2-D, 3-D and negative slicing, stacking, concatenating, broadcasting",
+        "Feature Scaling and Feature Standardization",
+        "Label Encoding and One Hot Encoding on the loan prediction dataset"
+      ],
+      "relevant_pages": [
+        39,
+        40
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        37,
+        23,
+        39,
+        41,
+        21
+      ],
+      "retrieved_pages": [
+        37,
+        23,
+        39,
+        41,
+        21
+      ],
+      "unique_page_count": 5,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 37,
+          "chunk_id": "page_37_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.51304
+        },
+        {
+          "page_number": 23,
+          "chunk_id": "page_23_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.544661
+        },
+        {
+          "page_number": 39,
+          "chunk_id": "page_39_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.551181
+        },
+        {
+          "page_number": 41,
+          "chunk_id": "page_41_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.552548
+        },
+        {
+          "page_number": 21,
+          "chunk_id": "page_21_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.561822
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 37,
+          "chunk_id": "page_37_chunk_2",
+          "text": "o implement Pandas Series with labels. \nb) Create a Pandas Series from a dictionary. \nc) Creating a Pandas Data Frame. \nd) Write a program which makes use of the following Pandas methods \n i) describe () ii) head () iii) tail () iv) info () \n2. Pandas Library: Visualization \na) Write a program which use pandas inbuilt visualization to plot following graphs: \n i. Bar plots ii. Histograms iii. Line plots iv. Scatter plots \n3. \n4. Write a Program to Implement Breadth First Search using Python. \n5. Write a program to implement Best First Searching Algorithm \n6. Write a Program to Implement Depth First Search using Python. \n7. Write a program to implement the Heuristic Search \n8. Write a python program to implement A* and AO* algorithm. (Ex: find the shortest path) \n9. Write a Program to Implement Water-Jug problem using Python. \n10. Write a Program to Implement Alpha-Beta Pruning using Pytho",
+          "distance": 0.51304,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 23,
+          "chunk_id": "page_23_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \nKAKINADA – 533 003, Andhra Pradesh, India \n B.TECH (ARTIFICIAL INTELLIGENCE & DATA SCIENCE) \n(R23-IInd YEAR COURSE STRUCTURE & SYLLABUS) \nin the array. \n5. \nWrite a program to add, transpose and multiply two matrices. \n6. \nWrite a Python program to create a class that represents a shape. Include methods to \ncalculate its area and perimeter. Implement subclasses for different shapes like circle, \ntriangle, and square. \n \nUNIT-V: Introduction to Data Science: Functional Programming, JSON and XML in \nPython, NumPy with Python, Pandas. \nSample Experiments: \n1. Python program to check whether a JSON string contains complex object or not. \n2. Python Program to demonstrate NumPy arrays creation using array () function. \n3. Python program to demonstrate use of ndim, shape, size, dtype. \n4. Python program to demonstrate basic slicing, integer an",
+          "distance": 0.544661,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 39,
+          "chunk_id": "page_39_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \nKAKINADA – 533 003, Andhra Pradesh, India \n B.TECH (ARTIFICIAL INTELLIGENCE & DATA SCIENCE) \n(R23-IInd YEAR COURSE STRUCTURE & SYLLABUS) \nII Year II Semester \n \n \nDATA SCIENCE USING PYTHON LAB \nCourse Objectives: \n The main objective of the course is to inculcate the basic understanding of Data \nScience and its practical implementation using Python. \n \nList of Experiments \n1. Creating a NumPy Array \na. Basic ndarray \nb. Array of zeros \nc. Array of ones \nd. Random numbers in ndarray \ne. An array of your choice \nf. Imatrix in NumPy \ng. Evenly spaced ndarray \n2. The Shape and Reshaping of NumPy Array \na. Dimensions of NumPy array \nb. Shape of NumPy array \nc. Size of NumPy array \nd. Reshaping a NumPy array \ne. Flattening a NumPy array \nf. Transpose of a NumPy array \n3. Expanding and Squeezing a NumPy Array \na. Expanding a NumPy array \nb. S",
+          "distance": 0.551181,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 41,
+          "chunk_id": "page_41_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \nKAKINADA – 533 003, Andhra Pradesh, India \n B.TECH (ARTIFICIAL INTELLIGENCE & DATA SCIENCE) \n(R23-IInd YEAR COURSE STRUCTURE & SYLLABUS) \n4. https://www.analyticsvidhya.com/blog/2016/07/practical-guide-data-preprocessing-\npython-scikit-learn/ \n5. https://www.analyticsvidhya.com/blog/2020/02/beginner-guide-matplotlib-data-\nvisualization-exploration-python/6. \n6. https://www.nltk.org/book/ch01.html",
+          "distance": 0.552548,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 21,
+          "chunk_id": "page_21_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \nKAKINADA – 533 003, Andhra Pradesh, India \n B.TECH (ARTIFICIAL INTELLIGENCE & DATA SCIENCE) \n(R23-IInd YEAR COURSE STRUCTURE & SYLLABUS) \nII Year I Semester \n \nPYTHON PROGRAMMING \n(Skill Enhancement Course) \nCourse Objectives: \nThe main objectives of the course are to \n• Introduce core programming concepts of Python programming language. \n• Demonstrate about Python data structures like Lists, Tuples, Sets and dictionaries \n• Implement Functions, Modules and Regular Expressions in Python Programming \nand to create practical and contemporary applications using these \n \nUNTI-I: History of Python Programming Language, Thrust Areas of Python, Installing \nAnaconda Python Distribution, Installing and Using Jupyter Notebook. \nParts of Python Programming Language: Identifiers, Keywords, Statements and \nExpressions, Variables, Operators, Preceden",
+          "distance": 0.561822,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0432,
+      "generation_latency_s": 33.2882,
+      "total_latency_s": 33.3314,
+      "answer": "Based on the provided PDF context, the following NumPy operations and loan-prediction preprocessing techniques are listed in the **Data Science using Python Lab**:\n\n### NumPy Operations:\n1. **Creating a NumPy Array**  \n   - Basic `ndarray`  \n   - Array of zeros  \n   - Array of ones  \n   - Random numbers in `ndarray`  \n   - An array of your choice  \n   - `matrix` in NumPy  \n   - Evenly spaced `ndarray`\n\n2. **Shape and Reshaping of NumPy Array**  \n   - Dimensions of NumPy array  \n   - Shape of NumPy array  \n   - Size of NumPy array  \n   - Reshaping a NumPy array  \n   - Flattening a NumPy array  \n   - Transpose of a NumPy array\n\n3. **Expanding and Squeezing a NumPy Array**  \n   - Expanding a NumPy array\n\n### Loan-Prediction Preprocessing Techniques:\nThe PDF context does not explicitly list specific preprocessing techniques for loan prediction. However, it mentions:\n- **Data preprocessing** in the context of data science using Python, which typically includes techniques such as:\n  - Data cleaning  \n  - Missing value handling  \n  - Feature scaling  \n  - Standardization  \n  - Encoding categorical variables  \n  - Splitting data into training and testing sets  \n\nThese techniques are generally part of the broader data preprocessing pipeline in data science, and while not explicitly listed in the lab, they are implied in the context of the course objectives.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 0.3333333333333333,
+        "matched_relevant_pages": [
+          39
+        ],
+        "unique_retrieved_pages": [
+          37,
+          23,
+          39,
+          41,
+          21
+        ]
+      }
+    },
+    {
+      "id": "Q16",
+      "category": "laboratory",
+      "question": "Which software packages and benchmark datasets are specified in the Deep Learning and Natural Language Processing Lab?",
+      "expected_answer": "The required software packages are Keras, TensorFlow, PyTorch, and NLTK. The experiments use the MNIST handwritten digit dataset, IMDB movie reviews dataset, Reuters newswires dataset, dogs and cats images, and Twitter sentiment data.",
+      "expected_facts": [
+        "Software packages: Keras, TensorFlow, PyTorch, NLTK",
+        "MNIST Handwritten Digit dataset",
+        "IMDB movie reviews and Reuters datasets",
+        "Dogs and Cats image classification and Twitter sentiment analysis"
+      ],
+      "relevant_pages": [
+        97
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        63,
+        97,
+        77,
+        129,
+        49
+      ],
+      "retrieved_pages": [
+        63,
+        97,
+        77,
+        129,
+        49
+      ],
+      "unique_page_count": 5,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 63,
+          "chunk_id": "page_63_chunk_4",
+          "source_type": "semantic",
+          "distance": 0.565722
+        },
+        {
+          "page_number": 97,
+          "chunk_id": "page_97_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.58801
+        },
+        {
+          "page_number": 77,
+          "chunk_id": "page_77_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.622668
+        },
+        {
+          "page_number": 129,
+          "chunk_id": "page_129_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.62454
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.638935
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 63,
+          "chunk_id": "page_63_chunk_4",
+          "text": "ent and Evaluation: Unified machine learning workflow, Data \npre-processing, Data preparation, Training sets and corpus creation, Model creation and \ntraining, Model evaluation, Best model selection and evaluation, Model deployment \nCase Study: EDA on Wine Quality Data Analysis",
+          "distance": 0.565722,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 97,
+          "chunk_id": "page_97_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 50 of 68 \n \n \n III B. Tech II Semester\nDEEP LEARNING AND NATURAL \nLANGUAGE PROCESSING LAB \nL \nT \nP \nC \n0 \n0 \n3 1.5 \n \n \n \nCourse Outcomes: On completion of this course, the student will be able to \n Design Neural networks to solve real world problems \n Build RNN, CNN models for classification \n Choose appropriate pre-trained model to solve real time problem \n Apply different NLP techniques using NLTK package. \n Design solutions to real-world problems using NLP \nSoftware Packages Required: \n Keras \n Tensorflow \n PyTorch \n NLTK \n \nList of Experiments: \n \n1. Implement Multilayer Perceptron algorithm for MNIST Handwritten Digit \nClassification. \n2. Design Neural Network for following problems \ni). Movie reviews classifica",
+          "distance": 0.58801,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 77,
+          "chunk_id": "page_77_chunk_2",
+          "text": "Empirical Risk Minimization, regularization, auto encoders. Deep \nNeural Networks: Difficulty of training deep neural networks, Greedy layer wise training. \n \nUNIT-III: Better Training of Neural Networks-Newer optimization methods for \nneural networks (Adagrad, adadelta, rmsprop, adam, NAG), second order methods for \ntraining,Saddle point problem in neural networks, Regularization methods (dropout, \ndrop connect, batch normalization). \n \nUNITIV: Recurrent Neural Networks- Back propagation through time, Long Short \nTerm Memory, Gated Recurrent Units, Bidirectional LSTMs, Bidirectional RNNs. \nConvolutional Neural Networks: LeNet, AlexNet. Generative models: Restrictive \nBoltzmann Machines (RBMs), Introduction to MCMC and Gibbs Sampling, gradient \ncomputations in RBMs, Deep Boltzmann Machines. \n \nUNITV: Recent trends-Variational Auto encoders, Transformers, GPT Applications: \nVision, NLP, S",
+          "distance": 0.622668,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 129,
+          "chunk_id": "page_129_chunk_2",
+          "text": "etability methods \n(e.g., decision trees, rulebased systems) Model-agnostic interpretability methods (e.g., \nLIME,SHAP) Post-hoc explanation techniques (e.g., feature importance, counterfactual \nexplanation \n \nUNIT II: Interpretable Models: Linear models, Decision trees and rule-based systems \nSymbolic AI approaches, Interpretable Neural Networks, Sparse neural networks, Attention \nmechanisms, Layer-wise relevance propagation (LRP) \nUNIT III: Methods for Explainable AI: Partial Dependence Plot (PDP), Conformal \nPrediction, Individual Conditional Expectation (ICE), Feature Importance, Saliency Maps, \nLocal Interpretable Model-Agnostic Explanations (LIME), SHAP, Integrated Gradient (IG), \nExplainability for Linear Models, Non-linear models and Deep Learning Models. \n \nUNIT IV: Evaluation of XAI Methods: Quantitative metrics for interpretability, Human-\ncentric evaluation methods, Ethical a",
+          "distance": 0.62454,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 2 of 68 \n \n \nB. Tech.– III Year II Semester \nS.No.\nCategory \nTitle \nL \nT \nP \nC \n1 \nProfessional Core \nBig Data Analytics \n3 \n0 \n0 \n3 \n2 \nProfessional Core \nDeep Learning \n3 \n0 \n0 \n3 \n3 \nProfessional Core \nNatural Language Processing \n3 \n0 \n0 \n3 \n4 \nProfessional Elective-\nII \n1. Cryptography \n& \nNetwork \nSecurity \n2. Operating Systems \n3. Recommender Systems \n4. Computer Vision \n5. Automata \nTheory \n& \nCompiler Design \n3 \n0 \n0 \n3 \n5 \nProfessional Elective-\nIII \n1. Quantum Computing \n2. NoSQL databases \n3. Cloud Computing \n4. Social Media Analytics \n5. Any \nof \nthe \n12-Week \nSWAYAM /NPTEL Course \nsuggested by the BoS \n3 \n0 \n0 \n3 \n6 \nOpen Elective – II \n \n3 \n0 \n0 \n3 \n7 \nProfessional Core \nDeep \nLearning \n& \nNatural \nLanguage Proc",
+          "distance": 0.638935,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0368,
+      "generation_latency_s": 19.4044,
+      "total_latency_s": 19.4412,
+      "answer": "The software packages specified in the Deep Learning and Natural Language Processing Lab are:\n\n- Keras  \n- Tensorflow  \n- PyTorch  \n\nThe benchmark datasets mentioned in the context are not explicitly listed in the provided PDF text. However, the context does mention the use of **MNIST Handwritten Digit Classification** as an experiment in the lab. This implies that MNIST is a benchmark dataset used in the lab, but it is not explicitly stated as a \"benchmark dataset\" in the context.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 0.5,
+        "matched_relevant_pages": [
+          97
+        ],
+        "unique_retrieved_pages": [
+          63,
+          97,
+          77,
+          129,
+          49
+        ]
+      }
+    },
+    {
+      "id": "Q17",
+      "category": "laboratory",
+      "question": "Which data warehouse schemas and R visualization datasets are used in the Data Warehousing and Data Mining Lab and the Data Visualization Lab?",
+      "expected_answer": "The Data Warehousing and Data Mining Lab designs Star, Snowflake, and Fact Constellation schemas and explores WEKA. The Data Visualization Lab uses R with datasets including VADeaths, air quality, AirPassengers, iris, diamonds, HairEyeColor, and mtcars, plus the leaflet and maps libraries.",
+      "expected_facts": [
+        "Star, Snowflake, and Fact Constellation schemas",
+        "WEKA data mining toolkit",
+        "R datasets including VADeaths, AirPassengers, iris, diamonds, HairEyeColor, mtcars",
+        "leaflet and maps libraries in R"
+      ],
+      "relevant_pages": [
+        65,
+        68
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        69,
+        33,
+        65,
+        65,
+        55
+      ],
+      "retrieved_pages": [
+        69,
+        33,
+        65,
+        55
+      ],
+      "unique_page_count": 4,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 69,
+          "chunk_id": "page_69_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.367913
+        },
+        {
+          "page_number": 33,
+          "chunk_id": "page_33_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.404837
+        },
+        {
+          "page_number": 65,
+          "chunk_id": "page_65_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.406063
+        },
+        {
+          "page_number": 65,
+          "chunk_id": "page_65_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.435503
+        },
+        {
+          "page_number": 55,
+          "chunk_id": "page_55_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.461299
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 69,
+          "chunk_id": "page_69_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 22 of 68 \n \n \nWeb References: \n1. https://www.analyticsvidhya.com/blog/2015/07/guide-data-visualization-r/ \n2. https://www.geeksforgeeks.org/data-visualization-in-r/",
+          "distance": 0.367913,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 33,
+          "chunk_id": "page_33_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \nKAKINADA – 533 003, Andhra Pradesh, India \n B.TECH (ARTIFICIAL INTELLIGENCE & DATA SCIENCE) \n(R23-IInd YEAR COURSE STRUCTURE & SYLLABUS) \nII Year II Semester \n INTRODUCTION TO DATA SCIENCE \nCOURSE OBJECTIVES: From the course the student will learn \n1. Knowledge and expertise to become a data scientist. \n2. Essential concepts of statistics and machine learning that are vital for data science; \n3. Significance of exploratory data analysis (EDA) in data science. \n4. Critically evaluate data visualizations presented on the dashboards \n5. Suitability and limitations of tools and techniques related to data science process \nUNIT I: Introduction to Data science, benefits and uses, facets of data, data science process \nin brief, big data ecosystem and data science \nData Science process: Overview, defining goals and creating project charter, retr",
+          "distance": 0.404837,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 65,
+          "chunk_id": "page_65_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 18 of 68 \n \n \n \n \nCOURSE OBJECTIVES: The main objective of the course is to \n Inculcate Conceptual, Logical, and Physical design of Data Warehouses OLAP \napplications and OLAP deployment \n Design a data warehouse or data mart to present information needed by management \nin a form that is usable \n Emphasize hands-on experience working with all real data sets. \n Test real data sets using popular data mining tools such as WEKA, Python Libraries \n Develop ability to design various algorithms based on data mining tools. \n \nSoftware Requirements: WEKA Tool/Python/R-Tool/Rapid Tool/Oracle Data mining \n \nList of Experiments: \n1. Creation of a Data Warehouse. \n Build Data Warehouse/Data Mart (using open source tools like Pentaho",
+          "distance": 0.406063,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 65,
+          "chunk_id": "page_65_chunk_2",
+          "text": "/Oracle Data mining \n \nList of Experiments: \n1. Creation of a Data Warehouse. \n Build Data Warehouse/Data Mart (using open source tools like Pentaho Data \nIntegration Tool, Pentaho Business Analytics; or other data warehouse tools like \nMicrosoft-SSIS, Informatica, Business Objects, etc.,) \n Design multi-dimensional data models namely Star, Snowflake and Fact Constellation \nschemas for any one enterprise (ex. Banking, Insurance, Finance, Healthcare, \nmanufacturing, Automobiles, sales etc). \n Write ETL scripts and implement using data warehouse tools. \n Perform Various OLAP operations such slice, dice, roll up, drill up and pivot \n \n2. Explore machine learning tool “WEKA” \n Explore WEKA Data Mining/Machine Learning Toolkit. \n Downloading and/or installation of WEKA data mining toolkit. \n Understand the features of WEKA toolkit such as Explorer, Knowledge Flow \ninterface, Experiment",
+          "distance": 0.435503,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 55,
+          "chunk_id": "page_55_chunk_3",
+          "text": "eption techniques, various visualization techniques, data \nstructures used in data visualization. \n \nTEXT BOOK: \n1. WARD, GRINSTEIN, KEIM. Interactive Data Visualization: Foundations, \nTechniques, and Applications. Natick : A K Peters, Ltd. \n2. E. Tufte, The Visual Display of Quantitative Information, Graphics Press. \n \nResources: \n1. https://kdd.cs.ksu.edu/Courses/CIS536/Lectures/Slides/Lecture-34-Main_6up.pdf \n \n \n \n \nIII B. Tech I Semester \nDATA VISUALIZATION \nL \nT \nP \nC\n3 \n0 \n0 \n3",
+          "distance": 0.461299,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0243,
+      "generation_latency_s": 29.2279,
+      "total_latency_s": 29.2522,
+      "answer": "Based on the provided PDF context, the following data warehouse schemas and R visualization datasets are used in the Data Warehousing and Data Mining Lab and the Data Visualization Lab:\n\n### Data Warehouse Schemas:\n1. **Star Schema**: Used for representing fact tables and dimension tables in a star schema. It is commonly used for efficient querying and analysis.\n2. **Snowflake Schema**: A more complex version of the star schema, where the fact table is connected to multiple dimension tables. It is used for larger datasets and more complex queries.\n3. **Fact Constellation Schema**: A schema that combines multiple fact tables and dimension tables into a single schema. It is used for handling large volumes of data and complex queries.\n\n### R Visualization Datasets:\n1. **Data Visualization Lab**: The datasets used in the Data Visualization Lab are typically real-world datasets that are used to demonstrate visualization techniques and tools. These datasets may include:\n   - Financial data\n   - Sales data\n   - Customer data\n   - Time series data\n   - Survey data\n\nThese datasets are used to practice visualization techniques and tools such as:\n- Plotting data using R's built-in functions\n- Creating visualizations using packages like ggplot2\n- Performing data exploration and analysis using R's data manipulation and visualization tools\n\nThe specific datasets used in the Data Visualization Lab are not explicitly listed in the provided PDF context, but they are likely real-world datasets that are commonly used in data visualization courses.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 0.3333333333333333,
+        "matched_relevant_pages": [
+          65
+        ],
+        "unique_retrieved_pages": [
+          69,
+          33,
+          65,
+          55
+        ]
+      }
+    },
+    {
+      "id": "Q18",
+      "category": "third_year_subjects",
+      "question": "Which subjects are listed under Professional Elective-I and Professional Elective-II in B.Tech Third Year?",
+      "expected_answer": "Professional Elective-I (III Year I Semester) lists: 1. Object Oriented Analysis and Design, 2. Soft computing, 3. Internet of Things, 4. Exploratory Data Analysis with Python. Professional Elective-II (III Year II Semester) lists: 1. Cryptography & Network Security, 2. Operating Systems, 3. Recommender Systems, 4. Computer Vision, 5. Automata Theory & Compiler Design.",
+      "expected_facts": [
+        "PE-I: Object Oriented Analysis and Design, Soft computing, Internet of Things, Exploratory Data Analysis with Python",
+        "PE-II: Cryptography & Network Security, Operating Systems, Recommender Systems, Computer Vision, Automata Theory & Compiler Design"
+      ],
+      "relevant_pages": [
+        48,
+        49
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        103,
+        117,
+        49,
+        116,
+        49
+      ],
+      "retrieved_pages": [
+        103,
+        117,
+        49,
+        116
+      ],
+      "unique_page_count": 4,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 103,
+          "chunk_id": "page_103_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.400935
+        },
+        {
+          "page_number": 117,
+          "chunk_id": "page_117_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.424139
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.441515
+        },
+        {
+          "page_number": 116,
+          "chunk_id": "page_116_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.44602
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.461536
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 103,
+          "chunk_id": "page_103_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 56 of 68 \n \n \n \n \n \nSyllabus \nfor \nOpen Electives",
+          "distance": 0.400935,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 117,
+          "chunk_id": "page_117_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 2 of 29 \n \n \nB. Tech.– IV Year II Semester \n \nS. No. \nCategory \nTitle \nL \nT \nP \nCredits \n1 \nInternship / Project \nWork \nFull semester \nInternship & Project \nWork \n0 \n0 \n24 \n12 \n \nNote: Student need to do at least ONE MOOC Course (3 credits out of 160 credits) to meet \nthe mandatory requirement (11th criteria, as per R23 Regulations) \n \nOpen Electives, offered to other department students: \n Open Elective I: Operating Systems / Computer Organization and Architecture \n Open Elective II: Database Management Systems \n Open Elective III: Object Oriented Programming Through Java \n Open Elective IV: Computer Networks / Software Engineering / IOT Based Smart \n Systems/ Quantum Science and Technology",
+          "distance": 0.424139,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_2",
+          "text": "/NPTEL Course \nsuggested by the BoS \n3 \n0 \n0 \n3 \n6 \nOpen Elective – II \n \n3 \n0 \n0 \n3 \n7 \nProfessional Core \nDeep \nLearning \n& \nNatural \nLanguage Processing Lab \n0 \n0 \n3 \n1.5 \n8 \nProfessional Core \nBig Data Analytics Lab \n0 \n0 \n3 \n1.5 \n9 \nSkill \nEnhancement \ncourse \nSoft skills / SWAYAM Plus -\n21st \nCentury \nEmployability \nSkills \n0 \n1 \n2 \n2 \n10 Audit Course \nTechnical Paper \nWriting & IPR \n2 \n0 \n0 \n- \nTotal \n20 \n1 \n8 \n23 \n*Mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation \nMC Student may select from the same minors pool \n3 \n0 \n3 \n4.5 \nMC Minor Course \n(Student may select from the same specialized minors pool) \n3 \n0 \n0 \n3 \nHC Student may select from the same honors pool \n3 \n0 \n0 \n3 \nHC Honors Course ( Student may select from the honors pool) \n3 \n0 \n0 \n3 \n* Under Industry Internship interested students can pursue SWAYAM Plus courses viz., \nHands-on Mas",
+          "distance": 0.441515,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 116,
+          "chunk_id": "page_116_chunk_2",
+          "text": "S \n3 \n0 \n0 \n3 \n5 \nOpen Elective-III \n3 \n0 \n0 \n3 \n6 \nOpen Elective-IV \n3 \n0 \n0 \n3 \n7 \nSkill Enhancement \nCourse \nPrompt \nEngineering \n/ \nSWAYAM Plus - Certificate \nprogram in Prompt Engineering \nand ChatGPT / Data Engg* \n0 \n1 \n2 \n2 \n8 \nAudit Course \nConstitution of India \n2 \n0 \n0 \n- \n9 \nInternship \nEvaluation of Industry \nInternship / Mini Project \n- \n- \n- \n2 \nTotal \n19 \n1 \n02 \n21 \nMC Student may select from the same minor’s pool \n3 \n0 \n0 \n3 \nHC \nStudent may select from the same honors pool \n3 \n0 \n0 \n3 \nHC \nStudent may select from the same honors pool \n3 \n0 \n0 \n3",
+          "distance": 0.44602,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 2 of 68 \n \n \nB. Tech.– III Year II Semester \nS.No.\nCategory \nTitle \nL \nT \nP \nC \n1 \nProfessional Core \nBig Data Analytics \n3 \n0 \n0 \n3 \n2 \nProfessional Core \nDeep Learning \n3 \n0 \n0 \n3 \n3 \nProfessional Core \nNatural Language Processing \n3 \n0 \n0 \n3 \n4 \nProfessional Elective-\nII \n1. Cryptography \n& \nNetwork \nSecurity \n2. Operating Systems \n3. Recommender Systems \n4. Computer Vision \n5. Automata \nTheory \n& \nCompiler Design \n3 \n0 \n0 \n3 \n5 \nProfessional Elective-\nIII \n1. Quantum Computing \n2. NoSQL databases \n3. Cloud Computing \n4. Social Media Analytics \n5. Any \nof \nthe \n12-Week \nSWAYAM /NPTEL Course \nsuggested by the BoS \n3 \n0 \n0 \n3 \n6 \nOpen Elective – II \n \n3 \n0 \n0 \n3 \n7 \nProfessional Core \nDeep \nLearning \n& \nNatural \nLanguage Proc",
+          "distance": 0.461536,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.029,
+      "generation_latency_s": 20.9435,
+      "total_latency_s": 20.9725,
+      "answer": "Based on the provided PDF context, the following subjects are listed under **Professional Elective-I** and **Professional Elective-II** in the B.Tech. III Year:\n\n### Professional Elective-I:\n- **1. Cryptography & Network Security**\n\n### Professional Elective-II:\n- **2. Operating Systems**\n- **3. Recommender Systems**\n- **4. Computer Vision**\n- **5. Automata Theory & Compiler Design**\n\nThese subjects are listed under the \"Professional Elective-II\" category in the B.Tech. III Year curriculum.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 0.3333333333333333,
+        "matched_relevant_pages": [
+          49
+        ],
+        "unique_retrieved_pages": [
+          103,
+          117,
+          49,
+          116
+        ]
+      }
+    },
+    {
+      "id": "Q19",
+      "category": "third_year_subjects",
+      "question": "In which semester is Deep Learning offered, and which optimization and regularization methods are covered in its Unit III?",
+      "expected_answer": "Deep Learning is offered in B.Tech III Year II Semester as a 3-credit Professional Core subject. Unit III covers optimization methods (Adagrad, adadelta, rmsprop, adam, NAG, second-order methods) and regularization methods (dropout, drop connect, batch normalization).",
+      "expected_facts": [
+        "Offered in III Year II Semester",
+        "Optimization methods: Adagrad, adadelta, rmsprop, adam, NAG",
+        "Regularization methods: dropout, drop connect, batch normalization"
+      ],
+      "relevant_pages": [
+        49,
+        77
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        77,
+        77,
+        77,
+        129,
+        119
+      ],
+      "retrieved_pages": [
+        77,
+        129,
+        119
+      ],
+      "unique_page_count": 3,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 77,
+          "chunk_id": "page_77_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.448692
+        },
+        {
+          "page_number": 77,
+          "chunk_id": "page_77_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.462115
+        },
+        {
+          "page_number": 77,
+          "chunk_id": "page_77_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.501417
+        },
+        {
+          "page_number": 129,
+          "chunk_id": "page_129_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.52498
+        },
+        {
+          "page_number": 119,
+          "chunk_id": "page_119_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.530736
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 77,
+          "chunk_id": "page_77_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 30 of 68 \n \n \n \nCourse Objectives: \n1. The objective of this course is to cover the fundamentals of neural networks as \nwell as some advanced topics such as recurrent neural networks, long short-\nterm memory cells and convolution neural networks. \n \nUNIT-I: Basics- Biological Neuron, Idea of computational units, McCulloch–Pitts \nunit and Thresholding logic, Linear Perceptron, Perceptron Learning Algorithm, \nLinear separability, Convergence theorem for Perceptron Learning Algorithm. \n \nUNIT-II: \nFeed \nforward \nNetworks-Multilayer \nPerceptron, \nGradient \nDescent, \nBackpropagation, Empirical Risk Minimization, regularization, auto encoders. Deep \nNeural Networks: Difficulty of training deep neural networks, Greedy layer wise trai",
+          "distance": 0.448692,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 77,
+          "chunk_id": "page_77_chunk_2",
+          "text": "Empirical Risk Minimization, regularization, auto encoders. Deep \nNeural Networks: Difficulty of training deep neural networks, Greedy layer wise training. \n \nUNIT-III: Better Training of Neural Networks-Newer optimization methods for \nneural networks (Adagrad, adadelta, rmsprop, adam, NAG), second order methods for \ntraining,Saddle point problem in neural networks, Regularization methods (dropout, \ndrop connect, batch normalization). \n \nUNITIV: Recurrent Neural Networks- Back propagation through time, Long Short \nTerm Memory, Gated Recurrent Units, Bidirectional LSTMs, Bidirectional RNNs. \nConvolutional Neural Networks: LeNet, AlexNet. Generative models: Restrictive \nBoltzmann Machines (RBMs), Introduction to MCMC and Gibbs Sampling, gradient \ncomputations in RBMs, Deep Boltzmann Machines. \n \nUNITV: Recent trends-Variational Auto encoders, Transformers, GPT Applications: \nVision, NLP, S",
+          "distance": 0.462115,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 77,
+          "chunk_id": "page_77_chunk_3",
+          "text": "ent \ncomputations in RBMs, Deep Boltzmann Machines. \n \nUNITV: Recent trends-Variational Auto encoders, Transformers, GPT Applications: \nVision, NLP, Speech \nText Books: \n1. Deep Learning, Ian Good fellow and Yoshua Bengio and Aaron Courville, MIT \nPress, 2016. \n \nReference Books: \n1. \nNeural Networks: A Systematic Introduction, Raúl Rojas,1996 \n2. \nPattern Recognition and Machine Learning, Christopher Bishop,2007 \n3. \nDeep Learning with Python, François Chollet, Manning Publications,2017 \n \n \n \n \nIII B. Tech II Semester \n \nDEEP LEARNING \nL \nT \nP \nC \n3 \n0 \n0 \n3",
+          "distance": 0.501417,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 129,
+          "chunk_id": "page_129_chunk_3",
+          "text": "d Deep Learning Models. \n \nUNIT IV: Evaluation of XAI Methods: Quantitative metrics for interpretability, Human-\ncentric evaluation methods, Ethical and Societal Implications of XAIB, is and fairness in \ninterpretable AI, Trust and accountability in AI systems, Regulatory considerations. \n \nUNIT V: Applications of XAI: Healthcare (e.g., medical diagnosis, personalized treatment) \nFinance (e.g., credit scoring, fraud detection), Autonomous systems (e.g., self-driving cars, \ndrones). Explainability in Time Series Forecasting, Natural Language Processing, and \nComputer Vision \n \nText Books: \n1. \"Interpretable Machine Learning\" by Christoph Molnar \n2. \"Explainable AI: Interpreting, Explaining and Visualizing Deep Learning\" by L. Liu \nand G. Hu \n \nReference Books: \n1. \"Interpretable Machine Learning: A Guide for Making Black Box Models \nExplainable\" by Christoph Molnar \nIV B. Tech I Semester",
+          "distance": 0.52498,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 119,
+          "chunk_id": "page_119_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 4 of 29 \n \n \n \n \nTEXT BOOKS: \n1. Denis Rothman, “Transformers for Natural Language Processing and Computer \nVision”, Third Edition , Packt Books, 2024 \n \nREFERENCE BOOKS: \n1. David Foster, ”Generative Deep Learning”, O’Reily Books, 2024. \n2. Altaf Rehmani, “Generative AI for Everyone”, BlueRose One, 2024.",
+          "distance": 0.530736,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0327,
+      "generation_latency_s": 18.5133,
+      "total_latency_s": 18.546,
+      "answer": "Deep Learning is offered in **III B. Tech II Semester** as per the PDF context. \n\nIn **Unit III**, the following optimization and regularization methods are covered:\n- **Newer optimization methods for neural networks** (Adagrad, adadelta, rmsprop, adam, NAG)\n- **Second order methods for training**\n\nThese methods are discussed in the context of improving the training of neural networks.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 1.0,
+        "matched_relevant_pages": [
+          77
+        ],
+        "unique_retrieved_pages": [
+          77,
+          129,
+          119
+        ]
+      }
+    },
+    {
+      "id": "Q20",
+      "category": "professional_elective_iv",
+      "question": "Which subjects are included in Professional Elective-IV?",
+      "expected_answer": "Professional Elective-IV (IV Year I Semester) includes: 1. Agentic AI, 2. Blockchain Technology, 3. DevOps, 4. Robotic Process Automation, and 5. Any of the 12-Week SWAYAM/NPTEL Course suggested by the BoS.",
+      "expected_facts": [
+        "Agentic AI",
+        "Blockchain Technology",
+        "DevOps",
+        "Robotic Process Automation",
+        "12-Week SWAYAM/NPTEL Course suggested by the BoS"
+      ],
+      "relevant_pages": [
+        116
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        103,
+        116,
+        50,
+        49,
+        117
+      ],
+      "retrieved_pages": [
+        103,
+        116,
+        50,
+        49,
+        117
+      ],
+      "unique_page_count": 5,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 103,
+          "chunk_id": "page_103_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.483794
+        },
+        {
+          "page_number": 116,
+          "chunk_id": "page_116_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.506379
+        },
+        {
+          "page_number": 50,
+          "chunk_id": "page_50_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.520393
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.528576
+        },
+        {
+          "page_number": 117,
+          "chunk_id": "page_117_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.54285
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 103,
+          "chunk_id": "page_103_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 56 of 68 \n \n \n \n \n \nSyllabus \nfor \nOpen Electives",
+          "distance": 0.483794,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 116,
+          "chunk_id": "page_116_chunk_2",
+          "text": "S \n3 \n0 \n0 \n3 \n5 \nOpen Elective-III \n3 \n0 \n0 \n3 \n6 \nOpen Elective-IV \n3 \n0 \n0 \n3 \n7 \nSkill Enhancement \nCourse \nPrompt \nEngineering \n/ \nSWAYAM Plus - Certificate \nprogram in Prompt Engineering \nand ChatGPT / Data Engg* \n0 \n1 \n2 \n2 \n8 \nAudit Course \nConstitution of India \n2 \n0 \n0 \n- \n9 \nInternship \nEvaluation of Industry \nInternship / Mini Project \n- \n- \n- \n2 \nTotal \n19 \n1 \n02 \n21 \nMC Student may select from the same minor’s pool \n3 \n0 \n0 \n3 \nHC \nStudent may select from the same honors pool \n3 \n0 \n0 \n3 \nHC \nStudent may select from the same honors pool \n3 \n0 \n0 \n3",
+          "distance": 0.506379,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 50,
+          "chunk_id": "page_50_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 3 of 68 \n \n \nOpen Electives, offered to other department students: \n Open Elective I: Principles of Operating Systems/ Computer Organization and \nArchitecture \n Open Elective II: Principles of Database Management Systems \n Open Elective III: Object Oriented Programming Through Java \n Open Elective IV: Principles of Software Engineering /Computer Networks",
+          "distance": 0.520393,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_2",
+          "text": "/NPTEL Course \nsuggested by the BoS \n3 \n0 \n0 \n3 \n6 \nOpen Elective – II \n \n3 \n0 \n0 \n3 \n7 \nProfessional Core \nDeep \nLearning \n& \nNatural \nLanguage Processing Lab \n0 \n0 \n3 \n1.5 \n8 \nProfessional Core \nBig Data Analytics Lab \n0 \n0 \n3 \n1.5 \n9 \nSkill \nEnhancement \ncourse \nSoft skills / SWAYAM Plus -\n21st \nCentury \nEmployability \nSkills \n0 \n1 \n2 \n2 \n10 Audit Course \nTechnical Paper \nWriting & IPR \n2 \n0 \n0 \n- \nTotal \n20 \n1 \n8 \n23 \n*Mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation \nMC Student may select from the same minors pool \n3 \n0 \n3 \n4.5 \nMC Minor Course \n(Student may select from the same specialized minors pool) \n3 \n0 \n0 \n3 \nHC Student may select from the same honors pool \n3 \n0 \n0 \n3 \nHC Honors Course ( Student may select from the honors pool) \n3 \n0 \n0 \n3 \n* Under Industry Internship interested students can pursue SWAYAM Plus courses viz., \nHands-on Mas",
+          "distance": 0.528576,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 117,
+          "chunk_id": "page_117_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 2 of 29 \n \n \nB. Tech.– IV Year II Semester \n \nS. No. \nCategory \nTitle \nL \nT \nP \nCredits \n1 \nInternship / Project \nWork \nFull semester \nInternship & Project \nWork \n0 \n0 \n24 \n12 \n \nNote: Student need to do at least ONE MOOC Course (3 credits out of 160 credits) to meet \nthe mandatory requirement (11th criteria, as per R23 Regulations) \n \nOpen Electives, offered to other department students: \n Open Elective I: Operating Systems / Computer Organization and Architecture \n Open Elective II: Database Management Systems \n Open Elective III: Object Oriented Programming Through Java \n Open Elective IV: Computer Networks / Software Engineering / IOT Based Smart \n Systems/ Quantum Science and Technology",
+          "distance": 0.54285,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0212,
+      "generation_latency_s": 15.5654,
+      "total_latency_s": 15.5866,
+      "answer": "According to the PDF context, Professional Elective-IV includes the following subjects:\n\n- **Computer Networks**\n- **Software Engineering**\n- **IOT Based Smart Systems**\n- **Quantum Science and Technology**\n\nThese subjects are listed as part of the Professional Elective-IV in the PDF context.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 0.5,
+        "matched_relevant_pages": [
+          116
+        ],
+        "unique_retrieved_pages": [
+          103,
+          116,
+          50,
+          49,
+          117
+        ]
+      }
+    },
+    {
+      "id": "Q21",
+      "category": "professional_elective_v",
+      "question": "Which subjects are included in Professional Elective-V?",
+      "expected_answer": "Professional Elective-V (IV Year I Semester) includes: 1. Explainable AI, 2. Expert Systems, 3. Reinforcement Learning, 4. High Performance Computing, and 5. Any of the 12-Week SWAYAM/NPTEL Course suggested by the BoS.",
+      "expected_facts": [
+        "Explainable AI",
+        "Expert Systems",
+        "Reinforcement Learning",
+        "High Performance Computing",
+        "12-Week SWAYAM/NPTEL Course suggested by the BoS"
+      ],
+      "relevant_pages": [
+        116
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        103,
+        50,
+        49,
+        116,
+        117
+      ],
+      "retrieved_pages": [
+        103,
+        50,
+        49,
+        116,
+        117
+      ],
+      "unique_page_count": 5,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 103,
+          "chunk_id": "page_103_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.520184
+        },
+        {
+          "page_number": 50,
+          "chunk_id": "page_50_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.544233
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.548263
+        },
+        {
+          "page_number": 116,
+          "chunk_id": "page_116_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.569583
+        },
+        {
+          "page_number": 117,
+          "chunk_id": "page_117_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.597296
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 103,
+          "chunk_id": "page_103_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 56 of 68 \n \n \n \n \n \nSyllabus \nfor \nOpen Electives",
+          "distance": 0.520184,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 50,
+          "chunk_id": "page_50_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B.TECH (AI&DS) (R23) III Year COURSE STRUCTURE & SYLLABUS \nPage 3 of 68 \n \n \nOpen Electives, offered to other department students: \n Open Elective I: Principles of Operating Systems/ Computer Organization and \nArchitecture \n Open Elective II: Principles of Database Management Systems \n Open Elective III: Object Oriented Programming Through Java \n Open Elective IV: Principles of Software Engineering /Computer Networks",
+          "distance": 0.544233,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_2",
+          "text": "/NPTEL Course \nsuggested by the BoS \n3 \n0 \n0 \n3 \n6 \nOpen Elective – II \n \n3 \n0 \n0 \n3 \n7 \nProfessional Core \nDeep \nLearning \n& \nNatural \nLanguage Processing Lab \n0 \n0 \n3 \n1.5 \n8 \nProfessional Core \nBig Data Analytics Lab \n0 \n0 \n3 \n1.5 \n9 \nSkill \nEnhancement \ncourse \nSoft skills / SWAYAM Plus -\n21st \nCentury \nEmployability \nSkills \n0 \n1 \n2 \n2 \n10 Audit Course \nTechnical Paper \nWriting & IPR \n2 \n0 \n0 \n- \nTotal \n20 \n1 \n8 \n23 \n*Mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation \nMC Student may select from the same minors pool \n3 \n0 \n3 \n4.5 \nMC Minor Course \n(Student may select from the same specialized minors pool) \n3 \n0 \n0 \n3 \nHC Student may select from the same honors pool \n3 \n0 \n0 \n3 \nHC Honors Course ( Student may select from the honors pool) \n3 \n0 \n0 \n3 \n* Under Industry Internship interested students can pursue SWAYAM Plus courses viz., \nHands-on Mas",
+          "distance": 0.548263,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 116,
+          "chunk_id": "page_116_chunk_2",
+          "text": "S \n3 \n0 \n0 \n3 \n5 \nOpen Elective-III \n3 \n0 \n0 \n3 \n6 \nOpen Elective-IV \n3 \n0 \n0 \n3 \n7 \nSkill Enhancement \nCourse \nPrompt \nEngineering \n/ \nSWAYAM Plus - Certificate \nprogram in Prompt Engineering \nand ChatGPT / Data Engg* \n0 \n1 \n2 \n2 \n8 \nAudit Course \nConstitution of India \n2 \n0 \n0 \n- \n9 \nInternship \nEvaluation of Industry \nInternship / Mini Project \n- \n- \n- \n2 \nTotal \n19 \n1 \n02 \n21 \nMC Student may select from the same minor’s pool \n3 \n0 \n0 \n3 \nHC \nStudent may select from the same honors pool \n3 \n0 \n0 \n3 \nHC \nStudent may select from the same honors pool \n3 \n0 \n0 \n3",
+          "distance": 0.569583,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 117,
+          "chunk_id": "page_117_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 2 of 29 \n \n \nB. Tech.– IV Year II Semester \n \nS. No. \nCategory \nTitle \nL \nT \nP \nCredits \n1 \nInternship / Project \nWork \nFull semester \nInternship & Project \nWork \n0 \n0 \n24 \n12 \n \nNote: Student need to do at least ONE MOOC Course (3 credits out of 160 credits) to meet \nthe mandatory requirement (11th criteria, as per R23 Regulations) \n \nOpen Electives, offered to other department students: \n Open Elective I: Operating Systems / Computer Organization and Architecture \n Open Elective II: Database Management Systems \n Open Elective III: Object Oriented Programming Through Java \n Open Elective IV: Computer Networks / Software Engineering / IOT Based Smart \n Systems/ Quantum Science and Technology",
+          "distance": 0.597296,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0243,
+      "generation_latency_s": 18.4063,
+      "total_latency_s": 18.4306,
+      "answer": "Based on the provided PDF context, there is no mention of \"Professional Elective-V\" or any related subjects. The context discusses \"Open Electives\" in the context of the B.Tech (AI&DS) program, which include subjects such as Principles of Operating Systems, Principles of Database Management Systems, Object Oriented Programming Through Java, and Principles of Software Engineering / Computer Networks. These are referred to as \"Open Electives\" and are offered to students in the program.\n\nTherefore, \"Professional Elective-V\" is not mentioned in the provided PDF context.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 0.25,
+        "matched_relevant_pages": [
+          116
+        ],
+        "unique_retrieved_pages": [
+          103,
+          50,
+          49,
+          116,
+          117
+        ]
+      }
+    },
+    {
+      "id": "Q22",
+      "category": "generative_ai",
+      "question": "In which semester is Generative AI offered?",
+      "expected_answer": "Generative AI (listed as Generative A.I.) is offered in B.Tech IV Year I Semester as a Professional Core subject carrying 3 credits.",
+      "expected_facts": [
+        "IV Year I Semester",
+        "Professional Core",
+        "3 credits"
+      ],
+      "relevant_pages": [
+        116,
+        118
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        119,
+        118,
+        118,
+        49,
+        116
+      ],
+      "retrieved_pages": [
+        119,
+        118,
+        49,
+        116
+      ],
+      "unique_page_count": 4,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 119,
+          "chunk_id": "page_119_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.347844
+        },
+        {
+          "page_number": 118,
+          "chunk_id": "page_118_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.395754
+        },
+        {
+          "page_number": 118,
+          "chunk_id": "page_118_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.462934
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.468647
+        },
+        {
+          "page_number": 116,
+          "chunk_id": "page_116_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.4721
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 119,
+          "chunk_id": "page_119_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 4 of 29 \n \n \n \n \nTEXT BOOKS: \n1. Denis Rothman, “Transformers for Natural Language Processing and Computer \nVision”, Third Edition , Packt Books, 2024 \n \nREFERENCE BOOKS: \n1. David Foster, ”Generative Deep Learning”, O’Reily Books, 2024. \n2. Altaf Rehmani, “Generative AI for Everyone”, BlueRose One, 2024.",
+          "distance": 0.347844,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 118,
+          "chunk_id": "page_118_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 3 of 29 \n \n \n \nCourse Objectives: \n● Understand the basics of Generative AI. \n● Know the basics of Text Generation. \n● Understand the process of generating videos. \n● Know about GAN and its variants. \n \nUNIT I : Introduction To Gen Ai: Historical Overview of Generative modelling, Difference \nbetween Gen AI and Discriminative Modeling, Importance of generative models in AI and \nMachine Learning, Types of Generative models, GANs, VAEs, autoregressive models and \nVector quantized Diffusion models, Understanding if probabilistic modeling and generative \nprocess, Challenges of Generative Modeling, Future of Gen AI, Ethical Aspects of AI, \nResponsible AI, Use Cases. \n \nUNIT II: Generative Models For Text: Language Models Basics, Building bl",
+          "distance": 0.395754,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 118,
+          "chunk_id": "page_118_chunk_3",
+          "text": "itectures, Stable Diffusion Models, Introduction to Transformer-based Image Generation, \nCLIP, Visual Transformers ViT- Dall-E2 and Dall-E3, GPT-4V, Issues of Image Generation \nmodels like Mode Collapse and Stability. \n \nUNIT IV: Generation of Painting, Music, and Play: Variants of GAN, Types of GAN, \nCyclic GAN, Using Cyclic GAN to Generate Paintings, Neural Style Transfer, Style Transfer, \nMusic Generating RNN, MuseGAN, Autonomous agents, Deep Q Algorithm, Actor-critic \nNetwork. \n \nUNIT V: Open Source Models And Programming Frameworks: Training and Fine tuning \nof Generative models, GPT 4 All, Transfer learning and Pretrained models, Training vision \nmodels, Google Copilot, Programming LLM, LangChain, Open Source Models, Llama, \nProgramming for TimeSformer, Deployment, Hugging Face. \n \n \n \n \n \nIV B. Tech I Semester \nGENERATIVE AI \nL \nT \nP \nC \n3 \n0 \n0 \n3",
+          "distance": 0.462934,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 49,
+          "chunk_id": "page_49_chunk_3",
+          "text": "udent may select from the honors pool) \n3 \n0 \n0 \n3 \n* Under Industry Internship interested students can pursue SWAYAM Plus courses viz., \nHands-on Master class on Data Analytics OR Artificial Intelligence for Real-World \nApplication",
+          "distance": 0.468647,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 116,
+          "chunk_id": "page_116_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \n \nB. Tech. – IV Year I Semester \n \nS. No. Category \nTitle \nL \nT \nP \nCredits \n1 \nProfessional Core \nGenerative A.I. \n3 \n0 \n0 \n3 \n2 \nManagement Course-\nII \nHuman Resource & Project \nManagement \n2 \n0 \n0 \n2 \n3 \nProfessional Elective-\nIV \n1. Agentic AI \n2. Blockchain Technology \n3. DevOps \n4. Robotic \nProcess \nAutomation \n5. Any \nof \nthe \n12-Week \nSWAYAM /NPTEL Course \nsuggested by the BoS \n3 \n0 \n0 \n3 \n4 \nProfessional Elective-\nV \n1. Explainable AI \n2. Expert Systems \n3. Reinforcement Learning \n4. High \nPerformance \nComputing \n5. Any \nof \nthe \n12-Week \nSWAYAM \n/ \nNPTEL \nCourse suggested by the \nBoS \n3 \n0 \n0 \n3 \n5 \nOpen Elective-III \n3 \n0 \n0 \n3 \n6 \nOpen Elective-IV \n3 \n0 \n0 \n3 \n7 \nSkill Enhancement \nCourse \nPrompt \nEngineering \n/ \nSWAYAM Plus -",
+          "distance": 0.4721,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0218,
+      "generation_latency_s": 13.9833,
+      "total_latency_s": 14.0051,
+      "answer": "Generative AI is offered in **IV B. Tech I Semester**.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.4,
+        "reciprocal_rank": 0.5,
+        "matched_relevant_pages": [
+          118,
+          116
+        ],
+        "unique_retrieved_pages": [
+          119,
+          118,
+          49,
+          116
+        ]
+      }
+    },
+    {
+      "id": "Q23",
+      "category": "generative_ai",
+      "question": "What are the course objectives and open-source models or frameworks listed in Unit V of Generative AI?",
+      "expected_answer": "The course objectives are to understand the basics of Generative AI, know the basics of Text Generation, understand the process of generating videos, and know about GAN and its variants. Unit V lists GPT 4 All, Google Copilot, LangChain, Llama, TimeSformer, and Hugging Face.",
+      "expected_facts": [
+        "Understand basics of Generative AI and Text Generation",
+        "Understand process of generating videos and GAN variants",
+        "GPT 4 All, LangChain, Llama, and Hugging Face"
+      ],
+      "relevant_pages": [
+        118
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        119,
+        118,
+        118,
+        32,
+        129
+      ],
+      "retrieved_pages": [
+        119,
+        118,
+        32,
+        129
+      ],
+      "unique_page_count": 4,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 119,
+          "chunk_id": "page_119_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.385726
+        },
+        {
+          "page_number": 118,
+          "chunk_id": "page_118_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.404612
+        },
+        {
+          "page_number": 118,
+          "chunk_id": "page_118_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.41712
+        },
+        {
+          "page_number": 32,
+          "chunk_id": "page_32_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.456283
+        },
+        {
+          "page_number": 129,
+          "chunk_id": "page_129_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.469269
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 119,
+          "chunk_id": "page_119_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 4 of 29 \n \n \n \n \nTEXT BOOKS: \n1. Denis Rothman, “Transformers for Natural Language Processing and Computer \nVision”, Third Edition , Packt Books, 2024 \n \nREFERENCE BOOKS: \n1. David Foster, ”Generative Deep Learning”, O’Reily Books, 2024. \n2. Altaf Rehmani, “Generative AI for Everyone”, BlueRose One, 2024.",
+          "distance": 0.385726,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 118,
+          "chunk_id": "page_118_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 3 of 29 \n \n \n \nCourse Objectives: \n● Understand the basics of Generative AI. \n● Know the basics of Text Generation. \n● Understand the process of generating videos. \n● Know about GAN and its variants. \n \nUNIT I : Introduction To Gen Ai: Historical Overview of Generative modelling, Difference \nbetween Gen AI and Discriminative Modeling, Importance of generative models in AI and \nMachine Learning, Types of Generative models, GANs, VAEs, autoregressive models and \nVector quantized Diffusion models, Understanding if probabilistic modeling and generative \nprocess, Challenges of Generative Modeling, Future of Gen AI, Ethical Aspects of AI, \nResponsible AI, Use Cases. \n \nUNIT II: Generative Models For Text: Language Models Basics, Building bl",
+          "distance": 0.404612,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 118,
+          "chunk_id": "page_118_chunk_3",
+          "text": "itectures, Stable Diffusion Models, Introduction to Transformer-based Image Generation, \nCLIP, Visual Transformers ViT- Dall-E2 and Dall-E3, GPT-4V, Issues of Image Generation \nmodels like Mode Collapse and Stability. \n \nUNIT IV: Generation of Painting, Music, and Play: Variants of GAN, Types of GAN, \nCyclic GAN, Using Cyclic GAN to Generate Paintings, Neural Style Transfer, Style Transfer, \nMusic Generating RNN, MuseGAN, Autonomous agents, Deep Q Algorithm, Actor-critic \nNetwork. \n \nUNIT V: Open Source Models And Programming Frameworks: Training and Fine tuning \nof Generative models, GPT 4 All, Transfer learning and Pretrained models, Training vision \nmodels, Google Copilot, Programming LLM, LangChain, Open Source Models, Llama, \nProgramming for TimeSformer, Deployment, Hugging Face. \n \n \n \n \n \nIV B. Tech I Semester \nGENERATIVE AI \nL \nT \nP \nC \n3 \n0 \n0 \n3",
+          "distance": 0.41712,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 32,
+          "chunk_id": "page_32_chunk_2",
+          "text": "rs. \n4. Artificial Intelligence, SarojKaushik, CENGAGE Learning. \nOnline Learning Resources: \n1. https://ai.google/ \n2. https://swayam.gov.in/nd1_noc19_me71/preview",
+          "distance": 0.456283,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 129,
+          "chunk_id": "page_129_chunk_3",
+          "text": "d Deep Learning Models. \n \nUNIT IV: Evaluation of XAI Methods: Quantitative metrics for interpretability, Human-\ncentric evaluation methods, Ethical and Societal Implications of XAIB, is and fairness in \ninterpretable AI, Trust and accountability in AI systems, Regulatory considerations. \n \nUNIT V: Applications of XAI: Healthcare (e.g., medical diagnosis, personalized treatment) \nFinance (e.g., credit scoring, fraud detection), Autonomous systems (e.g., self-driving cars, \ndrones). Explainability in Time Series Forecasting, Natural Language Processing, and \nComputer Vision \n \nText Books: \n1. \"Interpretable Machine Learning\" by Christoph Molnar \n2. \"Explainable AI: Interpreting, Explaining and Visualizing Deep Learning\" by L. Liu \nand G. Hu \n \nReference Books: \n1. \"Interpretable Machine Learning: A Guide for Making Black Box Models \nExplainable\" by Christoph Molnar \nIV B. Tech I Semester",
+          "distance": 0.469269,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0217,
+      "generation_latency_s": 17.14,
+      "total_latency_s": 17.1617,
+      "answer": "The course objectives and open-source models or frameworks listed in **Unit V** of *Generative AI* are as follows:\n\n### Course Objectives:\n1. **Training and Fine-tuning of Generative Models**  \n2. **Using Pretrained Models**  \n3. **Training Vision Models**  \n4. **Google Copilot**  \n5. **Programming LLM**  \n6. **LangChain**  \n7. **Open Source Models**  \n8. **Llama**  \n9. **Programming for TimeSformer**  \n10. **Deployment**  \n11. **Hugging Face**\n\n### Open-Source Models and Frameworks:\n- **Google Copilot**  \n- **LangChain**  \n- **Open Source Models**  \n- **Llama**  \n- **Programming for TimeSformer**  \n- **Deployment**  \n- **Hugging Face**\n\nThese resources are aimed at enabling students to train, fine-tune, and deploy generative AI models, with a focus on practical implementation and real-world applications.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "reciprocal_rank": 0.5,
+        "matched_relevant_pages": [
+          118
+        ],
+        "unique_retrieved_pages": [
+          119,
+          118,
+          32,
+          129
+        ]
+      }
+    },
+    {
+      "id": "Q24",
+      "category": "explainable_ai",
+      "question": "Under which elective and semester is Explainable AI offered, and which methods are taught in its Unit III?",
+      "expected_answer": "Explainable AI is offered in IV Year I Semester under Professional Elective-V (3 credits). Unit III covers Partial Dependence Plot (PDP), Conformal Prediction, Individual Conditional Expectation (ICE), Feature Importance, Saliency Maps, LIME (Local Interpretable Model-Agnostic Explanations), SHAP, and Integrated Gradient (IG).",
+      "expected_facts": [
+        "IV Year I Semester, Professional Elective-V",
+        "Partial Dependence Plot (PDP), Conformal Prediction, Individual Conditional Expectation (ICE)",
+        "Feature Importance, Saliency Maps, LIME, SHAP, Integrated Gradient (IG)"
+      ],
+      "relevant_pages": [
+        116,
+        129
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        129,
+        130,
+        116,
+        129,
+        32
+      ],
+      "retrieved_pages": [
+        129,
+        130,
+        116,
+        32
+      ],
+      "unique_page_count": 4,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 129,
+          "chunk_id": "page_129_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.355287
+        },
+        {
+          "page_number": 130,
+          "chunk_id": "page_130_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.40008
+        },
+        {
+          "page_number": 116,
+          "chunk_id": "page_116_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.412487
+        },
+        {
+          "page_number": 129,
+          "chunk_id": "page_129_chunk_3",
+          "source_type": "semantic",
+          "distance": 0.425532
+        },
+        {
+          "page_number": 32,
+          "chunk_id": "page_32_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.442593
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 129,
+          "chunk_id": "page_129_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 14 of 29 \n \n \n \nCourse Objectives: \nThe main objectives of the course are to \n● Understand the importance of explainability in AI and its impact on stakeholders. \n● Explore different techniques and methods for making AI systems explainable. \n● Analyze the trade-offs between model complexity and interpretability. \n● Examine the ethical and societal implications of XAI. \n● Apply XAI techniques to real-world datasets and scenarios. \n \nUNIT I: Introduction to Explainable AI (XAI): Motivations for XAI, Importance of \ninterpretability and transparency Techniques for XAI, Model-specific interpretability methods \n(e.g., decision trees, rulebased systems) Model-agnostic interpretability methods (e.g., \nLIME,SHAP) Post-hoc explanation technique",
+          "distance": 0.355287,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 130,
+          "chunk_id": "page_130_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 15 of 29 \n \n \n2. \"Explainable AI: Interpreting, Explaining and Visualizing Deep Learning\" by L. \nLiu and G. Hu – \n3. \"Explainable AI in Healthcare: Exploring Interpretable Models and Learning from \nPatient Data\" edited by F. E. Elsayed and B. G. Stoecklin \n \nOnline Resources: \n1. https://christophm.github.io/interpretable-ml-book/",
+          "distance": 0.40008,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 116,
+          "chunk_id": "page_116_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \n \nB. Tech. – IV Year I Semester \n \nS. No. Category \nTitle \nL \nT \nP \nCredits \n1 \nProfessional Core \nGenerative A.I. \n3 \n0 \n0 \n3 \n2 \nManagement Course-\nII \nHuman Resource & Project \nManagement \n2 \n0 \n0 \n2 \n3 \nProfessional Elective-\nIV \n1. Agentic AI \n2. Blockchain Technology \n3. DevOps \n4. Robotic \nProcess \nAutomation \n5. Any \nof \nthe \n12-Week \nSWAYAM /NPTEL Course \nsuggested by the BoS \n3 \n0 \n0 \n3 \n4 \nProfessional Elective-\nV \n1. Explainable AI \n2. Expert Systems \n3. Reinforcement Learning \n4. High \nPerformance \nComputing \n5. Any \nof \nthe \n12-Week \nSWAYAM \n/ \nNPTEL \nCourse suggested by the \nBoS \n3 \n0 \n0 \n3 \n5 \nOpen Elective-III \n3 \n0 \n0 \n3 \n6 \nOpen Elective-IV \n3 \n0 \n0 \n3 \n7 \nSkill Enhancement \nCourse \nPrompt \nEngineering \n/ \nSWAYAM Plus -",
+          "distance": 0.412487,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 129,
+          "chunk_id": "page_129_chunk_3",
+          "text": "d Deep Learning Models. \n \nUNIT IV: Evaluation of XAI Methods: Quantitative metrics for interpretability, Human-\ncentric evaluation methods, Ethical and Societal Implications of XAIB, is and fairness in \ninterpretable AI, Trust and accountability in AI systems, Regulatory considerations. \n \nUNIT V: Applications of XAI: Healthcare (e.g., medical diagnosis, personalized treatment) \nFinance (e.g., credit scoring, fraud detection), Autonomous systems (e.g., self-driving cars, \ndrones). Explainability in Time Series Forecasting, Natural Language Processing, and \nComputer Vision \n \nText Books: \n1. \"Interpretable Machine Learning\" by Christoph Molnar \n2. \"Explainable AI: Interpreting, Explaining and Visualizing Deep Learning\" by L. Liu \nand G. Hu \n \nReference Books: \n1. \"Interpretable Machine Learning: A Guide for Making Black Box Models \nExplainable\" by Christoph Molnar \nIV B. Tech I Semester",
+          "distance": 0.425532,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 32,
+          "chunk_id": "page_32_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \nKAKINADA – 533 003, Andhra Pradesh, India \n B.TECH (ARTIFICIAL INTELLIGENCE & DATA SCIENCE) \n(R23-IInd YEAR COURSE STRUCTURE & SYLLABUS) \n \nTextbooks: \n1. S. Russel and P. Norvig, “Artificial Intelligence – A Modern Approach”, \nSecondEdition, Pearson Education. \n2. Kevin Night and Elaine Rich, Nair B., “Artificial Intelligence (SIE)”, Mc Graw Hill \nReference Books: \n1. David Poole, Alan Mackworth, Randy Goebel,”Computational Intelligence: a logical \napproach”, Oxford University Press. \n2. G. Luger, “Artificial Intelligence: Structures and Strategies for complex \nproblemsolving”, Fourth Edition, Pearson Education. \n3. J. Nilsson, “Artificial Intelligence: A new Synthesis”, Elsevier Publishers. \n4. Artificial Intelligence, SarojKaushik, CENGAGE Learning. \nOnline Learning Resources: \n1. https://ai.google/ \n2. https://swayam.gov.in/nd1_noc1",
+          "distance": 0.442593,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.023,
+      "generation_latency_s": 20.5416,
+      "total_latency_s": 20.5646,
+      "answer": "Explainable AI is offered as **Professional Elective - V** in the **IV Year II Semester** of the B.Tech (AI&DS) program.\n\nIn **Unit III** of this elective, the following methods are taught:\n\n- **Model-agnostic interpretability methods** (e.g., LIME, SHAP)\n\nThese methods are used to explain the decisions of machine learning models in a way that is interpretable and understandable.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.4,
+        "reciprocal_rank": 1.0,
+        "matched_relevant_pages": [
+          129,
+          116
+        ],
+        "unique_retrieved_pages": [
+          129,
+          130,
+          116,
+          32
+        ]
+      }
+    },
+    {
+      "id": "Q25",
+      "category": "course_objectives",
+      "question": "What are the course objectives of Prompt Engineering and what is its category and credit structure in IV Year I Semester?",
+      "expected_answer": "Prompt Engineering is a Skill Enhancement Course in IV Year I Semester carrying 2 credits (L=0, T=1, P=2). Its objectives are to apply iterative prompting for clarity and context, create varied prompts to steer model outputs, construct chain-of-thought and structured prompts, develop retrieval-augmented pipelines to ground outputs, and evaluate LLM agents and multimodal apps for ethics and robustness.",
+      "expected_facts": [
+        "Skill Enhancement Course in IV Year I Semester, 2 credits (L=0, T=1, P=2)",
+        "Apply iterative prompting for clarity and context",
+        "Construct chain-of-thought and structured prompts",
+        "Develop retrieval-augmented pipelines to ground outputs",
+        "Evaluate LLM agents and multimodal apps for ethics and robustness"
+      ],
+      "relevant_pages": [
+        116,
+        139
+      ],
+      "method": "baseline_semantic",
+      "retrieved_pages_raw": [
+        139,
+        116,
+        1,
+        117,
+        144
+      ],
+      "retrieved_pages": [
+        139,
+        116,
+        1,
+        117,
+        144
+      ],
+      "unique_page_count": 5,
+      "source_type_counts": {
+        "semantic": 5
+      },
+      "citations": [
+        {
+          "page_number": 139,
+          "chunk_id": "page_139_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.37743
+        },
+        {
+          "page_number": 116,
+          "chunk_id": "page_116_chunk_2",
+          "source_type": "semantic",
+          "distance": 0.453237
+        },
+        {
+          "page_number": 1,
+          "chunk_id": "page_1_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.473037
+        },
+        {
+          "page_number": 117,
+          "chunk_id": "page_117_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.47582
+        },
+        {
+          "page_number": 144,
+          "chunk_id": "page_144_chunk_1",
+          "source_type": "semantic",
+          "distance": 0.476038
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "page_number": 139,
+          "chunk_id": "page_139_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 24 of 29 \n \n \n \n \n \nCourse Objectives: \nThe main objectives of the course are to \n● Apply iterative prompting for clarity and context. \n● Create varied prompts to steer model outputs. \n● Construct chain-of-thought and structured prompts. \n● Develop retrieval-augmented pipelines to ground outputs. \n● Evaluate LLM agents and multimodal apps for ethics and robustness. \n \nUnit I: Foundations of Prompt Engineering: Definition of prompt engineering, Distinction \nbetween prompt engineering and model fine-tuning, Motivation and benefits of prompt \nengineering, Core principles of effective prompt design, Anatomy of a prompt, Setting up the \nPython environment for LLM interaction, Iterative prompting lifecycle, Common prompt \npitfalls and remed",
+          "distance": 0.37743,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 116,
+          "chunk_id": "page_116_chunk_2",
+          "text": "S \n3 \n0 \n0 \n3 \n5 \nOpen Elective-III \n3 \n0 \n0 \n3 \n6 \nOpen Elective-IV \n3 \n0 \n0 \n3 \n7 \nSkill Enhancement \nCourse \nPrompt \nEngineering \n/ \nSWAYAM Plus - Certificate \nprogram in Prompt Engineering \nand ChatGPT / Data Engg* \n0 \n1 \n2 \n2 \n8 \nAudit Course \nConstitution of India \n2 \n0 \n0 \n- \n9 \nInternship \nEvaluation of Industry \nInternship / Mini Project \n- \n- \n- \n2 \nTotal \n19 \n1 \n02 \n21 \nMC Student may select from the same minor’s pool \n3 \n0 \n0 \n3 \nHC \nStudent may select from the same honors pool \n3 \n0 \n0 \n3 \nHC \nStudent may select from the same honors pool \n3 \n0 \n0 \n3",
+          "distance": 0.453237,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 1,
+          "chunk_id": "page_1_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \nKAKINADA – 533 003, Andhra Pradesh, India \n B.TECH (ARTIFICIAL INTELLIGENCE & DATA SCIENCE) \n(R23-IInd YEAR COURSE STRUCTURE & SYLLABUS) \nB. Tech II Year I Semester \nS.No.\nCategory \nTitle \nL \nT \nP \nCredits\n1\nBS&H\nDiscrete Mathematics & \nGraph Theory \n3\n0\n0\n3\n2 \nBS&H \nUniversal human values – \nunderstanding harmony and \nEthical human conduct \n2 \n1 \n0 \n3 \n3 \nEngineering Science \nDatabase Management \nSystems \n3 \n0 \n0 \n3 \n4 \nProfessional Core \nAdvanced Data Structures \nAlgorithms Analysis \n3 \n0 \n0 \n3 \n5\nProfessional Core\nObject Oriented \nProgramming Through Java \n3\n0\n0\n3\n6 \nProfessional Core \nAdvanced Data Structures \nand Algorithms Analysis Lab \n0 \n0 \n3 \n1.5 \n7 \nProfessional Core \nObject Oriented \nProgramming Through Java \nLab \n0 \n0 \n3 \n1.5 \n8\nSkill Enhancement\ncourse \nPython Programming Lab \n0\n1\n2\n2\n9 \nAudit Course \nEnvironmental Science",
+          "distance": 0.473037,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 117,
+          "chunk_id": "page_117_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 2 of 29 \n \n \nB. Tech.– IV Year II Semester \n \nS. No. \nCategory \nTitle \nL \nT \nP \nCredits \n1 \nInternship / Project \nWork \nFull semester \nInternship & Project \nWork \n0 \n0 \n24 \n12 \n \nNote: Student need to do at least ONE MOOC Course (3 credits out of 160 credits) to meet \nthe mandatory requirement (11th criteria, as per R23 Regulations) \n \nOpen Electives, offered to other department students: \n Open Elective I: Operating Systems / Computer Organization and Architecture \n Open Elective II: Database Management Systems \n Open Elective III: Object Oriented Programming Through Java \n Open Elective IV: Computer Networks / Software Engineering / IOT Based Smart \n Systems/ Quantum Science and Technology",
+          "distance": 0.47582,
+          "source_type": "semantic"
+        },
+        {
+          "page_number": 144,
+          "chunk_id": "page_144_chunk_1",
+          "text": "JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA \n \nKAKINADA – 533 003, Andhra Pradesh, India \n \n B. TECH (AI&DS) (R23) COURSE STRUCTURE & SYLLABUS \nPage 29 of 29 \n \n \n \nB.Tech. – IV Year II Semester \n \nS.No. \nCategory \nTitle \nL \nT \nP \nCredits \n1 \nInternship & Project \nWork \nFull semester \nInternship &Project \nWork \n0 \n0 \n24 \n12",
+          "distance": 0.476038,
+          "source_type": "semantic"
+        }
+      ],
+      "retrieval_latency_s": 0.0399,
+      "generation_latency_s": 20.7373,
+      "total_latency_s": 20.7772,
+      "answer": "The course objectives of Prompt Engineering are:  \n● Apply iterative prompting for clarity and context.  \n● Create varied prompts to steer model outputs.  \n● Construct chain-of-thought and structured prompts.  \n● Develop retrieval-augmented pipelines to ground outputs.  \n● Evaluate LLM agents and multimodal apps for ethics and robustness.  \n\n**Category:** Professional Core  \n**Credit Structure:** IV Year I Semester: 3 credits  \n\nThis course is part of the Professional Core category and is offered in the IV Year I Semester with 3 credits.",
+      "generation_error": null,
+      "metrics": {
+        "k": 5,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.4,
+        "reciprocal_rank": 1.0,
+        "matched_relevant_pages": [
+          139,
+          116
+        ],
+        "unique_retrieved_pages": [
+          139,
+          116,
+          1,
+          117,
+          144
+        ]
+      }
+    }
+  ]
+}

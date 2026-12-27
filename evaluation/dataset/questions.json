@@ -1,0 +1,380 @@
+[
+  {
+    "id": "Q01",
+    "category": "course_structure",
+    "question": "What are the total credits for B.Tech II Year I Semester and II Year II Semester?",
+    "expected_answer": "B.Tech II Year I Semester has a total of 20 credits, and B.Tech II Year II Semester has a total of 21 credits.",
+    "expected_facts": [
+      "II Year I Semester total credits: 20",
+      "II Year II Semester total credits: 21"
+    ],
+    "relevant_pages": [
+      1,
+      2
+    ],
+    "difficulty": "hard"
+  },
+  {
+    "id": "Q02",
+    "category": "course_structure",
+    "question": "How many total credits are allocated for B.Tech III Year I Semester and III Year II Semester, and what mandatory summer activity follows III Year II Semester?",
+    "expected_answer": "Both III Year I Semester and III Year II Semester carry 23 total credits each. After III Year II Semester, there is a mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation.",
+    "expected_facts": [
+      "III Year I Semester total credits: 23",
+      "III Year II Semester total credits: 23",
+      "Mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation"
+    ],
+    "relevant_pages": [
+      48,
+      49
+    ],
+    "difficulty": "hard"
+  },
+  {
+    "id": "Q03",
+    "category": "course_structure",
+    "question": "What is the only course listed in B.Tech IV Year II Semester and how many credits does it carry?",
+    "expected_answer": "The only course listed in B.Tech IV Year II Semester is Full semester Internship & Project Work, carrying 12 credits (L=0, T=0, P=24).",
+    "expected_facts": [
+      "Full semester Internship & Project Work",
+      "12 credits",
+      "L=0, T=0, P=24"
+    ],
+    "relevant_pages": [
+      117,
+      144
+    ],
+    "difficulty": "hard"
+  },
+  {
+    "id": "Q04",
+    "category": "course_structure",
+    "question": "Which MOOC requirement is mentioned for R23 Regulations after the IV Year II Semester course table?",
+    "expected_answer": "Students need to complete at least ONE MOOC Course (3 credits out of 160 credits) to meet the mandatory requirement (11th criteria, as per R23 Regulations).",
+    "expected_facts": [
+      "At least ONE MOOC Course",
+      "3 credits out of 160 credits",
+      "11th criteria as per R23 Regulations"
+    ],
+    "relevant_pages": [
+      117
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "Q05",
+    "category": "professional_core",
+    "question": "Which Professional Core subjects are offered in B.Tech II Year I Semester?",
+    "expected_answer": "In II Year I Semester, the Professional Core subjects are Advanced Data Structures Algorithms Analysis (3 credits), Object Oriented Programming Through Java (3 credits), Advanced Data Structures and Algorithms Analysis Lab (1.5 credits), and Object Oriented Programming Through Java Lab (1.5 credits).",
+    "expected_facts": [
+      "Advanced Data Structures Algorithms Analysis (3 credits)",
+      "Object Oriented Programming Through Java (3 credits)",
+      "Advanced Data Structures and Algorithms Analysis Lab (1.5 credits)",
+      "Object Oriented Programming Through Java Lab (1.5 credits)"
+    ],
+    "relevant_pages": [
+      1
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "Q06",
+    "category": "professional_core",
+    "question": "Which normal forms are covered in Unit IV (Schema Refinement / Normalization) of Database Management Systems?",
+    "expected_answer": "Unit IV of Database Management Systems covers 1NF, 2NF, 3NF, Boyce-Codd Normal Form (BCNF), Fourth Normal Form (4NF) with MVD, and Fifth Normal Form (5NF).",
+    "expected_facts": [
+      "1NF, 2NF, and 3NF",
+      "Boyce-Codd normal form (BCNF)",
+      "Fourth normal form (4NF)",
+      "Fifth Normal Form (5NF)"
+    ],
+    "relevant_pages": [
+      10
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "Q07",
+    "category": "artificial_intelligence",
+    "question": "Which search algorithms and game-playing techniques are covered in Unit II of Artificial Intelligence?",
+    "expected_answer": "Unit II covers uninformed search strategies (Breadth first search, Depth first search), heuristic search (Hill climbing, A*, AO* algorithms, problem reduction), and adversarial search/game playing (mini-max algorithm, Alpha-Beta pruning, evaluation functions).",
+    "expected_facts": [
+      "Breadth first search and depth first search",
+      "Hill climbing, A*, and AO* algorithms",
+      "Mini-max algorithm and Alpha-Beta pruning",
+      "Evaluation functions"
+    ],
+    "relevant_pages": [
+      31
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "Q09",
+    "category": "introduction_to_data_science",
+    "question": "Which graph database, query language, and Python libraries are taught in Unit IV of Introduction to Data Science?",
+    "expected_answer": "Unit IV introduces Neo4j for graph databases, the Cypher graph query language, and Python libraries nltk and SQLite for text mining and analytics, along with a case study on classifying Reddit posts.",
+    "expected_facts": [
+      "Neo4j graph database",
+      "Cypher query language",
+      "nltk and SQLite Python libraries",
+      "Case study on classifying Reddit posts"
+    ],
+    "relevant_pages": [
+      33
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "Q11",
+    "category": "statistics_and_data_science",
+    "question": "Which probability distributions and hypothesis testing topics are covered in Units I and II of Statistical Methods for Data Science?",
+    "expected_answer": "Unit I covers discrete probability distributions (binomial, Poisson) and continuous distributions (Normal, exponential). Unit II covers parametric estimation, parametric confidence intervals, choosing a statistic, hypothesis testing, the T-test, applications to hypothesis tests, and pairwise comparisons.",
+    "expected_facts": [
+      "Discrete distributions: binomial, Poisson",
+      "Continuous distributions: Normal, exponential",
+      "Parametric estimation and parametric confidence intervals",
+      "T-test and pairwise comparisons"
+    ],
+    "relevant_pages": [
+      29
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "Q12",
+    "category": "machine_learning",
+    "question": "What are the three course objectives of Principles of Machine Learning?",
+    "expected_answer": "The objectives are to: (1) define machine learning and its different types (supervised and unsupervised) and understand their applications; (2) apply supervised learning algorithms including decision trees and k-nearest neighbours (k-NN); and (3) implement unsupervised learning techniques such as K-means clustering.",
+    "expected_facts": [
+      "Define machine learning and supervised/unsupervised types",
+      "Apply supervised learning including decision trees and k-NN",
+      "Implement unsupervised learning such as K-means clustering"
+    ],
+    "relevant_pages": [
+      53
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "Q14",
+    "category": "laboratory",
+    "question": "Which classic search algorithms and AI problems are included in the Artificial Intelligence Lab experiments?",
+    "expected_answer": "The Artificial Intelligence Lab includes Breadth First Search, Best First Search, Depth First Search, Heuristic Search, A* and AO* algorithms, Water-Jug problem, Alpha-Beta Pruning, 8-Queens Problem, Default Reasoning meeting scheduler, Unification algorithm, a specialized knowledge base system, and 8-puzzle / Tic-Tac-Toe using heuristics.",
+    "expected_facts": [
+      "Breadth First Search, Best First Search, and Depth First Search",
+      "A* and AO* algorithm",
+      "Water-Jug problem and 8-Queens Problem",
+      "Alpha-Beta Pruning and Unification algorithm",
+      "8-puzzle / Tic-Tac-Toe using heuristics"
+    ],
+    "relevant_pages": [
+      37
+    ],
+    "difficulty": "hard"
+  },
+  {
+    "id": "Q15",
+    "category": "laboratory",
+    "question": "Which NumPy operations and loan-prediction preprocessing techniques are listed in Data Science using Python Lab?",
+    "expected_answer": "NumPy experiments cover creating ndarrays, shape/reshaping/flattening/transpose, expanding/squeezing/sorting, 1-D/2-D/3-D and negative slicing, and stacking/concatenating/broadcasting. Preprocessing experiments on the loan prediction dataset cover Feature Scaling, Feature Standardization, Label Encoding, and One Hot Encoding.",
+    "expected_facts": [
+      "Creating, reshaping, flattening, and transposing NumPy arrays",
+      "1-D, 2-D, 3-D and negative slicing, stacking, concatenating, broadcasting",
+      "Feature Scaling and Feature Standardization",
+      "Label Encoding and One Hot Encoding on the loan prediction dataset"
+    ],
+    "relevant_pages": [
+      39,
+      40
+    ],
+    "difficulty": "hard"
+  },
+  {
+    "id": "Q17",
+    "category": "laboratory",
+    "question": "Which data warehouse schemas and R visualization datasets are used in the Data Warehousing and Data Mining Lab and the Data Visualization Lab?",
+    "expected_answer": "The Data Warehousing and Data Mining Lab designs Star, Snowflake, and Fact Constellation schemas and explores WEKA. The Data Visualization Lab uses R with datasets including VADeaths, air quality, AirPassengers, iris, diamonds, HairEyeColor, and mtcars, plus the leaflet and maps libraries.",
+    "expected_facts": [
+      "Star, Snowflake, and Fact Constellation schemas",
+      "WEKA data mining toolkit",
+      "R datasets including VADeaths, AirPassengers, iris, diamonds, HairEyeColor, mtcars",
+      "leaflet and maps libraries in R"
+    ],
+    "relevant_pages": [
+      65,
+      68
+    ],
+    "difficulty": "hard"
+  },
+  {
+    "id": "Q18",
+    "category": "third_year_subjects",
+    "question": "Which subjects are listed under Professional Elective-I and Professional Elective-II in B.Tech Third Year?",
+    "expected_answer": "Professional Elective-I (III Year I Semester) lists: 1. Object Oriented Analysis and Design, 2. Soft computing, 3. Internet of Things, 4. Exploratory Data Analysis with Python. Professional Elective-II (III Year II Semester) lists: 1. Cryptography & Network Security, 2. Operating Systems, 3. Recommender Systems, 4. Computer Vision, 5. Automata Theory & Compiler Design.",
+    "expected_facts": [
+      "PE-I: Object Oriented Analysis and Design, Soft computing, Internet of Things, Exploratory Data Analysis with Python",
+      "PE-II: Cryptography & Network Security, Operating Systems, Recommender Systems, Computer Vision, Automata Theory & Compiler Design"
+    ],
+    "relevant_pages": [
+      48,
+      49
+    ],
+    "difficulty": "hard"
+  },
+  {
+    "id": "Q19",
+    "category": "third_year_subjects",
+    "question": "In which semester is Deep Learning offered, and which optimization and regularization methods are covered in its Unit III?",
+    "expected_answer": "Deep Learning is offered in B.Tech III Year II Semester as a 3-credit Professional Core subject. Unit III covers optimization methods (Adagrad, adadelta, rmsprop, adam, NAG, second-order methods) and regularization methods (dropout, drop connect, batch normalization).",
+    "expected_facts": [
+      "Offered in III Year II Semester",
+      "Optimization methods: Adagrad, adadelta, rmsprop, adam, NAG",
+      "Regularization methods: dropout, drop connect, batch normalization"
+    ],
+    "relevant_pages": [
+      49,
+      77
+    ],
+    "difficulty": "hard"
+  },
+  {
+    "id": "Q20",
+    "category": "professional_elective_iv",
+    "question": "Which subjects are included in Professional Elective-IV?",
+    "expected_answer": "Professional Elective-IV (IV Year I Semester) includes: 1. Agentic AI, 2. Blockchain Technology, 3. DevOps, 4. Robotic Process Automation, and 5. Any of the 12-Week SWAYAM/NPTEL Course suggested by the BoS.",
+    "expected_facts": [
+      "Agentic AI",
+      "Blockchain Technology",
+      "DevOps",
+      "Robotic Process Automation",
+      "12-Week SWAYAM/NPTEL Course suggested by the BoS"
+    ],
+    "relevant_pages": [
+      116
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "Q21",
+    "category": "professional_elective_v",
+    "question": "Which subjects are included in Professional Elective-V?",
+    "expected_answer": "Professional Elective-V (IV Year I Semester) includes: 1. Explainable AI, 2. Expert Systems, 3. Reinforcement Learning, 4. High Performance Computing, and 5. Any of the 12-Week SWAYAM/NPTEL Course suggested by the BoS.",
+    "expected_facts": [
+      "Explainable AI",
+      "Expert Systems",
+      "Reinforcement Learning",
+      "High Performance Computing",
+      "12-Week SWAYAM/NPTEL Course suggested by the BoS"
+    ],
+    "relevant_pages": [
+      116
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "Q22",
+    "category": "generative_ai",
+    "question": "In which semester is Generative AI offered?",
+    "expected_answer": "Generative AI (listed as Generative A.I.) is offered in B.Tech IV Year I Semester as a Professional Core subject carrying 3 credits.",
+    "expected_facts": [
+      "IV Year I Semester",
+      "Professional Core",
+      "3 credits"
+    ],
+    "relevant_pages": [
+      116,
+      118
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "Q24",
+    "category": "explainable_ai",
+    "question": "Under which elective and semester is Explainable AI offered, and which methods are taught in its Unit III?",
+    "expected_answer": "Explainable AI is offered in IV Year I Semester under Professional Elective-V (3 credits). Unit III covers Partial Dependence Plot (PDP), Conformal Prediction, Individual Conditional Expectation (ICE), Feature Importance, Saliency Maps, LIME (Local Interpretable Model-Agnostic Explanations), SHAP, and Integrated Gradient (IG).",
+    "expected_facts": [
+      "IV Year I Semester, Professional Elective-V",
+      "Partial Dependence Plot (PDP), Conformal Prediction, Individual Conditional Expectation (ICE)",
+      "Feature Importance, Saliency Maps, LIME, SHAP, Integrated Gradient (IG)"
+    ],
+    "relevant_pages": [
+      116,
+      129
+    ],
+    "difficulty": "hard"
+  },
+  {
+    "id": "Q25",
+    "category": "course_objectives",
+    "question": "What are the course objectives of Prompt Engineering and what is its category and credit structure in IV Year I Semester?",
+    "expected_answer": "Prompt Engineering is a Skill Enhancement Course in IV Year I Semester carrying 2 credits (L=0, T=1, P=2). Its objectives are to apply iterative prompting for clarity and context, create varied prompts to steer model outputs, construct chain-of-thought and structured prompts, develop retrieval-augmented pipelines to ground outputs, and evaluate LLM agents and multimodal apps for ethics and robustness.",
+    "expected_facts": [
+      "Skill Enhancement Course in IV Year I Semester, 2 credits (L=0, T=1, P=2)",
+      "Apply iterative prompting for clarity and context",
+      "Construct chain-of-thought and structured prompts",
+      "Develop retrieval-augmented pipelines to ground outputs",
+      "Evaluate LLM agents and multimodal apps for ethics and robustness"
+    ],
+    "relevant_pages": [
+      116,
+      139
+    ],
+    "difficulty": "hard"
+  },
+  {
+    "id": "Q26",
+    "category": "unanswerable_admin",
+    "difficulty": "unanswerable",
+    "question": "What is the annual tuition fee and hostel fee for B.Tech AI & Data Science at JNTU Kakinada?",
+    "expected_answer": "Not answerable from the provided syllabus PDF. Tuition and hostel fees are not included in the R23 B.Tech AI & Data Science curriculum document.",
+    "expected_facts": [
+      "Information not present in syllabus PDF"
+    ],
+    "relevant_pages": []
+  },
+  {
+    "id": "Q27",
+    "category": "unanswerable_placements",
+    "difficulty": "unanswerable",
+    "question": "What are the placement statistics, highest package, and median salary for JNTU Kakinada B.Tech AI & DS graduates?",
+    "expected_answer": "Not answerable from the provided syllabus PDF. Placement statistics and salary figures are not included in the R23 curriculum document.",
+    "expected_facts": [
+      "Information not present in syllabus PDF"
+    ],
+    "relevant_pages": []
+  },
+  {
+    "id": "Q28",
+    "category": "unanswerable_faculty",
+    "difficulty": "unanswerable",
+    "question": "Who is the current Head of the Department of AI & Data Science at JNTU Kakinada and what is their email address?",
+    "expected_answer": "Not answerable from the provided syllabus PDF. Faculty names and contact emails are not included in the R23 curriculum document.",
+    "expected_facts": [
+      "Information not present in syllabus PDF"
+    ],
+    "relevant_pages": []
+  },
+  {
+    "id": "Q29",
+    "category": "unanswerable_admissions",
+    "difficulty": "unanswerable",
+    "question": "What is the minimum JEE Main or AP EAPCET cutoff rank required for admission into B.Tech AI & Data Science?",
+    "expected_answer": "Not answerable from the provided syllabus PDF. Entrance exam cutoff ranks are not included in the R23 curriculum document.",
+    "expected_facts": [
+      "Information not present in syllabus PDF"
+    ],
+    "relevant_pages": []
+  },
+  {
+    "id": "Q30",
+    "category": "unanswerable_calendar",
+    "difficulty": "unanswerable",
+    "question": "What are the exact mid-semester and end-semester examination dates for the 2026 academic calendar?",
+    "expected_answer": "Not answerable from the provided syllabus PDF. Specific academic calendar examination dates are not included in the R23 curriculum document.",
+    "expected_facts": [
+      "Information not present in syllabus PDF"
+    ],
+    "relevant_pages": []
+  }
+]

@@ -1,0 +1,537 @@
+id,category,question,expected_answer,expected_facts,relevant_pages,baseline_answer,baseline_citations,hybrid_answer,hybrid_citations,manual_baseline_correctness_score,manual_baseline_citation_accuracy_score,manual_hybrid_correctness_score,manual_hybrid_citation_accuracy_score,reviewer_notes
+Q01,course_structure,What are the total credits for B.Tech II Year I Semester and II Year II Semester?,"B.Tech II Year I Semester has a total of 20 credits, and B.Tech II Year II Semester has a total of 21 credits.",II Year I Semester total credits: 20 | II Year II Semester total credits: 21,"1, 2","Based on the provided PDF context, the total credits for the following semesters are as follows:
+
+- **IV Year I Semester**: 24 credits (from the heading ""B.Tech.– IV Year I Semester"" with ""Internship & Project"" course contributing 24 credits).
+- **IV Year II Semester**: 24 credits (from the heading ""B.Tech.– IV Year II Semester"" with ""Internship & Project"" course contributing 24 credits).
+
+Thus, the total credits for **IV Year I Semester** is **24 credits**, and for **IV Year II Semester** is also **24 credits**.",p.144 (semantic:page_144_chunk_1); p.117 (semantic:page_117_chunk_1); p.136 (semantic:page_136_chunk_1); p.143 (semantic:page_143_chunk_1); p.49 (semantic:page_49_chunk_2),"The total credits for B.Tech II Year I Semester are **20**, as shown in the first PDF page.
+
+The total credits for B.Tech II Year II Semester are **21**, as shown in the second PDF page.",p.1 (keyword:full_page); p.2 (keyword:full_page),,,,,
+Q02,course_structure,"How many total credits are allocated for B.Tech III Year I Semester and III Year II Semester, and what mandatory summer activity follows III Year II Semester?","Both III Year I Semester and III Year II Semester carry 23 total credits each. After III Year II Semester, there is a mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation.",III Year I Semester total credits: 23 | III Year II Semester total credits: 23 | Mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation,"48, 49","Based on the provided PDF context:
+
+### Total Credits for B.Tech III Year I Semester:
+- There is no entry for III Year I Semester in the PDF context. Therefore, the total credits cannot be determined from the given information.
+
+### Total Credits for B.Tech III Year II Semester:
+- There is no entry for III Year II Semester in the PDF context. Therefore, the total credits cannot be determined from the given information.
+
+### Mandatory Summer Activity Following III Year II Semester:
+- The PDF context mentions:  
+  *""Mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation""*  
+  This is stated in the context of **IV Year II Semester**, not III Year II Semester.  
+  Therefore, the mandatory summer activity following III Year II Semester is **not explicitly stated** in the provided context.
+
+### Conclusion:
+- The total credits for III Year I and III Year II Semesters cannot be determined from the given context.
+- The mandatory summer activity following III Year II Semester is **not explicitly stated** in the provided context.",p.144 (semantic:page_144_chunk_1); p.49 (semantic:page_49_chunk_2); p.116 (semantic:page_116_chunk_2); p.117 (semantic:page_117_chunk_1); p.2 (semantic:page_2_chunk_2),"Based on the provided PDF context:
+
+### Total Credits for B.Tech III Year I Semester:
+- The III Year I Semester does not have any listed courses (as per the PDF context).
+- Therefore, the total credits allocated for B.Tech III Year I Semester are **0**.
+
+### Total Credits for B.Tech III Year II Semester:
+- The III Year II Semester has the following courses:
+  - Professional Core: Big Data Analytics (3 credits)
+  - Professional Core: Deep Learning (3 credits)
+  - Professional Core: Natural Language Processing (3 credits)
+  - Professional Elective-II: 1. Cryptography & Network Security (3 credits)
+  - Professional Elective-II: 2. Operating Systems (3 credits)
+  - Professional Elective-II: 3. Recommender Systems (3 credits)
+  - Professional Elective-II: 4. Computer Vision (3 credits)
+  - Professional Elective-II: 5. Automata Theory & Compiler Design (3 credits)
+  - Professional Core: Deep Learning & Natural Language Processing Lab (1.5 credits)
+  - Professional Core: Big Data Analytics Lab (1.5 credits)
+  - Skill Enhancement Course: Soft skills / SWAYAM Plus - 21st Century Employability Skills (2 credits)
+- Total credits:  
+  $3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 1.5 + 1.5 + 2 = 23$ credits.
+
+### Mandatory Summer Activity Following III Year II Semester:
+- The PDF context states:  
+  *""Mandatory Industry Internship/Mini Project of 08 weeks duration during summer vacation.""*
+
+**Answer:**  
+- Total credits for B.Tech III Year I Semester: **0**  
+- Total credits for B.Tech III Year II Semester: **23**  
+- Mandatory summer activity: **Industry Internship/Mini Project of 08 weeks duration**.",p.2 (keyword:full_page); p.46 (keyword:full_page); p.49 (keyword:full_page); p.144 (semantic:page_144_chunk_1); p.116 (semantic:page_116_chunk_2),,,,,
+Q03,course_structure,What is the only course listed in B.Tech IV Year II Semester and how many credits does it carry?,"The only course listed in B.Tech IV Year II Semester is Full semester Internship & Project Work, carrying 12 credits (L=0, T=0, P=24).","Full semester Internship & Project Work | 12 credits | L=0, T=0, P=24","117, 144","The only course listed in B.Tech IV Year II Semester is **""Internship / Project""** and it carries **24 credits**.",p.144 (semantic:page_144_chunk_1); p.136 (semantic:page_136_chunk_1); p.143 (semantic:page_143_chunk_1); p.117 (semantic:page_117_chunk_1); p.49 (semantic:page_49_chunk_2),The only course listed in B.Tech IV Year II Semester is **Internship & Project** and it carries **12 credits**.,p.27 (keyword:full_page); p.35 (keyword:full_page); p.37 (keyword:full_page); p.144 (semantic:page_144_chunk_1); p.136 (semantic:page_136_chunk_1),,,,,
+Q04,course_structure,Which MOOC requirement is mentioned for R23 Regulations after the IV Year II Semester course table?,"Students need to complete at least ONE MOOC Course (3 credits out of 160 credits) to meet the mandatory requirement (11th criteria, as per R23 Regulations).",At least ONE MOOC Course | 3 credits out of 160 credits | 11th criteria as per R23 Regulations,117,"The MOOC requirement mentioned for R23 Regulations after the IV Year II Semester course table is:  
+**""Student need to do at least ONE MOOC Course (3 credits out of 160 credits)""**.",p.117 (semantic:page_117_chunk_1); p.49 (semantic:page_49_chunk_2); p.116 (semantic:page_116_chunk_2); p.103 (semantic:page_103_chunk_1); p.136 (semantic:page_136_chunk_1),"The MOOC requirement mentioned for R23 Regulations after the IV Year II Semester course table is:  
+**""Student need to do at least ONE MOOC Course (3 credits out of 160 credits)""**.  
+
+This requirement is explicitly stated in the PDF context under the ""Note"" section of the IV Year II Semester course table.",p.117 (keyword:full_page),,,,,
+Q05,professional_core,Which Professional Core subjects are offered in B.Tech II Year I Semester?,"In II Year I Semester, the Professional Core subjects are Advanced Data Structures Algorithms Analysis (3 credits), Object Oriented Programming Through Java (3 credits), Advanced Data Structures and Algorithms Analysis Lab (1.5 credits), and Object Oriented Programming Through Java Lab (1.5 credits).",Advanced Data Structures Algorithms Analysis (3 credits) | Object Oriented Programming Through Java (3 credits) | Advanced Data Structures and Algorithms Analysis Lab (1.5 credits) | Object Oriented Programming Through Java Lab (1.5 credits),1,"In the B.Tech III Year I Semester, the following Professional Core subjects are offered:
+
+1. **Big Data Analytics**  
+2. **Deep Learning**  
+3. **Natural Language Processing**
+
+These subjects are part of the Professional Core category and are structured as 3 credit each.",p.49 (semantic:page_49_chunk_2); p.49 (semantic:page_49_chunk_1); p.144 (semantic:page_144_chunk_1); p.136 (semantic:page_136_chunk_1); p.143 (semantic:page_143_chunk_1),"The Professional Core subjects offered in B.Tech II Year I Semester are:
+
+1. Advanced Data Structures  
+2. Algorithms Analysis  
+3. Object Oriented Programming Through Java  
+
+These subjects are listed in the course structure for the first semester of the second year.",p.1 (keyword:full_page); p.2 (keyword:full_page),,,,,
+Q06,professional_core,Which normal forms are covered in Unit IV (Schema Refinement / Normalization) of Database Management Systems?,"Unit IV of Database Management Systems covers 1NF, 2NF, 3NF, Boyce-Codd Normal Form (BCNF), Fourth Normal Form (4NF) with MVD, and Fifth Normal Form (5NF).","1NF, 2NF, and 3NF | Boyce-Codd normal form (BCNF) | Fourth normal form (4NF) | Fifth Normal Form (5NF)",10,"The PDF context indicates that Unit IV, titled ""Schema Refinement (Normalization)"", covers the following normal forms:
+
+- **1NF (First Normal Form)**  
+- **2NF (Second Normal Form)**  
+- **3NF (Third Normal Form)**  
+
+These are the normal forms based on **functional dependency** discussed in the context of schema refinement.",p.10 (semantic:page_10_chunk_4); p.108 (semantic:page_108_chunk_3); p.10 (semantic:page_10_chunk_3); p.108 (semantic:page_108_chunk_2); p.10 (semantic:page_10_chunk_2),"Unit IV of the course on Database Management Systems covers the following normal forms:
+
+- **First Normal Form (1NF)**  
+- **Second Normal Form (2NF)**  
+- **Third Normal Form (3NF)**  
+- **Boyce-Codd Normal Form (BCNF)**  
+- **Fourth Normal Form (4NF)**  
+- **Fifth Normal Form (5NF)**  
+
+These normal forms are discussed in the context of schema refinement and database design.",p.10 (keyword:full_page); p.108 (keyword:full_page),,,,,
+Q07,artificial_intelligence,Which search algorithms and game-playing techniques are covered in Unit II of Artificial Intelligence?,"Unit II covers uninformed search strategies (Breadth first search, Depth first search), heuristic search (Hill climbing, A*, AO* algorithms, problem reduction), and adversarial search/game playing (mini-max algorithm, Alpha-Beta pruning, evaluation functions).","Breadth first search and depth first search | Hill climbing, A*, and AO* algorithms | Mini-max algorithm and Alpha-Beta pruning | Evaluation functions",31,"The search algorithms and game-playing techniques covered in Unit II of Artificial Intelligence are:
+
+1. **Breadth-First Search (BFS)**  
+2. **Depth-First Search (DFS)**  
+3. **Heuristic Search** (including Hill Climbing and A* algorithms)  
+4. **Adversarial Search** (including Mini-Max algorithm and Alpha-Beta pruning)  
+5. **Game Playing** (including evaluation functions and strategies)  
+
+These algorithms and techniques are discussed in the context of problem-solving and game-playing in the course.",p.31 (semantic:page_31_chunk_2); p.32 (semantic:page_32_chunk_1); p.31 (semantic:page_31_chunk_1); p.133 (semantic:page_133_chunk_1); p.32 (semantic:page_32_chunk_2),"Unit II of Artificial Intelligence covers the following search algorithms and game-playing techniques:
+
+- **Searching**: Breadth-First Search (BFS), Depth-First Search (DFS)
+- **Search with partial information**: Hill climbing, A*, AO* algorithms
+- **Game Playing**: Mini-max algorithm, Alpha-Beta pruning
+- **Evaluation functions**: Used in game playing to make optimal decisions
+
+These algorithms and techniques are discussed in the context of problem solving and adversarial search in the course.",p.31 (keyword:full_page),,,,,
+Q08,artificial_intelligence,What are the prerequisites and typical expert systems listed in the Artificial Intelligence syllabus?,"Prerequisites are knowledge in Computer Programming, a course on Mathematical Foundations of Computer Science, and background in linear algebra, data structures and algorithms, and probability. The typical expert systems listed in Unit V are MYCIN, DART, and XCON.","Knowledge in Computer Programming | Mathematical Foundations of Computer Science | Background in linear algebra, data structures and algorithms, and probability | Typical expert systems: MYCIN, DART, and XCON",31,"The prerequisites for the **Artificial Intelligence (AI)** syllabus at the **II Year II Semester** are:
+
+1. Knowledge in **Computer Programming**.
+2. A course on **""Mathematical Foundations of Computer Science""**.
+3. Background in **linear algebra**, **data structures and algorithms**, and **probability**.
+
+The **typical expert systems** listed in the AI syllabus include:
+
+- **MYCIN**  
+- **DART**  
+- **XCON**
+
+These systems are examples of **expert systems**, which are a type of **knowledge-based system** that mimics human reasoning processes.",p.31 (semantic:page_31_chunk_4); p.132 (semantic:page_132_chunk_1); p.131 (semantic:page_131_chunk_4); p.31 (semantic:page_31_chunk_3); p.31 (semantic:page_31_chunk_1),"The prerequisites for the Artificial Intelligence syllabus are:
+
+1. Knowledge in Computer Programming.  
+2. A course on “Mathematical Foundations of Computer Science”.  
+3. Background in linear algebra, data structures and algorithms, and probability.  
+
+The typical expert systems listed in the syllabus are:  
+- MYCIN  
+- DART  
+- XCON",p.31 (keyword:full_page),,,,,
+Q09,introduction_to_data_science,"Which graph database, query language, and Python libraries are taught in Unit IV of Introduction to Data Science?","Unit IV introduces Neo4j for graph databases, the Cypher graph query language, and Python libraries nltk and SQLite for text mining and analytics, along with a case study on classifying Reddit posts.",Neo4j graph database | Cypher query language | nltk and SQLite Python libraries | Case study on classifying Reddit posts,33,"Based on the PDF context, in **Unit IV of Introduction to Data Science**, the following are taught:
+
+- **Graph Database**: Graph databases are introduced as part of the course, with features such as **Features, Consistency, Transactions, Availability, Query Features, Scaling, and Suitable Use Cases**.
+
+- **Query Language**: The course covers **Graph Query Language (GQL)**, which is used to query graph databases.
+
+- **Python Libraries**: The course teaches **Matplotlib** for data visualization, as mentioned in the context:
+
+  - ""in matplotlib"" (referenced in PDF Page 23).
+
+Thus, the graph database taught in Unit IV is **Graph databases**, the query language is **Graph Query Language (GQL)**, and the Python library is **Matplotlib**.",p.92 (semantic:page_92_chunk_1); p.23 (semantic:page_23_chunk_3); p.41 (semantic:page_41_chunk_1); p.34 (semantic:page_34_chunk_1); p.69 (semantic:page_69_chunk_1),"In Unit IV of ""Introduction to Data Science,"" the following graph database, query language, and Python libraries are taught:
+
+- **Graph Database:** Neo4j  
+- **Query Language:** Cypher  
+- **Python Libraries:** nltk and SQLite  
+
+These are introduced for handling text mining and analytics.",p.33 (keyword:full_page),,,,,
+Q10,introduction_to_data_science,"What key principles, framework, and case studies are covered in Unit III (NoSQL movement for handling Bigdata) of Introduction to Data Science?","Unit III covers distributed data storage and processing with the Hadoop framework, the ACID principle of relational databases, the CAP theorem, the BASE principle and types of NoSQL databases, and case studies on risk assessment for loan sanctioning and disease diagnosis and profiling.",Hadoop framework | ACID principle of relational databases | CAP theorem and BASE principle of NoSQL databases | Case studies on loan sanctioning risk assessment and disease diagnosis and profiling,33,"In **Unit III: NoSQL movement for handling Bigdata**, the following key principles, framework, and case studies are covered:
+
+### Key Principles:
+- **ACID principle of relational databases**: This principle is discussed as a foundation for understanding relational databases, which is relevant in the context of comparing RDBMS with NoSQL databases.
+- **CAP theorem**: This is introduced as a fundamental concept in distributed systems, particularly in the context of NoSQL databases.
+- **Base principle of NoSQL databases**: This principle is explained as a key aspect of NoSQL databases, emphasizing their flexibility and scalability.
+
+### Framework:
+- **Hadoop framework**: The unit discusses the use of Hadoop for distributing data storage and processing, which is a key component of the NoSQL movement for handling big data.
+
+### Case Studies:
+- **Risk assessment for loan sanctioning**: A case study is presented to illustrate the application of NoSQL databases in real-world scenarios.
+- **Disease diagnosis and profiling**: Another case study is included to demonstrate how NoSQL databases can be applied in healthcare contexts.
+
+These elements are covered in **Unit III** of the course structure as described in the PDF context.",p.33 (semantic:page_33_chunk_3); p.91 (semantic:page_91_chunk_1); p.91 (semantic:page_91_chunk_2); p.92 (semantic:page_92_chunk_1); p.91 (semantic:page_91_chunk_3),"Unit III of the Introduction to Data Science course covers the following key principles, framework, and case studies:
+
+### Key Principles:
+1. **NoSQL Movement**: Overview of the NoSQL movement and its purpose in handling big data.
+2. **Distributing Data Storage and Processing**: Principles of distributing data storage and processing using the Hadoop framework.
+3. **ACID Principles**: Overview of the ACID principles (Atomicity, Consistency, Isolation, Durability) in relational databases.
+4. **CAP Theorem**: Explanation of the CAP theorem, which states that in a distributed system, it is impossible to simultaneously guarantee all three properties: Consistency, Availability, and Partition Tolerance.
+
+### Framework:
+- **Hadoop Framework**: Introduction to the Hadoop framework for distributed data storage and processing.
+
+### Case Studies:
+1. **Risk Assessment for Loan Sanctioning**: Case study on using the Hadoop framework for risk assessment in loan sanctioning processes.
+2. **Disease Diagnosis and Profiling**: Case study on applying the Hadoop framework for disease diagnosis and profiling.
+
+These topics provide a foundational understanding of NoSQL databases and their role in handling big data.",p.33 (keyword:full_page),,,,,
+Q11,statistics_and_data_science,Which probability distributions and hypothesis testing topics are covered in Units I and II of Statistical Methods for Data Science?,"Unit I covers discrete probability distributions (binomial, Poisson) and continuous distributions (Normal, exponential). Unit II covers parametric estimation, parametric confidence intervals, choosing a statistic, hypothesis testing, the T-test, applications to hypothesis tests, and pairwise comparisons.","Discrete distributions: binomial, Poisson | Continuous distributions: Normal, exponential | Parametric estimation and parametric confidence intervals | T-test and pairwise comparisons",29,"Based on the provided PDF context, the following probability distributions and hypothesis testing topics are covered in Units I and II of *Statistical Methods for Data Science*:
+
+### **Unit I: Data Visualization and Distributions**
+- **Probability Distributions**:  
+  - Introduction to **Probability Distributions** – discrete (binomial, Poisson) and continuous (Normal, exponential).  
+
+- **Hypothesis Testing Topics**:  
+  - **Parametric Estimation**  
+  - **Parametric Confidence Intervals**  
+  - **Hypothesis Testing**  
+  - **T-test** (applications to hypothesis tests)  
+  - **Pairwise comparisons**
+
+### **Unit II: Hypothesis Testing**
+- **Probability Distributions**:  
+  - **Probability Distributions** – discrete (binomial, Poisson) and continuous (Normal, exponential).  
+
+- **Hypothesis Testing Topics**:  
+  - **Parametric Estimation**  
+  - **Parametric Confidence Intervals**  
+  - **Choosing a Statistic**  
+  - **Hypothesis Testing**  
+  - **T-test** (applications to hypothesis tests)  
+  - **Pairwise comparisons**
+
+### Summary:
+- **Unit I** covers **Probability Distributions** (discrete and continuous) and **Hypothesis Testing** (parametric methods like T-test and pairwise comparisons).
+- **Unit II** also covers **Probability Distributions** (same as Unit I) and **Hypothesis Testing** (same as Unit I).",p.29 (semantic:page_29_chunk_2); p.29 (semantic:page_29_chunk_1); p.63 (semantic:page_63_chunk_2); p.63 (semantic:page_63_chunk_3); p.53 (semantic:page_53_chunk_3),"Based on the PDF context, the following probability distributions and hypothesis testing topics are covered in Units I and II of *Statistical Methods for Data Science*:
+
+### **Unit I: Data Visualization and Distributions**
+- **Probability Distributions**:  
+  - Discrete distributions: Binomial, Poisson  
+  - Continuous distributions: Normal, Exponential  
+
+### **Unit II: Hypothesis Testing**
+- **Hypothesis Testing Topics**:  
+  - Parametric Estimation  
+  - Parametric Confidence Intervals  
+  - Choosing a Statistic  
+  - Hypothesis Testing  
+  - Parametric tests: T-test  
+  - Applications to Hypothesis Tests (Pairwise comparisons)  
+
+These topics are covered in Units I and II of the course.",p.29 (keyword:full_page),,,,,
+Q12,machine_learning,What are the three course objectives of Principles of Machine Learning?,The objectives are to: (1) define machine learning and its different types (supervised and unsupervised) and understand their applications; (2) apply supervised learning algorithms including decision trees and k-nearest neighbours (k-NN); and (3) implement unsupervised learning techniques such as K-means clustering.,Define machine learning and supervised/unsupervised types | Apply supervised learning including decision trees and k-NN | Implement unsupervised learning such as K-means clustering,53,"The three course objectives of Principles of Machine Learning are:
+
+1. Define machine learning and its different types (supervised and unsupervised) and understand their applications.  
+2. Apply supervised learning algorithms including decision trees and k-nearest neighbours (k-NN).  
+3. Implement unsupervised learning techniques, such as K-means clustering.",p.53 (semantic:page_53_chunk_1); p.53 (semantic:page_53_chunk_3); p.129 (semantic:page_129_chunk_3); p.32 (semantic:page_32_chunk_1); p.54 (semantic:page_54_chunk_1),"The three course objectives of *Principles of Machine Learning* are:
+
+1. **Define machine learning and its different types (supervised and unsupervised) and understand their applications.**  
+2. **Apply supervised learning algorithms including decision trees and k-nearest neighbors (k-NN).**  
+3. **Implement unsupervised learning techniques, such as K-means clustering.**",p.53 (keyword:full_page); p.110 (keyword:full_page),,,,,
+Q13,machine_learning,Which classification and neural network models are included in Unit IV (Linear Discriminants for Machine Learning) of Principles of Machine Learning?,"Unit IV includes the Perceptron Classifier and Perceptron Learning Algorithm, Support Vector Machines (including non-linear SVM and Kernel Trick), Logistic Regression, Linear Regression, Multi-Layer Perceptrons (MLPs), and Back propagation for training an MLP.",Perceptron Classifier and Perceptron Learning Algorithm | Support Vector Machines and Kernel Trick | Logistic Regression and Linear Regression | Multi-Layer Perceptrons (MLPs) and Back propagation,53,"Based on the PDF context, **Unit IV: Linear Discriminants for Machine Learning** includes the following classification and neural network models:
+
+### Classification Models:
+- **Perceptron Classifier**
+- **Support Vector Machines (SVM)**
+- **Linearly Non-Separable Case**
+- **Kernel Trick**
+- **Logistic Regression**
+
+### Neural Network Models:
+- **Multi-Layer Perceptrons (MLPs)**
+- **Back propagation for Training an MLP**
+
+These models are discussed within the context of linear discriminants and their application in machine learning.",p.53 (semantic:page_53_chunk_3); p.129 (semantic:page_129_chunk_2); p.53 (semantic:page_53_chunk_1); p.129 (semantic:page_129_chunk_3); p.53 (semantic:page_53_chunk_2),"According to the PDF context, Unit IV of ""Principles of Machine Learning"" includes the following classification and neural network models:
+
+- **Linear Discriminants for Machine Learning**: This unit covers the introduction to linear discriminants, including the Perceptron Classifier and Support Vector Machines (SVMs).
+- **Neural Network Models**: The unit includes the Perceptron Classifier, which is a type of neural network model used for classification.
+
+Thus, the classification and neural network models included in Unit IV are:
+
+- **Perceptron Classifier**
+- **Support Vector Machines (SVMs)**
+
+These models are part of the linear discriminant framework discussed in the unit.",p.53 (keyword:full_page); p.58 (keyword:full_page),,,,,
+Q14,laboratory,Which classic search algorithms and AI problems are included in the Artificial Intelligence Lab experiments?,"The Artificial Intelligence Lab includes Breadth First Search, Best First Search, Depth First Search, Heuristic Search, A* and AO* algorithms, Water-Jug problem, Alpha-Beta Pruning, 8-Queens Problem, Default Reasoning meeting scheduler, Unification algorithm, a specialized knowledge base system, and 8-puzzle / Tic-Tac-Toe using heuristics.","Breadth First Search, Best First Search, and Depth First Search | A* and AO* algorithm | Water-Jug problem and 8-Queens Problem | Alpha-Beta Pruning and Unification algorithm | 8-puzzle / Tic-Tac-Toe using heuristics",37,"The Artificial Intelligence Lab experiments include the following classic search algorithms and AI problems:
+
+### Classic Search Algorithms:
+1. **Breadth-First Search (BFS)**  
+2. **Depth-First Search (DFS)**  
+3. **Hill Climbing**  
+4. **A* Algorithm**  
+5. **AO* Algorithm**  
+6. **Minimax Algorithm**  
+7. **Alpha-Beta Pruning**  
+
+### AI Problems:
+1. **Game Playing** (e.g., minimax algorithm, optimal decisions in multiplayer games)  
+2. **Adversarial Search** (e.g., games, minimax algorithm)  
+3. **Problem Reduction**  
+4. **Search for Solutions**  
+5. **Evaluation Functions**  
+
+These algorithms and problems are covered in the lab experiments as part of the study of problem-solving in artificial intelligence.",p.32 (semantic:page_32_chunk_1); p.37 (semantic:page_37_chunk_1); p.31 (semantic:page_31_chunk_2); p.32 (semantic:page_32_chunk_2); p.65 (semantic:page_65_chunk_2),"The Artificial Intelligence Lab experiments include the following classic search algorithms and AI problems:
+
+### Classic Search Algorithms:
+1. **Breadth-First Search (BFS)**  
+2. **Depth-First Search (DFS)**  
+3. **Best-First Search**  
+4. **A* Search**  
+5. **AO* Search**  
+6. **Heuristic Search**  
+7. **Water-Jug Problem**  
+8. **8-Queens Problem**  
+9. **Alpha-Beta Pruning**  
+10. **Tic-Tac-Toe**  
+
+### AI Problems:
+1. **Shortest Path Problem** (implemented using A* and AO*)  
+2. **Unification Algorithm**  
+3. **Meeting Scheduling** (using default reasoning)  
+4. **8-Puzzle Problem** (implemented using different heuristics)  
+
+These experiments cover a range of classic search algorithms and AI problems, with a focus on implementation using Python.",p.37 (keyword:full_page),,,,,
+Q15,laboratory,Which NumPy operations and loan-prediction preprocessing techniques are listed in Data Science using Python Lab?,"NumPy experiments cover creating ndarrays, shape/reshaping/flattening/transpose, expanding/squeezing/sorting, 1-D/2-D/3-D and negative slicing, and stacking/concatenating/broadcasting. Preprocessing experiments on the loan prediction dataset cover Feature Scaling, Feature Standardization, Label Encoding, and One Hot Encoding.","Creating, reshaping, flattening, and transposing NumPy arrays | 1-D, 2-D, 3-D and negative slicing, stacking, concatenating, broadcasting | Feature Scaling and Feature Standardization | Label Encoding and One Hot Encoding on the loan prediction dataset","39, 40","Based on the provided PDF context, the following NumPy operations and loan-prediction preprocessing techniques are listed in the **Data Science using Python Lab**:
+
+### NumPy Operations:
+1. **Creating a NumPy Array**  
+   - Basic `ndarray`  
+   - Array of zeros  
+   - Array of ones  
+   - Random numbers in `ndarray`  
+   - An array of your choice  
+   - `matrix` in NumPy  
+   - Evenly spaced `ndarray`
+
+2. **Shape and Reshaping of NumPy Array**  
+   - Dimensions of NumPy array  
+   - Shape of NumPy array  
+   - Size of NumPy array  
+   - Reshaping a NumPy array  
+   - Flattening a NumPy array  
+   - Transpose of a NumPy array
+
+3. **Expanding and Squeezing a NumPy Array**  
+   - Expanding a NumPy array
+
+### Loan-Prediction Preprocessing Techniques:
+The PDF context does not explicitly list specific preprocessing techniques for loan prediction. However, it mentions:
+- **Data preprocessing** in the context of data science using Python, which typically includes techniques such as:
+  - Data cleaning  
+  - Missing value handling  
+  - Feature scaling  
+  - Standardization  
+  - Encoding categorical variables  
+  - Splitting data into training and testing sets  
+
+These techniques are generally part of the broader data preprocessing pipeline in data science, and while not explicitly listed in the lab, they are implied in the context of the course objectives.",p.37 (semantic:page_37_chunk_2); p.23 (semantic:page_23_chunk_1); p.39 (semantic:page_39_chunk_1); p.41 (semantic:page_41_chunk_1); p.21 (semantic:page_21_chunk_1),"Based on the PDF context provided, the following NumPy operations and loan-prediction preprocessing techniques are listed in *Data Science using Python Lab*:
+
+### NumPy Operations:
+- **Filling NaN with string**  
+- **Sorting based on column values**  
+- **groupby()**
+
+### Loan-Prediction Preprocessing Techniques:
+- **Feature Scaling**  
+- **Feature Standardization**  
+- **Label Encoding**  
+- **One Hot Encoding**
+
+These operations and techniques are covered in the course structure and syllabus for the *Data Science using Python Lab* course.",p.40 (keyword:full_page),,,,,
+Q16,laboratory,Which software packages and benchmark datasets are specified in the Deep Learning and Natural Language Processing Lab?,"The required software packages are Keras, TensorFlow, PyTorch, and NLTK. The experiments use the MNIST handwritten digit dataset, IMDB movie reviews dataset, Reuters newswires dataset, dogs and cats images, and Twitter sentiment data.","Software packages: Keras, TensorFlow, PyTorch, NLTK | MNIST Handwritten Digit dataset | IMDB movie reviews and Reuters datasets | Dogs and Cats image classification and Twitter sentiment analysis",97,"The software packages specified in the Deep Learning and Natural Language Processing Lab are:
+
+- Keras  
+- Tensorflow  
+- PyTorch  
+
+The benchmark datasets mentioned in the context are not explicitly listed in the provided PDF text. However, the context does mention the use of **MNIST Handwritten Digit Classification** as an experiment in the lab. This implies that MNIST is a benchmark dataset used in the lab, but it is not explicitly stated as a ""benchmark dataset"" in the context.",p.63 (semantic:page_63_chunk_4); p.97 (semantic:page_97_chunk_1); p.77 (semantic:page_77_chunk_2); p.129 (semantic:page_129_chunk_2); p.49 (semantic:page_49_chunk_1),"The software packages specified in the Deep Learning and Natural Language Processing Lab are:  
+- Keras  
+- Tensorflow  
+- PyTorch  
+
+The benchmark datasets specified in the lab include:  
+- MNIST Handwritten Digit Classification (for Multilayer Perceptron algorithm)  
+- IMDB dataset (for Movie reviews classification)  
+- Reuters dataset (for News Wires classification)  
+- IMDB movie review classification (for Recurrent Neural Network and LSTM)  
+- Dogs and Cats image classification (for Convolution Neural Network)  
+- LeNet, AlexNet (for image classification)  
+- POS tagging and N-Grams (for natural language processing tasks)  
+- Audio file conversion (for text-to-speech and speech-to-text)  
+- Spell checking (for auto-correction of spellings)  
+- Twitter sentiment analysis (for sentiment analysis using NLP).",p.97 (keyword:full_page),,,,,
+Q17,laboratory,Which data warehouse schemas and R visualization datasets are used in the Data Warehousing and Data Mining Lab and the Data Visualization Lab?,"The Data Warehousing and Data Mining Lab designs Star, Snowflake, and Fact Constellation schemas and explores WEKA. The Data Visualization Lab uses R with datasets including VADeaths, air quality, AirPassengers, iris, diamonds, HairEyeColor, and mtcars, plus the leaflet and maps libraries.","Star, Snowflake, and Fact Constellation schemas | WEKA data mining toolkit | R datasets including VADeaths, AirPassengers, iris, diamonds, HairEyeColor, mtcars | leaflet and maps libraries in R","65, 68","Based on the provided PDF context, the following data warehouse schemas and R visualization datasets are used in the Data Warehousing and Data Mining Lab and the Data Visualization Lab:
+
+### Data Warehouse Schemas:
+1. **Star Schema**: Used for representing fact tables and dimension tables in a star schema. It is commonly used for efficient querying and analysis.
+2. **Snowflake Schema**: A more complex version of the star schema, where the fact table is connected to multiple dimension tables. It is used for larger datasets and more complex queries.
+3. **Fact Constellation Schema**: A schema that combines multiple fact tables and dimension tables into a single schema. It is used for handling large volumes of data and complex queries.
+
+### R Visualization Datasets:
+1. **Data Visualization Lab**: The datasets used in the Data Visualization Lab are typically real-world datasets that are used to demonstrate visualization techniques and tools. These datasets may include:
+   - Financial data
+   - Sales data
+   - Customer data
+   - Time series data
+   - Survey data
+
+These datasets are used to practice visualization techniques and tools such as:
+- Plotting data using R's built-in functions
+- Creating visualizations using packages like ggplot2
+- Performing data exploration and analysis using R's data manipulation and visualization tools
+
+The specific datasets used in the Data Visualization Lab are not explicitly listed in the provided PDF context, but they are likely real-world datasets that are commonly used in data visualization courses.",p.69 (semantic:page_69_chunk_1); p.33 (semantic:page_33_chunk_1); p.65 (semantic:page_65_chunk_1); p.65 (semantic:page_65_chunk_2); p.55 (semantic:page_55_chunk_3),"Based on the provided PDF context, the Data Warehousing and Data Mining Lab uses **multi-dimensional data models** such as **Star, Snowflake, and Fact Constellation schemas** to design data warehouses. These schemas are used to organize and structure data for analysis.
+
+Regarding **R visualization datasets**, the PDF context does not explicitly mention specific datasets used in the Data Visualization Lab. However, it does reference **WEKA data mining/toolkit** and **R-Tool** for data analysis and visualization, implying that datasets from WEKA (e.g., Weather, Iris datasets) may be used in the lab for exploration and experimentation. 
+
+In summary:
+- **Data warehouse schemas** used: Star, Snowflake, and Fact Constellation.
+- **R visualization datasets** referenced: WEKA datasets (e.g., Weather, Iris datasets) for exploration and analysis.",p.65 (keyword:full_page),,,,,
+Q18,third_year_subjects,Which subjects are listed under Professional Elective-I and Professional Elective-II in B.Tech Third Year?,"Professional Elective-I (III Year I Semester) lists: 1. Object Oriented Analysis and Design, 2. Soft computing, 3. Internet of Things, 4. Exploratory Data Analysis with Python. Professional Elective-II (III Year II Semester) lists: 1. Cryptography & Network Security, 2. Operating Systems, 3. Recommender Systems, 4. Computer Vision, 5. Automata Theory & Compiler Design.","PE-I: Object Oriented Analysis and Design, Soft computing, Internet of Things, Exploratory Data Analysis with Python | PE-II: Cryptography & Network Security, Operating Systems, Recommender Systems, Computer Vision, Automata Theory & Compiler Design","48, 49","Based on the provided PDF context, the following subjects are listed under **Professional Elective-I** and **Professional Elective-II** in the B.Tech. III Year:
+
+### Professional Elective-I:
+- **1. Cryptography & Network Security**
+
+### Professional Elective-II:
+- **2. Operating Systems**
+- **3. Recommender Systems**
+- **4. Computer Vision**
+- **5. Automata Theory & Compiler Design**
+
+These subjects are listed under the ""Professional Elective-II"" category in the B.Tech. III Year curriculum.",p.103 (semantic:page_103_chunk_1); p.117 (semantic:page_117_chunk_1); p.49 (semantic:page_49_chunk_2); p.116 (semantic:page_116_chunk_2); p.49 (semantic:page_49_chunk_1),"According to the PDF context, the following subjects are listed under **Professional Elective-I** and **Professional Elective-II** in the **III Year II Semester**:
+
+- **Professional Elective-I**:  
+  1. Quantum Computing  
+  2. NoSQL databases  
+  3. Cloud Computing  
+  4. Social Media Analytics  
+
+- **Professional Elective-II**:  
+  1. Cryptography & Network Security  
+  2. Operating Systems  
+  3. Recommender Systems  
+  4. Computer Vision  
+  5. Automata Theory & Compiler Design  
+
+These subjects are part of the Professional Elective-II category in the III Year II Semester.",p.49 (keyword:full_page); p.116 (keyword:full_page),,,,,
+Q19,third_year_subjects,"In which semester is Deep Learning offered, and which optimization and regularization methods are covered in its Unit III?","Deep Learning is offered in B.Tech III Year II Semester as a 3-credit Professional Core subject. Unit III covers optimization methods (Adagrad, adadelta, rmsprop, adam, NAG, second-order methods) and regularization methods (dropout, drop connect, batch normalization).","Offered in III Year II Semester | Optimization methods: Adagrad, adadelta, rmsprop, adam, NAG | Regularization methods: dropout, drop connect, batch normalization","49, 77","Deep Learning is offered in **III B. Tech II Semester** as per the PDF context. 
+
+In **Unit III**, the following optimization and regularization methods are covered:
+- **Newer optimization methods for neural networks** (Adagrad, adadelta, rmsprop, adam, NAG)
+- **Second order methods for training**
+
+These methods are discussed in the context of improving the training of neural networks.",p.77 (semantic:page_77_chunk_1); p.77 (semantic:page_77_chunk_2); p.77 (semantic:page_77_chunk_3); p.129 (semantic:page_129_chunk_3); p.119 (semantic:page_119_chunk_1),"Deep Learning is offered in **III B. Tech II Semester** as per the PDF context.
+
+In Unit III of the Deep Learning course, the following optimization and regularization methods are covered:
+
+- **Newer optimization methods for neural networks** (Adagrad, adadelta, rmsprop, adam, NAG)
+- **Second order methods for training**",p.77 (keyword:full_page); p.129 (keyword:full_page),,,,,
+Q20,professional_elective_iv,Which subjects are included in Professional Elective-IV?,"Professional Elective-IV (IV Year I Semester) includes: 1. Agentic AI, 2. Blockchain Technology, 3. DevOps, 4. Robotic Process Automation, and 5. Any of the 12-Week SWAYAM/NPTEL Course suggested by the BoS.",Agentic AI | Blockchain Technology | DevOps | Robotic Process Automation | 12-Week SWAYAM/NPTEL Course suggested by the BoS,116,"According to the PDF context, Professional Elective-IV includes the following subjects:
+
+- **Computer Networks**
+- **Software Engineering**
+- **IOT Based Smart Systems**
+- **Quantum Science and Technology**
+
+These subjects are listed as part of the Professional Elective-IV in the PDF context.",p.103 (semantic:page_103_chunk_1); p.116 (semantic:page_116_chunk_2); p.50 (semantic:page_50_chunk_1); p.49 (semantic:page_49_chunk_2); p.117 (semantic:page_117_chunk_1),"The subjects included in Professional Elective-IV are:
+
+1. Agentic AI  
+2. Blockchain Technology  
+3. DevOps  
+4. Robotic Process Automation  
+5. Any of the 12-Week SWAYAM/NPTEL courses suggested by the BoS.  
+
+These subjects are listed in the PDF context under the ""Professional Elective-IV"" category.",p.116 (keyword:full_page),,,,,
+Q21,professional_elective_v,Which subjects are included in Professional Elective-V?,"Professional Elective-V (IV Year I Semester) includes: 1. Explainable AI, 2. Expert Systems, 3. Reinforcement Learning, 4. High Performance Computing, and 5. Any of the 12-Week SWAYAM/NPTEL Course suggested by the BoS.",Explainable AI | Expert Systems | Reinforcement Learning | High Performance Computing | 12-Week SWAYAM/NPTEL Course suggested by the BoS,116,"Based on the provided PDF context, there is no mention of ""Professional Elective-V"" or any related subjects. The context discusses ""Open Electives"" in the context of the B.Tech (AI&DS) program, which include subjects such as Principles of Operating Systems, Principles of Database Management Systems, Object Oriented Programming Through Java, and Principles of Software Engineering / Computer Networks. These are referred to as ""Open Electives"" and are offered to students in the program.
+
+Therefore, ""Professional Elective-V"" is not mentioned in the provided PDF context.",p.103 (semantic:page_103_chunk_1); p.50 (semantic:page_50_chunk_1); p.49 (semantic:page_49_chunk_2); p.116 (semantic:page_116_chunk_2); p.117 (semantic:page_117_chunk_1),"The subjects included in Professional Elective-V are:
+
+1. Explainable AI  
+2. Expert Systems  
+3. Reinforcement Learning  
+4. High Performance Computing  
+5. Any of the 12-Week SWAYAM/NPTEL courses suggested by the BoS.  
+
+These subjects are part of the Professional Elective-V category as outlined in the PDF context.",p.116 (keyword:full_page),,,,,
+Q22,generative_ai,In which semester is Generative AI offered?,Generative AI (listed as Generative A.I.) is offered in B.Tech IV Year I Semester as a Professional Core subject carrying 3 credits.,IV Year I Semester | Professional Core | 3 credits,"116, 118",Generative AI is offered in **IV B. Tech I Semester**.,p.119 (semantic:page_119_chunk_1); p.118 (semantic:page_118_chunk_1); p.118 (semantic:page_118_chunk_3); p.49 (semantic:page_49_chunk_3); p.116 (semantic:page_116_chunk_1),Generative AI is offered in **IV YEAR I SEMESTER**.,p.116 (keyword:full_page); p.118 (keyword:full_page),,,,,
+Q23,generative_ai,What are the course objectives and open-source models or frameworks listed in Unit V of Generative AI?,"The course objectives are to understand the basics of Generative AI, know the basics of Text Generation, understand the process of generating videos, and know about GAN and its variants. Unit V lists GPT 4 All, Google Copilot, LangChain, Llama, TimeSformer, and Hugging Face.","Understand basics of Generative AI and Text Generation | Understand process of generating videos and GAN variants | GPT 4 All, LangChain, Llama, and Hugging Face",118,"The course objectives and open-source models or frameworks listed in **Unit V** of *Generative AI* are as follows:
+
+### Course Objectives:
+1. **Training and Fine-tuning of Generative Models**  
+2. **Using Pretrained Models**  
+3. **Training Vision Models**  
+4. **Google Copilot**  
+5. **Programming LLM**  
+6. **LangChain**  
+7. **Open Source Models**  
+8. **Llama**  
+9. **Programming for TimeSformer**  
+10. **Deployment**  
+11. **Hugging Face**
+
+### Open-Source Models and Frameworks:
+- **Google Copilot**  
+- **LangChain**  
+- **Open Source Models**  
+- **Llama**  
+- **Programming for TimeSformer**  
+- **Deployment**  
+- **Hugging Face**
+
+These resources are aimed at enabling students to train, fine-tune, and deploy generative AI models, with a focus on practical implementation and real-world applications.",p.119 (semantic:page_119_chunk_1); p.118 (semantic:page_118_chunk_1); p.118 (semantic:page_118_chunk_3); p.32 (semantic:page_32_chunk_2); p.129 (semantic:page_129_chunk_3),"The course objectives for **Unit V** of the Generative AI course are:
+
+- **Training and fine-tuning of generative models**  
+- **Using GPT 4 All**  
+- **Transfer learning and pretrained models**  
+- **Training vision models**  
+- **Google Copilot**  
+- **Programming LLM**  
+- **LangChain**  
+- **Open Source Models**  
+- **Llama**  
+- **Programming for TimeSformer**  
+- **Deployment**  
+
+The open-source models and frameworks listed in Unit V include:
+
+- **GPT 4 All**  
+- **Llama**  
+- **LangChain**  
+- **TimeSformer**  
+- **Hugging Face**",p.118 (keyword:full_page); p.116 (keyword:full_page),,,,,
+Q24,explainable_ai,"Under which elective and semester is Explainable AI offered, and which methods are taught in its Unit III?","Explainable AI is offered in IV Year I Semester under Professional Elective-V (3 credits). Unit III covers Partial Dependence Plot (PDP), Conformal Prediction, Individual Conditional Expectation (ICE), Feature Importance, Saliency Maps, LIME (Local Interpretable Model-Agnostic Explanations), SHAP, and Integrated Gradient (IG).","IV Year I Semester, Professional Elective-V | Partial Dependence Plot (PDP), Conformal Prediction, Individual Conditional Expectation (ICE) | Feature Importance, Saliency Maps, LIME, SHAP, Integrated Gradient (IG)","116, 129","Explainable AI is offered as **Professional Elective - V** in the **IV Year II Semester** of the B.Tech (AI&DS) program.
+
+In **Unit III** of this elective, the following methods are taught:
+
+- **Model-agnostic interpretability methods** (e.g., LIME, SHAP)
+
+These methods are used to explain the decisions of machine learning models in a way that is interpretable and understandable.",p.129 (semantic:page_129_chunk_1); p.130 (semantic:page_130_chunk_1); p.116 (semantic:page_116_chunk_1); p.129 (semantic:page_129_chunk_3); p.32 (semantic:page_32_chunk_1),"Explainable AI (XAI) is offered in **IV B. Tech I Semester** as an elective. 
+
+In **Unit III**, the following methods are taught:
+
+- Partial Dependence Plot (PDP)  
+- Conformal Prediction  
+- Individual Conditional Expectation (ICE)  
+- Feature Importance  
+- Saliency Maps  
+- Local Interpretable Model-Agnostic Explanations (LIME)  
+- SHAP  
+- Integrated Gradient (IG)  
+- Explainability for Linear Models  
+- Explainability for Non-linear models and Deep Learning Models",p.129 (keyword:full_page),,,,,
+Q25,course_objectives,What are the course objectives of Prompt Engineering and what is its category and credit structure in IV Year I Semester?,"Prompt Engineering is a Skill Enhancement Course in IV Year I Semester carrying 2 credits (L=0, T=1, P=2). Its objectives are to apply iterative prompting for clarity and context, create varied prompts to steer model outputs, construct chain-of-thought and structured prompts, develop retrieval-augmented pipelines to ground outputs, and evaluate LLM agents and multimodal apps for ethics and robustness.","Skill Enhancement Course in IV Year I Semester, 2 credits (L=0, T=1, P=2) | Apply iterative prompting for clarity and context | Construct chain-of-thought and structured prompts | Develop retrieval-augmented pipelines to ground outputs | Evaluate LLM agents and multimodal apps for ethics and robustness","116, 139","The course objectives of Prompt Engineering are:  
+● Apply iterative prompting for clarity and context.  
+● Create varied prompts to steer model outputs.  
+● Construct chain-of-thought and structured prompts.  
+● Develop retrieval-augmented pipelines to ground outputs.  
+● Evaluate LLM agents and multimodal apps for ethics and robustness.  
+
+**Category:** Professional Core  
+**Credit Structure:** IV Year I Semester: 3 credits  
+
+This course is part of the Professional Core category and is offered in the IV Year I Semester with 3 credits.",p.139 (semantic:page_139_chunk_1); p.116 (semantic:page_116_chunk_2); p.1 (semantic:page_1_chunk_1); p.117 (semantic:page_117_chunk_1); p.144 (semantic:page_144_chunk_1),"The course **Prompt Engineering** is part of the **Open Elective-III** in the **IV Year I Semester** of the **B.Tech (AI&DS)** program.  
+
+The **course objectives** of Prompt Engineering are not explicitly stated in the provided PDF context.  
+
+The **category** of the course is **Open Elective-III**, and the **credit structure** is **0 credits**.  
+
+Thus, the answer is:  
+**Prompt Engineering** is an **Open Elective-III** in the **IV Year I Semester** of the **B.Tech (AI&DS)** program, with **0 credits**.",p.53 (keyword:full_page); p.116 (keyword:full_page),,,,,

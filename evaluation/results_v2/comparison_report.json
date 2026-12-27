@@ -1,0 +1,1050 @@
+{
+  "mode": "full_with_generation",
+  "total_questions": 25,
+  "top_k": 5,
+  "baseline_metadata": {
+    "timestamp_utc": "2026-12-27T15:16:12.877596+00:00",
+    "mode": "full_with_generation",
+    "generate_answers": true,
+    "dataset_path": "C:\\Users\\rjaga\\OneDrive\\Documents\\PROJECTS\\CampusMind-AI\\evaluation\\dataset\\questions.json",
+    "total_questions": 25,
+    "limit": null,
+    "top_k": 5,
+    "llm_model": "qwen3:1.7b",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "collection_name": "campusmind_documents",
+    "indexed_chunks": 390,
+    "extracted_pages": 144,
+    "method": "baseline_semantic"
+  },
+  "hybrid_metadata": {
+    "timestamp_utc": "2026-12-27T15:16:12.877596+00:00",
+    "mode": "full_with_generation",
+    "generate_answers": true,
+    "dataset_path": "C:\\Users\\rjaga\\OneDrive\\Documents\\PROJECTS\\CampusMind-AI\\evaluation\\dataset\\questions.json",
+    "total_questions": 25,
+    "limit": null,
+    "top_k": 5,
+    "llm_model": "qwen3:1.7b",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "collection_name": "campusmind_documents",
+    "indexed_chunks": 390,
+    "extracted_pages": 144,
+    "method": "hybrid_rag"
+  },
+  "metrics": {
+    "hit_rate_at_5": {
+      "baseline": 0.88,
+      "hybrid": 1.0,
+      "delta": 0.12
+    },
+    "precision_at_5": {
+      "baseline": 0.208,
+      "hybrid": 0.264,
+      "delta": 0.056
+    },
+    "mrr": {
+      "baseline": 0.65,
+      "hybrid": 1.0,
+      "delta": 0.35
+    }
+  },
+  "latency_seconds": {
+    "avg_retrieval_latency_s": {
+      "baseline": 0.0339,
+      "hybrid": 0.0319,
+      "delta": -0.002
+    },
+    "avg_generation_latency_s": {
+      "baseline": 20.5029,
+      "hybrid": 16.8987,
+      "delta": -3.6042
+    },
+    "avg_total_latency_s": {
+      "baseline": 20.5368,
+      "hybrid": 16.9307,
+      "delta": -3.6061
+    }
+  },
+  "mrr_win_loss_tie": {
+    "hybrid_improved": 13,
+    "hybrid_regressed": 0,
+    "tied": 12
+  },
+  "by_category": {
+    "artificial_intelligence": {
+      "count": 2,
+      "baseline": {
+        "count": 2,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 1.0
+      },
+      "hybrid": {
+        "count": 2,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 1.0
+      },
+      "delta": {
+        "hit_rate_at_5": 0.0,
+        "precision_at_5": 0.0,
+        "mrr": 0.0
+      }
+    },
+    "course_objectives": {
+      "count": 1,
+      "baseline": {
+        "count": 1,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.4,
+        "mrr": 1.0
+      },
+      "hybrid": {
+        "count": 1,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.4,
+        "mrr": 1.0
+      },
+      "delta": {
+        "hit_rate_at_5": 0.0,
+        "precision_at_5": 0.0,
+        "mrr": 0.0
+      }
+    },
+    "course_structure": {
+      "count": 4,
+      "baseline": {
+        "count": 4,
+        "hit_rate_at_5": 0.75,
+        "precision_at_5": 0.2,
+        "mrr": 0.625
+      },
+      "hybrid": {
+        "count": 4,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.3,
+        "mrr": 1.0
+      },
+      "delta": {
+        "hit_rate_at_5": 0.25,
+        "precision_at_5": 0.1,
+        "mrr": 0.375
+      }
+    },
+    "explainable_ai": {
+      "count": 1,
+      "baseline": {
+        "count": 1,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.4,
+        "mrr": 1.0
+      },
+      "hybrid": {
+        "count": 1,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.4,
+        "mrr": 1.0
+      },
+      "delta": {
+        "hit_rate_at_5": 0.0,
+        "precision_at_5": 0.0,
+        "mrr": 0.0
+      }
+    },
+    "generative_ai": {
+      "count": 2,
+      "baseline": {
+        "count": 2,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.3,
+        "mrr": 0.5
+      },
+      "hybrid": {
+        "count": 2,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 1.0
+      },
+      "delta": {
+        "hit_rate_at_5": 0.0,
+        "precision_at_5": -0.1,
+        "mrr": 0.5
+      }
+    },
+    "introduction_to_data_science": {
+      "count": 2,
+      "baseline": {
+        "count": 2,
+        "hit_rate_at_5": 0.5,
+        "precision_at_5": 0.1,
+        "mrr": 0.5
+      },
+      "hybrid": {
+        "count": 2,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 1.0
+      },
+      "delta": {
+        "hit_rate_at_5": 0.5,
+        "precision_at_5": 0.1,
+        "mrr": 0.5
+      }
+    },
+    "laboratory": {
+      "count": 4,
+      "baseline": {
+        "count": 4,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 0.4167
+      },
+      "hybrid": {
+        "count": 4,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.3,
+        "mrr": 1.0
+      },
+      "delta": {
+        "hit_rate_at_5": 0.0,
+        "precision_at_5": 0.1,
+        "mrr": 0.5833
+      }
+    },
+    "machine_learning": {
+      "count": 2,
+      "baseline": {
+        "count": 2,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 1.0
+      },
+      "hybrid": {
+        "count": 2,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 1.0
+      },
+      "delta": {
+        "hit_rate_at_5": 0.0,
+        "precision_at_5": 0.0,
+        "mrr": 0.0
+      }
+    },
+    "professional_core": {
+      "count": 2,
+      "baseline": {
+        "count": 2,
+        "hit_rate_at_5": 0.5,
+        "precision_at_5": 0.1,
+        "mrr": 0.5
+      },
+      "hybrid": {
+        "count": 2,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 1.0
+      },
+      "delta": {
+        "hit_rate_at_5": 0.5,
+        "precision_at_5": 0.1,
+        "mrr": 0.5
+      }
+    },
+    "professional_elective_iv": {
+      "count": 1,
+      "baseline": {
+        "count": 1,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 0.5
+      },
+      "hybrid": {
+        "count": 1,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 1.0
+      },
+      "delta": {
+        "hit_rate_at_5": 0.0,
+        "precision_at_5": 0.0,
+        "mrr": 0.5
+      }
+    },
+    "professional_elective_v": {
+      "count": 1,
+      "baseline": {
+        "count": 1,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 0.25
+      },
+      "hybrid": {
+        "count": 1,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 1.0
+      },
+      "delta": {
+        "hit_rate_at_5": 0.0,
+        "precision_at_5": 0.0,
+        "mrr": 0.75
+      }
+    },
+    "statistics_and_data_science": {
+      "count": 1,
+      "baseline": {
+        "count": 1,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 1.0
+      },
+      "hybrid": {
+        "count": 1,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 1.0
+      },
+      "delta": {
+        "hit_rate_at_5": 0.0,
+        "precision_at_5": 0.0,
+        "mrr": 0.0
+      }
+    },
+    "third_year_subjects": {
+      "count": 2,
+      "baseline": {
+        "count": 2,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "mrr": 0.6667
+      },
+      "hybrid": {
+        "count": 2,
+        "hit_rate_at_5": 1.0,
+        "precision_at_5": 0.4,
+        "mrr": 1.0
+      },
+      "delta": {
+        "hit_rate_at_5": 0.0,
+        "precision_at_5": 0.2,
+        "mrr": 0.3333
+      }
+    }
+  },
+  "per_question": [
+    {
+      "id": "Q01",
+      "category": "course_structure",
+      "question": "What are the total credits for B.Tech II Year I Semester and II Year II Semester?",
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "baseline_pages": [
+        144,
+        117,
+        136,
+        143,
+        49
+      ],
+      "hybrid_pages": [
+        1,
+        2
+      ],
+      "hybrid_source_types": {
+        "keyword": 2
+      },
+      "baseline_hit_rate_at_5": 0.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.0,
+      "hybrid_precision_at_5": 0.4,
+      "baseline_reciprocal_rank": 0.0,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 1.0
+    },
+    {
+      "id": "Q02",
+      "category": "course_structure",
+      "question": "How many total credits are allocated for B.Tech III Year I Semester and III Year II Semester, and what mandatory summer activity follows III Year II Semester?",
+      "relevant_pages": [
+        48,
+        49
+      ],
+      "baseline_pages": [
+        144,
+        49,
+        116,
+        117,
+        2
+      ],
+      "hybrid_pages": [
+        49,
+        48,
+        46
+      ],
+      "hybrid_source_types": {
+        "keyword": 3
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.4,
+      "baseline_reciprocal_rank": 0.5,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.5
+    },
+    {
+      "id": "Q03",
+      "category": "course_structure",
+      "question": "What is the only course listed in B.Tech IV Year II Semester and how many credits does it carry?",
+      "relevant_pages": [
+        117,
+        144
+      ],
+      "baseline_pages": [
+        144,
+        136,
+        143,
+        117,
+        49
+      ],
+      "hybrid_pages": [
+        117
+      ],
+      "hybrid_source_types": {
+        "keyword": 1
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.4,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 1.0,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.0
+    },
+    {
+      "id": "Q04",
+      "category": "course_structure",
+      "question": "Which MOOC requirement is mentioned for R23 Regulations after the IV Year II Semester course table?",
+      "relevant_pages": [
+        117
+      ],
+      "baseline_pages": [
+        117,
+        49,
+        116,
+        103,
+        136
+      ],
+      "hybrid_pages": [
+        117
+      ],
+      "hybrid_source_types": {
+        "keyword": 1
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 1.0,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.0
+    },
+    {
+      "id": "Q05",
+      "category": "professional_core",
+      "question": "Which Professional Core subjects are offered in B.Tech II Year I Semester?",
+      "relevant_pages": [
+        1
+      ],
+      "baseline_pages": [
+        49,
+        144,
+        136,
+        143
+      ],
+      "hybrid_pages": [
+        1
+      ],
+      "hybrid_source_types": {
+        "keyword": 1
+      },
+      "baseline_hit_rate_at_5": 0.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.0,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 0.0,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 1.0
+    },
+    {
+      "id": "Q06",
+      "category": "professional_core",
+      "question": "Which normal forms are covered in Unit IV (Schema Refinement / Normalization) of Database Management Systems?",
+      "relevant_pages": [
+        10
+      ],
+      "baseline_pages": [
+        10,
+        108
+      ],
+      "hybrid_pages": [
+        10
+      ],
+      "hybrid_source_types": {
+        "keyword": 1
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 1.0,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.0
+    },
+    {
+      "id": "Q07",
+      "category": "artificial_intelligence",
+      "question": "Which search algorithms and game-playing techniques are covered in Unit II of Artificial Intelligence?",
+      "relevant_pages": [
+        31
+      ],
+      "baseline_pages": [
+        31,
+        32,
+        133
+      ],
+      "hybrid_pages": [
+        31,
+        12
+      ],
+      "hybrid_source_types": {
+        "keyword": 2
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 1.0,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.0
+    },
+    {
+      "id": "Q08",
+      "category": "artificial_intelligence",
+      "question": "What are the prerequisites and typical expert systems listed in the Artificial Intelligence syllabus?",
+      "relevant_pages": [
+        31
+      ],
+      "baseline_pages": [
+        31,
+        132,
+        131
+      ],
+      "hybrid_pages": [
+        31,
+        132,
+        131
+      ],
+      "hybrid_source_types": {
+        "keyword": 1,
+        "semantic": 2
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 1.0,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.0
+    },
+    {
+      "id": "Q09",
+      "category": "introduction_to_data_science",
+      "question": "Which graph database, query language, and Python libraries are taught in Unit IV of Introduction to Data Science?",
+      "relevant_pages": [
+        33
+      ],
+      "baseline_pages": [
+        92,
+        23,
+        41,
+        34,
+        69
+      ],
+      "hybrid_pages": [
+        33
+      ],
+      "hybrid_source_types": {
+        "keyword": 1
+      },
+      "baseline_hit_rate_at_5": 0.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.0,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 0.0,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 1.0
+    },
+    {
+      "id": "Q10",
+      "category": "introduction_to_data_science",
+      "question": "What key principles, framework, and case studies are covered in Unit III (NoSQL movement for handling Bigdata) of Introduction to Data Science?",
+      "relevant_pages": [
+        33
+      ],
+      "baseline_pages": [
+        33,
+        91,
+        92
+      ],
+      "hybrid_pages": [
+        33,
+        91
+      ],
+      "hybrid_source_types": {
+        "keyword": 2
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 1.0,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.0
+    },
+    {
+      "id": "Q11",
+      "category": "statistics_and_data_science",
+      "question": "Which probability distributions and hypothesis testing topics are covered in Units I and II of Statistical Methods for Data Science?",
+      "relevant_pages": [
+        29
+      ],
+      "baseline_pages": [
+        29,
+        63,
+        53
+      ],
+      "hybrid_pages": [
+        29
+      ],
+      "hybrid_source_types": {
+        "keyword": 1
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 1.0,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.0
+    },
+    {
+      "id": "Q12",
+      "category": "machine_learning",
+      "question": "What are the three course objectives of Principles of Machine Learning?",
+      "relevant_pages": [
+        53
+      ],
+      "baseline_pages": [
+        53,
+        129,
+        32,
+        54
+      ],
+      "hybrid_pages": [
+        53,
+        110
+      ],
+      "hybrid_source_types": {
+        "keyword": 2
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 1.0,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.0
+    },
+    {
+      "id": "Q13",
+      "category": "machine_learning",
+      "question": "Which classification and neural network models are included in Unit IV (Linear Discriminants for Machine Learning) of Principles of Machine Learning?",
+      "relevant_pages": [
+        53
+      ],
+      "baseline_pages": [
+        53,
+        129
+      ],
+      "hybrid_pages": [
+        53,
+        129
+      ],
+      "hybrid_source_types": {
+        "keyword": 1,
+        "semantic": 1
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 1.0,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.0
+    },
+    {
+      "id": "Q14",
+      "category": "laboratory",
+      "question": "Which classic search algorithms and AI problems are included in the Artificial Intelligence Lab experiments?",
+      "relevant_pages": [
+        37
+      ],
+      "baseline_pages": [
+        32,
+        37,
+        31,
+        65
+      ],
+      "hybrid_pages": [
+        37,
+        82
+      ],
+      "hybrid_source_types": {
+        "keyword": 2
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 0.5,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.5
+    },
+    {
+      "id": "Q15",
+      "category": "laboratory",
+      "question": "Which NumPy operations and loan-prediction preprocessing techniques are listed in Data Science using Python Lab?",
+      "relevant_pages": [
+        39,
+        40
+      ],
+      "baseline_pages": [
+        37,
+        23,
+        39,
+        41,
+        21
+      ],
+      "hybrid_pages": [
+        40,
+        39,
+        23
+      ],
+      "hybrid_source_types": {
+        "keyword": 3
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.4,
+      "baseline_reciprocal_rank": 0.3333333333333333,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.6667
+    },
+    {
+      "id": "Q16",
+      "category": "laboratory",
+      "question": "Which software packages and benchmark datasets are specified in the Deep Learning and Natural Language Processing Lab?",
+      "relevant_pages": [
+        97
+      ],
+      "baseline_pages": [
+        63,
+        97,
+        77,
+        129,
+        49
+      ],
+      "hybrid_pages": [
+        97,
+        63
+      ],
+      "hybrid_source_types": {
+        "keyword": 1,
+        "semantic": 1
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 0.5,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.5
+    },
+    {
+      "id": "Q17",
+      "category": "laboratory",
+      "question": "Which data warehouse schemas and R visualization datasets are used in the Data Warehousing and Data Mining Lab and the Data Visualization Lab?",
+      "relevant_pages": [
+        65,
+        68
+      ],
+      "baseline_pages": [
+        69,
+        33,
+        65,
+        55
+      ],
+      "hybrid_pages": [
+        65,
+        68
+      ],
+      "hybrid_source_types": {
+        "keyword": 2
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.4,
+      "baseline_reciprocal_rank": 0.3333333333333333,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.6667
+    },
+    {
+      "id": "Q18",
+      "category": "third_year_subjects",
+      "question": "Which subjects are listed under Professional Elective-I and Professional Elective-II in B.Tech Third Year?",
+      "relevant_pages": [
+        48,
+        49
+      ],
+      "baseline_pages": [
+        103,
+        117,
+        49,
+        116
+      ],
+      "hybrid_pages": [
+        49,
+        48
+      ],
+      "hybrid_source_types": {
+        "keyword": 2
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.4,
+      "baseline_reciprocal_rank": 0.3333333333333333,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.6667
+    },
+    {
+      "id": "Q19",
+      "category": "third_year_subjects",
+      "question": "In which semester is Deep Learning offered, and which optimization and regularization methods are covered in its Unit III?",
+      "relevant_pages": [
+        49,
+        77
+      ],
+      "baseline_pages": [
+        77,
+        129,
+        119
+      ],
+      "hybrid_pages": [
+        77,
+        49
+      ],
+      "hybrid_source_types": {
+        "keyword": 2
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.4,
+      "baseline_reciprocal_rank": 1.0,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.0
+    },
+    {
+      "id": "Q20",
+      "category": "professional_elective_iv",
+      "question": "Which subjects are included in Professional Elective-IV?",
+      "relevant_pages": [
+        116
+      ],
+      "baseline_pages": [
+        103,
+        116,
+        50,
+        49,
+        117
+      ],
+      "hybrid_pages": [
+        116
+      ],
+      "hybrid_source_types": {
+        "keyword": 1
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 0.5,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.5
+    },
+    {
+      "id": "Q21",
+      "category": "professional_elective_v",
+      "question": "Which subjects are included in Professional Elective-V?",
+      "relevant_pages": [
+        116
+      ],
+      "baseline_pages": [
+        103,
+        50,
+        49,
+        116,
+        117
+      ],
+      "hybrid_pages": [
+        116
+      ],
+      "hybrid_source_types": {
+        "keyword": 1
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 0.25,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.75
+    },
+    {
+      "id": "Q22",
+      "category": "generative_ai",
+      "question": "In which semester is Generative AI offered?",
+      "relevant_pages": [
+        116,
+        118
+      ],
+      "baseline_pages": [
+        119,
+        118,
+        49,
+        116
+      ],
+      "hybrid_pages": [
+        116
+      ],
+      "hybrid_source_types": {
+        "keyword": 1
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.4,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 0.5,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.5
+    },
+    {
+      "id": "Q23",
+      "category": "generative_ai",
+      "question": "What are the course objectives and open-source models or frameworks listed in Unit V of Generative AI?",
+      "relevant_pages": [
+        118
+      ],
+      "baseline_pages": [
+        119,
+        118,
+        32,
+        129
+      ],
+      "hybrid_pages": [
+        118,
+        3
+      ],
+      "hybrid_source_types": {
+        "keyword": 2
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.2,
+      "hybrid_precision_at_5": 0.2,
+      "baseline_reciprocal_rank": 0.5,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.5
+    },
+    {
+      "id": "Q24",
+      "category": "explainable_ai",
+      "question": "Under which elective and semester is Explainable AI offered, and which methods are taught in its Unit III?",
+      "relevant_pages": [
+        116,
+        129
+      ],
+      "baseline_pages": [
+        129,
+        130,
+        116,
+        32
+      ],
+      "hybrid_pages": [
+        116,
+        3,
+        129,
+        130,
+        32
+      ],
+      "hybrid_source_types": {
+        "keyword": 2,
+        "semantic": 3
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.4,
+      "hybrid_precision_at_5": 0.4,
+      "baseline_reciprocal_rank": 1.0,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.0
+    },
+    {
+      "id": "Q25",
+      "category": "course_objectives",
+      "question": "What are the course objectives of Prompt Engineering and what is its category and credit structure in IV Year I Semester?",
+      "relevant_pages": [
+        116,
+        139
+      ],
+      "baseline_pages": [
+        139,
+        116,
+        1,
+        117,
+        144
+      ],
+      "hybrid_pages": [
+        116,
+        139
+      ],
+      "hybrid_source_types": {
+        "keyword": 2
+      },
+      "baseline_hit_rate_at_5": 1.0,
+      "hybrid_hit_rate_at_5": 1.0,
+      "baseline_precision_at_5": 0.4,
+      "hybrid_precision_at_5": 0.4,
+      "baseline_reciprocal_rank": 1.0,
+      "hybrid_reciprocal_rank": 1.0,
+      "mrr_delta": 0.0
+    }
+  ]
+}
